@@ -10,7 +10,6 @@
   - _editorform getEditorForm(s)
 - _searchform (deprecated?)
 - _fields
-  - 
 - _columns
 - _actions
   - _entityClassName
