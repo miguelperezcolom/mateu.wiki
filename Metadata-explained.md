@@ -2,7 +2,7 @@
 
 # CRUD metadata
 
-- _entityclassname
+- _entityClassName
 - _rawtitle (the class name, in plural)
 - _subclasses ()
   - _name
@@ -10,6 +10,17 @@
   - _editorform getEditorForm(s)
 - _searchform (deprecated?)
 - _fields
+  - if @SearchFilter or @SearchFilters
+    - if not present @Ignored
+      - _leftjoin = f.getName() if is an Entity and not @Required
+    - _cellstylegenerator = @CellStyleGenerator.value if @CSG is present
+    - _label = @SF.value
+    - _exactmatch if @SF.exactMatch
+    - if @SF.field
+      - _qlname = xxxxxxxxx
+  - else if @ListColumn
+  - else if @SearchFilterIsNull
+  - else
 - _columns
 - _actions
   - _entityClassName
