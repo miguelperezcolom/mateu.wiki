@@ -12,6 +12,14 @@
 - _fields
 - _columns
 - _actions
+  - _entityClassName
+  - _name from @Action
+  - _callonenterkeypressed if @A.callOnEnterKeyPressed
+  - _addasbutton if @A.addAsButton
+  - _methodname
+  - _parameters list of fields
+  - _form same as parameters (redundant?)
+  - _returntype
 - _editorform
 - _indelibe if class is @Indelible
 
