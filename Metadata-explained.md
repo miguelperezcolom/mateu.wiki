@@ -10,6 +10,7 @@
   - _editorform getEditorForm(s)
 - _searchform (deprecated?)
 - _fields
+  - 
 - _columns
 - _actions
   - _entityClassName
@@ -22,6 +23,18 @@
   - _returntype
 - _editorform
 - _indelibe if class is @Indelible
+
+
+# get(serevrSideControllerKey, entityClassName, id)
+
+ Returns object fields/values plus:
+
+- _tostring toString()
+-  subtitle @Subtitle
+- _badges @Badges on method returning List<Data>
+- _links @Links on method  returning List<MDDLink>
+- _title from class name
+
 
 
 
