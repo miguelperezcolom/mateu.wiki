@@ -2,12 +2,19 @@
 
 # CRUD metadata
 
-- entityclassname
-- rawtitle (the class name, in plural)
-- subclasses ()
-  - name
-  - type
-  - editorform getEditorForm(s)
+- _entityclassname
+- _rawtitle (the class name, in plural)
+- _subclasses ()
+  - _name
+  - _type
+  - _editorform getEditorForm(s)
+- _searchform (deprecated?)
+- _fields
+- _columns
+- _actions
+- _editorform
+- _indelibe if class is @Indelible
+
 
 
 # MDDLink
