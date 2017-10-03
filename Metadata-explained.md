@@ -30,7 +30,7 @@
  Returns object fields/values plus:
 
 - _tostring toString()
--  subtitle @Subtitle
+- _subtitle @Subtitle
 - _badges @Badges on method returning `List<Data>`
 - _links @Links on method  returning `List<MDDLink>`
 - _title from class name
