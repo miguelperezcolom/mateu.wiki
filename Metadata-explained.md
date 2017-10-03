@@ -40,8 +40,8 @@
 
 # MDDLink
 
-- caption
-- entityclassname
-- metadata
-- actiontype (openeditor | openlist)
-- data
+- _caption
+- _entityclassname
+- _metadata
+- _actiontype (openeditor | openlist)
+- _data
