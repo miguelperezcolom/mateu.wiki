@@ -66,7 +66,37 @@
   - _endtabs if @EndTabs
   - _unmodifiable if @Unmodifiable
   - _type
-   > completar...
+    - boolean if @SearchFieldIsNull
+    - output if @Output or @SearchFieldAnnotation and not building columns
+    - textarea if @TextArea
+    - id if @Id and not building form and @GeneratedValue
+    - pk if @Id and not building form and NOT @GeneratedValue
+    - int if int
+    - long if long
+    - string if string
+    - double if double
+    - boolean if boolean
+    - string if f.getType() implements Translated
+    - date if LocalDate
+    - datetime if LocalDateTime
+    - textarea if @ElementCollection
+    - data if Data
+    - userdata if UserData
+    - else
+      - if is an Entity
+      - else if it is an enum
+      - else if it is a List
+      - fi
+   - _id = f.getId()
+   - if @Selection
+     - _id = "selection"
+     - _type = listdata
+   - _width depends on the type (int, double, boolean string)
+   - _align depends on the type (int, double, boolean string)
+   - _startsline if @StartsLine
+   - if _label is empty
+     - _label = @Caption.value if present
+     - _label = f.getName() capitalized
 - _columns
 - _actions
   - _entityClassName
