@@ -1,2 +1,8 @@
 - [Home](./)
 - [How does it work](How-does-it-work)
+- [MDD at server side](MDD-service)
+- [Metadata explained](Metadata-explained)
+- [Full annotations list](Full-annotations-list)
+- [Interfaces explained](Interfaces-explained)
+- [Logic behind JPQL creation](Logic-behind-JPQL-creation)
+- [Samples](Samples)
