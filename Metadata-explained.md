@@ -1,0 +1,1 @@
+> aquí explicamos la estructura de la metadata que describe un mantenimiento
