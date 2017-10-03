@@ -9,18 +9,64 @@
   - _type
   - _editorform getEditorForm(s)
 - _searchform (deprecated?)
-- _fields
+- _fields (if not present @Ignored)
+  - _leftjoin = f.getName() if is an Entity and not @Required
+  - _cellstylegenerator = @CellStyleGenerator.value if @CSG is present
   - if @SearchFilter or @SearchFilters
-    - if not present @Ignored
-      - _leftjoin = f.getName() if is an Entity and not @Required
-    - _cellstylegenerator = @CellStyleGenerator.value if @CSG is present
-    - _label = @SF.value
+    - _label = @SF.value if present
     - _exactmatch if @SF.exactMatch
     - if @SF.field
-      - _qlname = xxxxxxxxx
+      - _qlname = f.getName() + "." + @SF.field
+      - aux = f.getGenericClass()
+      - if aux
+        - _innerjoin = f.getName()
+        - _qlname = @SF.field
+      - else
+        - aux = f.getType()
+      - fi
+      - search on the destination class for the field named @SF.field
+        - f = @SF.field
+    - else if @SF.ql
+       - _qlname = @SF.ql
+    - else
+       - _qlname = f.getName()
   - else if @ListColumn
+    - _label = @LC.value if present
+    - if @LC.field
+      - _qlname = f.getName() + "." + @LC.field
+      - search @LC.field inside the destination type and use it (f = x)
+    - else if @LC.ql is present
+      - _colql = @LC.ql
+    - else 
+      - _qlname = f.getName()
+    - fi
+    - if @LC.order
+      - _order = 0
+      - _ordercol = f.getName()
+    - _colwidth = @LC.width if present
   - else if @SearchFilterIsNull
+    - _isnull = true
+    - _label = @SFIN.value
+    - if @SFN.field
+      - _qlname = f.getName() + "." + @SFIN.field
+      - search @SFIN.field inside the destination type and use it (f = x)
+    - else if @SFN.ql
+      - _qlname = @SFIN.ql
+    - else 
+      - _qlname = f.getName()
   - else
+    - _qlname = f.getName()
+  - fi
+  - _required if @Required
+  - if @Order
+    - _order = @O.priority
+    - _orderdesc = @O.desc
+    - _ordercol = f.getName()
+  - _starttab = @Tab.value if @Tab
+  - _endtabs if @EndTabs
+  - _unmodifiable if @Unmodifiable
+  - _type
+   > completar...
 - _columns
 - _actions
   - _entityClassName
