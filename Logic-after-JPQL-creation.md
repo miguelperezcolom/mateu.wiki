@@ -1,0 +1,1 @@
+> aquí explicamos como se crea el jpql de un buscador
