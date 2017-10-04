@@ -148,6 +148,7 @@
   - _returntype
 - _editorform
 - _indelibe if class is @Indelible
+- _newnotallowed if class is @NewNotAllowed
 
 
 # get(serevrSideControllerKey, entityClassName, id)
