@@ -9,7 +9,7 @@
   - _type
   - _editorform getEditorForm(s)
 - _searchform (deprecated?)
-- _fields (if not present @Ignored)
+- _fields (if not present @Ignored) (i)
   - _leftjoin = f.getName() if is an Entity and not @Required
   - _cellstylegenerator = @CellStyleGenerator.value if @CSG is present
   - if @SearchFilter or @SearchFilters
@@ -134,8 +134,8 @@
    - if _label is empty
      - _label = @Caption.value if present
      - _label = f.getName() capitalized
-- _columns (i)
-  - 
+- _columns 
+  - see (i)
 - _actions
   - _entityClassName
   - _name from @Action
