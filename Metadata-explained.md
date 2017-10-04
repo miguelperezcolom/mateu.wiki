@@ -88,6 +88,7 @@
           - _type = file
         - else
           - _type = entity
+          - _translation = true if type implements Translated
           - if not building form then _qlname = _qlname + "." + <field named "name" or "title">
           - in default ql replace .name for .<field named "name" or "title">
           - if building form then _qlname = _qlname + "." + <field annotated with @Id>
