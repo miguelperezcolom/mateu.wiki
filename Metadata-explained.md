@@ -84,8 +84,45 @@
     - userdata if UserData
     - else
       - if is an Entity
+        - if implements File
+          - _type = file
+        - else
+          - _type = entity
+          - if not building form then _qlname = _qlname + "." + <field named "name" or "title">
+          - in default ql replace .name for .<field named "name" or "title">
+          - if building form then _qlname = _qlname + "." + <field annotated with @Id>
+          - if _leftjoin not empty then _leftjoinql = <field annotated with @Id> 
+          - if entity is annotated with @UseIdToSelect
+            - _useidtoselect = true
+            - _idtype = <field annotated with @Id>
+            - defaultql = select x.id, x.name from <entity> x where x.id = xxxx
+            - _ql = @UITS.ql if present
+            - _ql = default ql if @UITS.ql is not present
+          - else if entity is annotated with @UseAutoCompleteToSelect
+            - _useautocompletetoselect = true
+            - _ql = @UATS.ql if present
+            - _ql = default ql if @UATS.ql is not present
+          - else if entity is annotated with @QLForCombo
+            - _ql = @QLFC.ql if present
+            - _ql = default ql if @QLFC.ql is not present
+          fi
+        - fi
       - else if it is an enum
+        - _type = enum
+        - _values = list of Pair x,x for each enum constant
+        - _enumtype = canonical name of enum type
+        - _leftjoinql = f.getName()      
       - else if it is a List
+        - if field is annotated with @OwnedList
+          - _type = grid
+          - _cols = list of columns
+            - field inserted as a column. See (i)
+        - else
+          - _type = list
+          - _entityClassName = generic class name
+          - if generic type is annotated with @QLForCombo
+            - _ql = @QLFC.ql if @QLFC.ql is present
+        - fi
       - fi
    - _id = f.getId()
    - if @Selection
@@ -97,7 +134,8 @@
    - if _label is empty
      - _label = @Caption.value if present
      - _label = f.getName() capitalized
-- _columns
+- _columns (i)
+  - 
 - _actions
   - _entityClassName
   - _name from @Action
