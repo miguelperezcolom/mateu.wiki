@@ -177,3 +177,4 @@
 # In every DataStore
 
 - __id = UUID
+- _selected true or false
