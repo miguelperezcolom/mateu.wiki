@@ -1,4 +1,4 @@
-If you do not want to use JPA please go to []()
+If you do not want to use JPA please go to [Not only JPA](Not-only-JPA)
 
 In short, JPA is a java specification which states how to persist your java classes (entities) to a database.
 
