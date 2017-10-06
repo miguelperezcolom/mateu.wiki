@@ -1,6 +1,6 @@
-From now on you should be familiar to JPA.
+From now on you should be familiar to JPA (Java Persistence Api).
 
-In a shot, JPA is a java specification which states how to persist your java classes (entities) to a database.
+In short, JPA is a java specification which states how to persist your java classes (entities) to a database.
 
 Basically you use one object (called EntityManager) to save and restore objects to and from your database. 
 
