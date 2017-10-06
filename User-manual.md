@@ -1,4 +1,4 @@
-So you have gone farther that the home page. Well done!
+So you have gone farther that the home page... well done!
 
 In the following pages we will see how to use the Mateu-MDD framework to create a full application.
 
