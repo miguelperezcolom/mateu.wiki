@@ -31,7 +31,7 @@ import javax.persistence.Id;
  */
 @Entity
 @Getter@Setter
-@CRUD(menu="/Admin/Currencies")
+@CRUD(menu="/Admin/Currencies", public=true)
 public class Currency {
 
     @Id
