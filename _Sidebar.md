@@ -6,3 +6,4 @@
 - [Interfaces explained](Interfaces-explained)
 - [Logic behind JPQL creation](Logic-behind-JPQL-creation)
 - [Samples](Samples)
+- [Other MDD frameworks](Other -MDD-frameworks)
