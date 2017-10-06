@@ -10,7 +10,37 @@
   - _editorform getEditorForm(s)
 - _searchform
   - _columns
+  - _fields
 - _fields (if not present @Ignored) (i)
+- _columns 
+  - see (i)
+- _actions
+  - _entityClassName
+  - _name from @Action
+  - _callonenterkeypressed if @A.callOnEnterKeyPressed
+  - _addasbutton if @A.addAsButton
+  - _methodname
+  - _parameters list of fields
+  - _form same as parameters (redundant?)
+  - _returntype
+- _editorform
+- _indelibe if class is @Indelible
+- _newnotallowed if class is @NewNotAllowed
+
+
+# get(serevrSideControllerKey, entityClassName, id)
+
+ Returns object fields/values plus:
+
+- _tostring toString()
+- _subtitle @Subtitle
+- _badges @Badges on method returning `List<Data>`
+- _links @Links on method  returning `List<MDDLink>`
+- _title from class name
+
+
+# Field
+
   - _leftjoin = f.getName() if is an Entity and not @Required
   - _cellstylegenerator = @CellStyleGenerator.value if @CSG is present
   - if @SearchFilter or @SearchFilters
@@ -136,33 +166,6 @@
    - if _label is empty
      - _label = @Caption.value if present
      - _label = f.getName() capitalized
-- _columns 
-  - see (i)
-- _actions
-  - _entityClassName
-  - _name from @Action
-  - _callonenterkeypressed if @A.callOnEnterKeyPressed
-  - _addasbutton if @A.addAsButton
-  - _methodname
-  - _parameters list of fields
-  - _form same as parameters (redundant?)
-  - _returntype
-- _editorform
-- _indelibe if class is @Indelible
-- _newnotallowed if class is @NewNotAllowed
-
-
-# get(serevrSideControllerKey, entityClassName, id)
-
- Returns object fields/values plus:
-
-- _tostring toString()
-- _subtitle @Subtitle
-- _badges @Badges on method returning `List<Data>`
-- _links @Links on method  returning `List<MDDLink>`
-- _title from class name
-
-
 
 
 # MDDLink
