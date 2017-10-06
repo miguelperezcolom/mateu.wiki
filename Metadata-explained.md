@@ -11,10 +11,6 @@
 - _searchform
   - _columns
   - _fields
-- _fields
-  - see (i)
-- _columns 
-  - see (i)
 - _actions
   - _entityClassName
   - _name from @Action
@@ -25,6 +21,9 @@
   - _form same as parameters (redundant?)
   - _returntype
 - _editorform
+  - _fields
+  - _actions
+  - _rawtitle
 - _indelibe if class is @Indelible
 - _newnotallowed if class is @NewNotAllowed
 
