@@ -11,7 +11,8 @@
 - _searchform
   - _columns
   - _fields
-- _fields (if not present @Ignored) (i)
+- _fields
+  - see (i)
 - _columns 
   - see (i)
 - _actions
@@ -39,7 +40,9 @@
 - _title from class name
 
 
-# Field
+# Field (i)
+
+(if not present @Ignored)
 
   - _leftjoin = f.getName() if is an Entity and not @Required
   - _cellstylegenerator = @CellStyleGenerator.value if @CSG is present
