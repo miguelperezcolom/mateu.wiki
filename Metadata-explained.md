@@ -171,3 +171,9 @@
 - _metadata
 - _actiontype (openeditor | openlist)
 - _data
+
+
+
+# In every DataStore
+
+- __id = UUID
