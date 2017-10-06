@@ -8,7 +8,8 @@
   - _name
   - _type
   - _editorform getEditorForm(s)
-- _searchform (deprecated?)
+- _searchform
+  - _columns
 - _fields (if not present @Ignored) (i)
   - _leftjoin = f.getName() if is an Entity and not @Required
   - _cellstylegenerator = @CellStyleGenerator.value if @CSG is present
