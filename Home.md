@@ -22,7 +22,7 @@ There are some drawbacks with MDD, specially if you need to do something out of 
 These are the challenges of this project. I would like to offer you a high quality open source framework to help you to develop faster, and so I expect you will have more time to spend with your family ;)
  
 
-I hope I will be able to take the framework so far that you won't need to do things out of the road and, if you really need to, I hope I will add some kind of extension mechanism so you can do it.
+I hope I will be able to take the framework far enough so that you won't need to do things out of the road and, if you really need to, I hope I will add some kind of extension mechanism so you can do it.
  
 
 I hope you like it ;)
