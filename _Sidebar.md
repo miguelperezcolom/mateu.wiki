@@ -3,7 +3,7 @@
   - [Create your project](Create-your-project)
   - [Create your model](Create-your-model)
   - [Run](Run)
-  - [Not only entities](Not-only-entities)
+  - [Not only JPA](Not-only-JPA)
   - [Deploy](Deploy)
 - [Full annotations list](Full-annotations-list)
 - [MDD at server side](MDD-service)
