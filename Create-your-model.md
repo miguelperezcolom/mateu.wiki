@@ -18,6 +18,7 @@ So, you must first create your entities. For instance:
 package io.mateu.mdd.model.finnancials;
 
 import io.mateu.ui.mdd.server.annotations.Required;
+import io.mateu.ui.mdd.server.annotations.CRUD;
 import lombok.Getter;
 import lombok.Setter;
 
