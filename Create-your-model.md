@@ -1,0 +1,45 @@
+From now on you should be familiar to JPA.
+
+In a shot JPA is a java specification which states how to persist your java classes (entities) to a database. Basically you use one object (called EntityManager) to save and restore objects from your database. You define which objects are persistible by annotating their class with the @Entity annotation, and you can refine the mapping by annotating your classes fields.
+
+So, you must first create your entities. For instance:
+
+```java
+
+package io.mateu.mdd.model.finnancials;
+
+import io.mateu.ui.mdd.server.annotations.Required;
+import lombok.Getter;
+import lombok.Setter;
+
+import javax.persistence.Entity;
+import javax.persistence.Id;
+
+/**
+ * holder for currencies
+ *
+ * Created by miguel on 13/9/16.
+ */
+@Entity
+@Getter@Setter
+public class Currency {
+
+    @Id
+    @Required
+    private String isoCode;
+
+    private String iso4217Code;
+
+    @Required
+    private String name;
+
+    private int decimals;
+}
+
+```
+
+> Mateu-MDD archetype provides you with some base classes which are needed for authentication and File upload.
+
+> If you are adding Mateu-MDD to your project you will have to implement some methods.
+
+
