@@ -16,10 +16,9 @@ Now seriously, not everything that shines is gold.
 
 There are some drawbacks with MDD, specially when you want to do something out of the road. Also, you expect a nice looking result and it is difficult when you are dealing with an open source / non profit project.
 
-These are the challenges of this project. I would like to offer you a high quality open source framework to help you to develop faster and so have more time to spend with your family ;).
+These are the challenges of this project. I would like to offer you a high quality open source framework to help you to develop faster and so have more time to spend with your family ;)
  
 
-
-Besides looking at JPA annotation, it provides its own annotations for a fine grained control of the user interface. 
+ 
 
 I hope you like it ;)
