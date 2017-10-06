@@ -31,6 +31,7 @@ import javax.persistence.Id;
  */
 @Entity
 @Getter@Setter
+@CRUD(menu="/Admin/Currencies")
 public class Currency {
 
     @Id
@@ -46,6 +47,11 @@ public class Currency {
 }
 
 ```
+
+Note the `@CRUD(menu="/Admin/Currencies")` annotation. 
+
+Here is where we are stating where inside the application menu we want the link to our maintenance to be shown.
+
 
 You should also tell from where must your users maintain entities of type User.
 
