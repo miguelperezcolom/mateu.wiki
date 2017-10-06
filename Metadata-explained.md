@@ -1,4 +1,4 @@
-> aquí explicamos la estructura de la metadata que describe un mantenimiento
+> aquí explicamos la estructura de los metadatos que describen un mantenimiento
 
 # CRUD metadata
 
