@@ -67,7 +67,7 @@ Quite easy and straightforward, isn't it?
 
 Now, let's see what happens when we reference the entity Currency from another entity.
 
-Let's have a look at this other class:
+Let's have a look at this other class which references our Currency class in a ManyToOne relationship:
 
 ```java
 
@@ -103,6 +103,22 @@ public class Actor {
 ```
 
 
+The result is quite convenient:
+
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd04.png?raw=true)
+
+
+Mateu-MDD has been clever enough to detect that we are referencing a Currency entity and is showing a combo box to let us choose which Currency is the right one.
+
+Perfect. This is exactly what I expect to see.
+
+Everything in Mateu-MDD works in this way. It looks at our java classes using java reflection and infers the right component for each field.
+
+Besides looking at JPA annotations and at field types, Mateu-MDD provides additional annotations so we can modify the default behavior.
+
+With these annotations we can group fields inside a tab panel, we can say which fields are required, and more things.
+
+There is a complete list at the end of this manual.  
 
 
 > Mateu-MDD archetype provides you with some base classes which are needed for authentication and File upload.
