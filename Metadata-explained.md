@@ -176,7 +176,7 @@
 - _selected true or false
 
 
-# get(serverSideControllerKey, entityClassName, id)
+# get(entityClassName, id)
 
  Returns object content plus:
 
