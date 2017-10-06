@@ -63,6 +63,47 @@ And now the edition view, which is shown when we click on the link to edit a rec
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd03.png?raw=true)
 
 
+Quite easy and straightforward, isn't it?
+
+Now, let's see what happens when we reference the entity Currency from another entity.
+
+Let's have a look at this other class:
+
+```java
+
+/**
+ * holder for customers (e.g. a touroperator, a travel agency, ...)
+ *
+ * Created by miguel on 13/9/16.
+ */
+@Entity
+@Getter
+@Setter
+public class Actor {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private long id;
+
+    @Required
+    private String name;
+
+    private String businessName;
+
+    private String address;
+
+    @ManyToOne
+    private Currency currency;
+    
+    ...
+
+}
+
+
+```
+
+
+
 
 > Mateu-MDD archetype provides you with some base classes which are needed for authentication and File upload.
 
