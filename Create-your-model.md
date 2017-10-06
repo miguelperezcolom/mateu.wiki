@@ -47,6 +47,10 @@ public class Currency {
 
 ```
 
+You should also tell from where must your users maintain entities of type User.
+
+You can do it by annotating your entity or by explicitly stating it at your App class.
+
 > Mateu-MDD archetype provides you with some base classes which are needed for authentication and File upload.
 
 > If you are adding Mateu-MDD to your project you will have to implement some methods.
