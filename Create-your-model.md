@@ -52,10 +52,10 @@ Note the `@CRUD(menu="/Admin/Currencies")` annotation.
 
 Here is where we are stating where inside the application menu we want the link to our maintenance to be shown.
 
+Besides using the CRUD annotation to publish your entity views, you can explicitly state it at your App class.
 
-You should also tell from where must your users maintain entities of type User.
 
-You can do it by annotating your entity or by explicitly stating it at your App class.
+
 
 > Mateu-MDD archetype provides you with some base classes which are needed for authentication and File upload.
 
