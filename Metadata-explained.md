@@ -179,7 +179,7 @@
 
 # get(serverSideControllerKey, entityClassName, id)
 
- Returns object fields/values plus:
+ Returns object content plus:
 
 - _tostring toString()
 - _subtitle @Subtitle
