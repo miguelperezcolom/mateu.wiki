@@ -54,6 +54,10 @@ Here is where we are stating where inside the application menu we want the link 
 
 Besides using the CRUD annotation to publish your entity views, you can explicitly state it at your App class.
 
+Now we can run our app by issuing
+
+    mvn test -Ptest-locally
+
 And now we show the result when we run Mateu-MDD against our model. First, the list view:
 
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd02.png?raw=true)
