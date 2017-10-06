@@ -1,6 +1,6 @@
 This project is not anything new under the sun :(
 
-There are other awesome MDD frameworks out there.
+Fortunately there are other awesome MDD frameworks out there.
 
 I think the one that I like more is [OpenXava](http://www.openxava.org/).
 
