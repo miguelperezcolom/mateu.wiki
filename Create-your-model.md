@@ -1,6 +1,6 @@
 From now on you should be familiar to JPA.
 
-In a shot JPA is a java specification which states how to persist your java classes (entities) to a database. Basically you use one object (called EntityManager) to save and restore objects from your database. You define which objects are persistible by annotating their class with the @Entity annotation, and you can refine the mapping by annotating your classes fields.
+In a shot, JPA is a java specification which states how to persist your java classes (entities) to a database. Basically you use one object (called EntityManager) to save and restore objects from your database. You define which objects are persistible by annotating their class with the @Entity annotation, and you can refine the mapping by annotating your classes fields.
 
 So, you must first create your entities. For instance:
 
