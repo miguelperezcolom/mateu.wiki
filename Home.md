@@ -1,4 +1,4 @@
-**Mateu-MDD** is a framework to create awesome an reliable applications from our java classes at speed of light.
+**Mateu-MDD** is a framework to create awesome and reliable applications from our java classes at speed of light.
 
 It is a lightweight Model Driven Development, aka MDD.
 
