@@ -1,6 +1,6 @@
 So you have gone farther that the home page... well done!
 
-In the following pages we will see how to use the Mateu-MDD framework to create a full application.
+In the following pages we will see how to use the Mateu-MDD framework to create a complete application.
 
 By annotating your classes and something else you will be able to create a whole application, with a minimum effort.
 
