@@ -5,16 +5,17 @@ It is a lightweight Model Driven Development, aka MDD.
 So, you define your data model using annotated java classes (tipically JPA entities, though not only) or a database schema and Mateu-MDD inspects them to create on the fly an application (desktop, web or mobile) to maintain your data.
 
 
-
 ![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd01.png?raw=true)
 
 
+And also and as much important as development speed is that the resultant code is bullet proof. There are no mistakes and the app works as expected. My experience is that maintenances done with mdd never fail. As the written code is the minimum, there do not exist places to do coding mistakes.
 
 
 It's quite powerful. Isn't it? Did you ever did so much with so little?
 
 
 Now seriously, not everything that shines is gold. 
+
 
 There are some drawbacks with MDD, specially if you need to do something out of the road. Also, you expect a nice looking result and it is difficult when you are dealing with an open source / non profit project.
 
