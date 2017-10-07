@@ -2,6 +2,7 @@
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
   - [Create your model](Create-your-model)
+  - [Authentication and others](Authentication-and-others)
   - [Not only JPA](Not-only-JPA)
   - [Deploy](Deploy)
 - [Supported annotations list](Supported-annotations-list)
