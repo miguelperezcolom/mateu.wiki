@@ -1,3 +1,5 @@
+## JPA
+
 In short, JPA is a java specification which states how to persist your java classes (entities) to a database.
 
 Basically you use one object (an instance of EntityManager) to save and restore objects to and from your database. 
@@ -5,6 +7,8 @@ Basically you use one object (an instance of EntityManager) to save and restore 
 You define which objects are persistible by annotating their class with the @Entity annotation, and you can refine the mapping by annotating your classes fields.
 
 **If you do not want to use JPA please go to [Not only JPA](Not-only-JPA)**
+
+## Create our JPA entities
 
 If you are still here it means that you want to create views to maintain your JPA entities.
 
@@ -55,6 +59,8 @@ Here is where we are stating where inside the application menu we want the link 
 
 Besides using the CRUD annotation to publish your entity views, you can explicitly state it at your App class.
 
+## Run our app
+
 Now we can run our app by issuing
 
     mvn test -Ptest-locally
@@ -69,6 +75,8 @@ And now the editor view, which is shown when we click on the link to edit a reco
 
 
 Quite easy and straightforward, isn't it?
+
+## Non basic fields
 
 Now, let's see what happens when we reference the entity Currency from another entity.
 
@@ -126,11 +134,15 @@ Note how Mateu-MDD has also inferred a combo box for the PurchaseOrderSendingMet
 
 Everything in Mateu-MDD works in this way. It looks at our java classes using java reflection and infers the right component for each field.
 
+## Refining the presentation
+
 Besides looking at JPA annotations and at field types, Mateu-MDD provides additional annotations so we can modify the default behavior.
 
 With these annotations we can group fields inside a tab panel, we can say which fields are required, and more things.
 
 There is a complete list at the end of this manual.  
+
+## Collection fields
 
 Besides single value fields we can have collection fields. E.g. a List or a Map.
 
@@ -184,6 +196,8 @@ In both cases (@Table and @Owned) we can filter which columns must be shown and 
 > poner ejemplo
 
 
+## Map
+
 For map containers Mateu-MDD infers a table with the map key as the first column and the map value fields inside the rest of columns.
 
 > poner ejemplo 
@@ -193,6 +207,8 @@ If you want Mateu-MDD to ignore a field you just need to annotate it with the @I
 
 > poner ejemplo
 
+
+## Exposing methods
 
 Another special and interesting use case is when you want to publish a method so the user can call it.
 
@@ -261,7 +277,7 @@ And there are some return values which are treated in an special way:
 Data
 
 
-
+## End
 
 So far we have seen how to tell Mateu-MDD to publish CRUD views in our app menu for maintaining our JPA entities, we have seen what Mateu-MDD infers in some usual use cases and we have also seen how to publish methods so the user can call our server side logic.
 
