@@ -63,7 +63,7 @@ And now we show the result when we run Mateu-MDD against our model. First, the l
 
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd02.png?raw=true)
 
-And now the edition view, which is shown when we click on the link to edit a record:
+And now the editor view, which is shown when we click on the link to edit a record:
 
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd03.png?raw=true)
 
