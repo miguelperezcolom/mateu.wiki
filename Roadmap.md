@@ -13,5 +13,5 @@ The database schema source is already there, and I think it will be completed by
 
 The .Net port should be there by the end of 2019.
 
-I hope ;)
+If the force is with me ;)
 
