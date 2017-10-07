@@ -263,6 +263,7 @@ Data
 
 
 
+So far we have seen how to tell Mateu-MDD to publish CRUD views in our app menu for maintaining our JPA entities, we have seen what Mateu-MDD infers in some usual use cases and we have also seen how to publish methods so the user can call our server side logic.
 
 From now on you should have a look at the complete supported annotations list at ()[].
 
