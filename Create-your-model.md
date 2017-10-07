@@ -284,8 +284,4 @@ So far we have seen how to tell Mateu-MDD to publish CRUD views in our app menu 
 From now on you should have a look at the complete supported annotations list at ()[].
 
 
-> Mateu-MDD archetype provides you with some base classes which are needed for authentication and File upload.
-
-> If you are adding Mateu-MDD to your project you will have to implement some methods.
-
 
