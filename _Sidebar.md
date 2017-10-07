@@ -12,3 +12,4 @@
   - [Interfaces explained](Interfaces-explained)
   - [Logic behind JPQL creation](Logic-behind-JPQL-creation)
 - [Other MDD frameworks](Other-MDD-frameworks)
+- [Roadmap](Roadmap)
