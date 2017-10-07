@@ -2,7 +2,6 @@
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
   - [Create your model](Create-your-model)
-  - [Run](Run)
   - [Not only JPA](Not-only-JPA)
   - [Deploy](Deploy)
 - [Full annotations list](Full-annotations-list)
