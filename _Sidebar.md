@@ -4,7 +4,7 @@
   - [Create your model](Create-your-model)
   - [Not only JPA](Not-only-JPA)
   - [Deploy](Deploy)
-- [Full annotations list](Full-annotations-list)
+- [Supported annotations list](Supported-annotations-list)
 - [MDD at server side](MDD-service)
 - [How does it work](How-does-it-work)
 - [Metadata explained](Metadata-explained)
