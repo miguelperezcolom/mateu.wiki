@@ -169,13 +169,97 @@ We will see:
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd07.png?raw=true)
 
 
+I we annotate the list with the @Table annotation Mateu-MDD will infer a table to show the list contents.
+
+> poner ejemplo
+
+
 If we annotate our list with the @Owned annotation Mateu-MDD will create a table with the options to add, edit or remove the records.
 
- 
+> poner ejemplo
+
+
+In both cases (@Table and @Owned) we can filter which columns must be shown and we can state which columns must be totalized.  
+
+> poner ejemplo
+
+
+For map containers Mateu-MDD infers a table with the map key as the first column and the map value fields inside the rest of columns.
+
+> poner ejemplo 
+
+
+If you want Mateu-MDD to ignore a field you just need to annotate it with the @Ignored annotation.
+
+> poner ejemplo
+
+
+Another special and interesting use case is when you want to publish a method so the user can call it.
+
+By annotating a method with the @Action annotation Mateu-MDD will infer a button in the view.
+
+If the method is an static method inside a JPA entity Mateu-MDD will show the button at the list view of the CRUD, while if it is a non-static method Mateu-MDD will shoe the button at the editor view of the CRUD.
+
+For instance
+
+```java
+
+    @Action(name = "Purchase")
+    public void checkPurchase(EntityManager em) throws Throwable {
+        if (!isAlreadyPurchasedBefore() && isAlreadyPurchased()) {
+...
+
+        } else {
+            throw new Throwable("Nothing changed. No need to purchase again");
+        }
+    }
+
+```
+
+Will generate:
+
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd08.png?raw=true)
+
+
+Note that if the method throws an exception an error message will be shown to the user.
+
+
+If the method has parameters Mateu-MDD will show a dialog asking the user to enter the values.
+
+For instance:
+
+```java
+
+    @Action(name = "Send pickup times")
+    public static void sendPickupTimes(EntityManager em, Data parameters, @Parameter(name = "Email")@Required String toEmail, @Parameter(name = "Msg") String msg) throws Throwable {
+        
+        ...
+
+    }
+```
+
+Will result in:
+
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd09.png?raw=true)
+
+
+There are some special parameters that Mateu-MDD treats in an special way:
+
+entitymanager
+userdata
+List<selection>
+Data en estático
+Data en no estático
+
+And there are some return values which are treated in an special way:
+
+Data
 
 
 
-@Ignored
+
+
+From now on you should have a look at the complete supported annotations list at ()[].
 
 
 > Mateu-MDD archetype provides you with some base classes which are needed for authentication and File upload.
