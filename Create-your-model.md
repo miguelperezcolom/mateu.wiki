@@ -132,6 +132,51 @@ With these annotations we can group fields inside a tab panel, we can say which 
 
 There is a complete list at the end of this manual.  
 
+Besides single value fields we can have collection fields. E.g. a List or a Map.
+
+When this happens Mateu-MDD will perform in different ways according to the context.
+
+If a list is annotated with the @ElementCollection annotation Mateu-MDD will infer a textarea and will translate each line inside the text to values inside our list.
+
+E.g.
+
+```java
+
+    @ElementCollection
+    private List<String> aliases = new ArrayList<>();
+
+```
+
+Will result in:
+
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd06.png?raw=true)
+
+
+If it is a list annotated with the @OneToMany or with the @ManyToMany annotations Mateu-MDD will infer a list builder to let the user choose which element to include in the list.
+
+With this code:
+
+```java
+
+    @OneToMany
+    private List<Actor> targets = new ArrayList<>();
+
+
+```
+
+We will see:
+
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd07.png?raw=true)
+
+
+If we annotate our list with the @Owned annotation Mateu-MDD will create a table with the options to add, edit or remove the records.
+
+ 
+
+
+
+@Ignored
+
 
 > Mateu-MDD archetype provides you with some base classes which are needed for authentication and File upload.
 
