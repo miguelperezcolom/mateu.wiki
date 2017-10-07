@@ -231,7 +231,12 @@ For instance:
 ```java
 
     @Action(name = "Send pickup times")
-    public static void sendPickupTimes(EntityManager em, Data parameters, @Parameter(name = "Email")@Required String toEmail, @Parameter(name = "Msg") String msg) throws Throwable {
+    public static void sendPickupTimes(
+              EntityManager em, 
+              Data parameters, 
+              @Parameter(name = "Email")@Required String toEmail, 
+              @Parameter(name = "Msg") String msg
+         ) throws Throwable {
         
         ...
 
@@ -248,8 +253,8 @@ There are some special parameters that Mateu-MDD treats in an special way:
 entitymanager
 userdata
 List<selection>
-Data en estático
-Data en no estático
+Data en estático -> parámetros
+Data en no estático -> datos
 
 And there are some return values which are treated in an special way:
 
