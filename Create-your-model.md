@@ -99,6 +99,8 @@ public class Actor {
 
     @ManyToOne
     private Currency currency;
+
+    private PurchaseOrderSendingMethod ordersSendingMethod;
     
     ...
 
@@ -116,6 +118,11 @@ The result is quite convenient:
 Mateu-MDD has been clever enough to detect that we are referencing a Currency entity and is showing a combo box to let us choose which Currency is the right one.
 
 Perfect. This is exactly what I expect to see.
+
+Note how Mateu-MDD has also inferred a combo box for the PurchaseOrderSendingMethod enumeration:
+
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd05.png?raw=true)
+
 
 Everything in Mateu-MDD works in this way. It looks at our java classes using java reflection and infers the right component for each field.
 
