@@ -7,7 +7,7 @@ This is my roadmap:
 
 I know, there are not dates, but please be patient.
 
-Mateu-MDD is already in production in some projects and I think the JPA source will be complete by June 2018.
+Mateu-MDD is already in production in some projects and I think the JPA source will be complete by 2Q2018.
 
 The database schema source is already there, and I think it will be completed by the end of 2018.
 
