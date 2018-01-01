@@ -673,26 +673,62 @@ FIELD
 
 ```
 
-## @Badges
+## @Parameter
 
 ### Description
 
+Use it to state a parameter's caption
+
 ### Scope
 
+PARAMETER
+
 ### Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|name|String|The parameter caption/label|
 
 ### Example
 
 
-## @Badges
+```java
 
+    @Action(name = "Create token")
+    public void createToken(EntityManager em, @NotNull @Parameter(name = "Agency") Actor a
+            , @Parameter(name = "Hotel") Hotel h) throws IOException {
+        AuthToken t = new AuthToken();
+        em.persist(t);
+        t.setActor(a);
+        t.setHotel(h);
+        t.setUser(this);
+        t.setMaturity(null);
+        t.setActive(true);
+
+        t.setId(t.createId(this));
+    }
+
+```
+
+## @Private
 ### Description
-
+Use it when you want a view to be private 
 ### Scope
-
+TYPE
 ### Parameters
-
+None
 ### Example
+
+```java
+
+@Entity
+@Private
+@Table(name = "_USER")
+@Getter@Setter
+public class User {
+
+
+```
 
 
 ## @Badges
