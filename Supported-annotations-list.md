@@ -645,4 +645,5 @@ None
 
 ### Example
 
-> tanto las anotaciones de mateu mdd como las de jpa
+
+# JPA and validation supported annotations
