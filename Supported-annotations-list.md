@@ -103,16 +103,30 @@ FIELD
     private String icon;
 ```
 
-## @Badges
+## @DoNotIncludeSeparator
 
 ### Description
 
+Use it when you want to override the default behaviour of Mateu-MDD, which adds a separator to embedded object fields. 
+
 ### Scope
+
+FIELD, PARAMETER
 
 ### Parameters
 
-### Example
+None
 
+### Example
+```java
+
+    @Tab("Terms")
+    @DoNotIncludeSeparator
+    @Column(name = "terms_hotel")
+    @Convert(converter = HotelContractPhotoConverter.class)
+    private HotelContractPhoto terms;
+
+```
 
 ## @Badges
 
