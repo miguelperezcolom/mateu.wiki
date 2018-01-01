@@ -407,16 +407,35 @@ FIELD
 
 ```
 
-## @Badges
+## @MapLabels
 
 ### Description
 
+Captions (or labels) for a map field.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|labelForKey|String|Label for the key|
+|labelForValue|String|Label for the value|
+
+
 ### Example
 
+```java
+
+    @ElementCollection
+    @MapLabels(labelForKey = "Moneda", labelForValue = "Usuario")
+    @KeyClass(Currency.class)
+    @ValueClass(User.class)
+    private Map<String, String> currencyUser = new HashMap<>();
+
+```
 
 ## @Badges
 
