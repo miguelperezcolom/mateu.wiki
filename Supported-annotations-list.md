@@ -567,27 +567,56 @@ FIELD
 
 ```
 
-## @Badges
+## @Order
 
 ### Description
 
+Use it to state the appearance of a field inside the order part of the JPQL query used in the list view.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|desc|boolean|If true the order will be descendant, otherwise ascendant|
+|priority|int|In which part of the ordering clause it must appear|
+
 ### Example
 
+```java
 
-## @Badges
+    @Order(desc = true, priority = 10)
+    private long id;
+
+```
+
+
+## @Output
 
 ### Description
 
+Use it to state that this field must appear as a read only value in the editor form.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+None
+
 ### Example
 
+```java
+
+    @Embedded
+    @Output
+    private Audit audit = new Audit();
+
+```
 
 ## @Badges
 
