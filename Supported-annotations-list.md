@@ -255,16 +255,33 @@ public abstract class AbstractTask {
 
 ```
 
-## @Badges
+## @KeyClass
 
 ### Description
 
+Use it to state which class should be used to create a combo for choosing the key value. 
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|value|Class|Entities used to fill the combo. Value will be taken from the @Id field|
+
 ### Example
 
+```java
+
+    @ElementCollection
+    @MapLabels(labelForKey = "Moneda", labelForValue = "Usuario")
+    @KeyClass(Currency.class)
+    @ValueClass(User.class)
+    private Map<String, String> currencyUser = new HashMap<>();
+
+```
 
 ## @Badges
 
