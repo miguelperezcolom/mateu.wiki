@@ -645,28 +645,33 @@ FIELD
 
 ```
 
-
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-
-
-## @Badges
+## @OwnedList
 
 ### Description
 
+Use it to state that the referenced objects are edited inside this editor form, as a table.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|fields|String|Comma separated list of columns|
+|label|String|Comma separated list of labels for columns|
+|totalize|String|Comma separated list of columns which must be totalized|
+
 ### Example
 
+```java
+
+    @OneToMany
+    @OwnedList
+    private List<InvoiceLine> lines = new ArrayList<>();
+
+```
 
 ## @Badges
 
