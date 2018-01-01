@@ -465,27 +465,54 @@ public class AuthToken {
 
 ```
 
-## @Badges
+## @NotInEditor
 
 ### Description
 
+Use it when you want a field not to be shown in the editor view.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+None
+
 ### Example
 
+```java
 
-## @Badges
+    @NotInEditor
+    @ListColumn
+    @CellStyleGenerator(IconCellStyleGenerator.class)
+    private String icon;
+
+```
+
+## @NotInList
 
 ### Description
 
+Use it when you a want a field not to be shown in a lit view columns. 
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+None
+
 ### Example
 
+```java
+
+    @ManyToOne
+    @NotInList
+    private TransferPoint alternatePointForShuttle;
+
+```
 
 ## @Badges
 
