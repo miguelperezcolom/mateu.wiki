@@ -79,16 +79,29 @@ FIELD, PARAMETER
     }
 ```
 
-## @Badges
+## @CellStyleGenerator
 
 ### Description
 
+Use it to state a CellStyleGenerator for a field column.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|value|Class|Class implementing the CellStyleGenerator interface|
+
 ### Example
 
+```java
+    @ListColumn
+    @CellStyleGenerator(IconCellStyleGenerator.class)
+    private String icon;
+```
 
 ## @Badges
 
