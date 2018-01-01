@@ -754,16 +754,29 @@ public class HotelCategory {
 
 ```
 
-## @Badges
-
+## @SameLine
 ### Description
-
+By default fields are shown in a new line. Use it to override the default behaviour and sow this filed in the same line as the previous field.
 ### Scope
-
+FIELD, PARAMETER
 ### Parameters
-
+None
 ### Example
 
+```java
+    
+    private String pop3Host;
+
+    @SameLine
+    private String pop3User;
+
+    @SameLine
+    private String pop3Password;
+
+    @SameLine
+    private String pop3ReboundToEmail;
+
+```
 
 ## @Badges
 
