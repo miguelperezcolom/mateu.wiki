@@ -200,16 +200,27 @@ FIELD, PARAMETER
 
 ```
 
-## @Badges
-
+## @Ignored
 ### Description
+
+Use it to state that a field should not be shown neither at the search list nor at the edition form.
 
 ### Scope
 
+FIELD
+
 ### Parameters
+
+None
 
 ### Example
 
+```java
+
+    @Ignored
+    private String password;
+
+```
 
 ## @Badges
 
