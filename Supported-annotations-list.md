@@ -2,7 +2,8 @@
 
 
 ## @Action
-
+### Description
+Use this annotation to publish a method. 
 ### Scope
 METHOD
 ### Parameters
@@ -23,13 +24,54 @@ METHOD
 ```
  
 
+
+## @Badges
+### Description
+Use this annotation to state that a method is returning a list of badges to be shown at the top of the page.
+### Scope
+METHOD
+### Parameters
+None
+### Example
+```java
+    @Badges
+    public List<Data> getBadges() {
+        List<Data> l = new ArrayList<>();
+        l.add(new Data("_css", "brown", "_value", "" + getTotalNetValue()));
+        String s = "";
+        ProcessingStatus v = getProcessingStatus();
+        if (v != null) switch (v) {
+            case INITIAL:
+            case DATA_OK: s = "azul"; break;
+            case PURCHASEORDERS_SENT:
+            case PURCHASEORDERS_READY: s = "naranja"; break;
+            case PURCHASEORDERS_CONFIRMED: s = "verde"; break;
+            case PURCHASEORDERS_REJECTED: s = "rojo"; break;
+        }
+        l.add(new Data("_css", s, "_value", "" + getProcessingStatus()));
+        return l;
+    }
+```
+
+## @Badges
+
 ### Description
 
-Use this annotation to publish a method. 
+### Scope
 
-|Annotation name   |  Scope | Comments |
-|---|---|---|
-| Action  | METHOD  | Publish a button  |
+### Parameters
+
+### Example
+
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
 
 
 > tanto las anotaciones de mateu mdd como las de jpa
