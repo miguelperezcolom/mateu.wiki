@@ -1,4 +1,4 @@
-> lista de las anotaciones, sus parámetros y para que sirven
+# Propietary annotations list
 
 
 ## @Action
