@@ -370,16 +370,42 @@ FIELD
 
 ```
 
-## @Badges
+## @ListColumns
 
 ### Description
 
+Holder for a list of @ListColumn, as @ListColumn can happen several times for the same field.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|value|ListColumn[]|The list of @ListColumn annotations|
+
+
 ### Example
 
+```java
+
+    @Tab("General")
+    @FullWidth
+    @ManyToOne
+    @NotNull
+    @SearchFilter(value="Booking Id", field = "id")
+    @SearchFilter(field = "agencyReference")
+    @SearchFilter(field = "agency")
+    @ListColumn(value="Boking", field = "id")
+    @ListColumn(field = "agencyReference", width = 150)
+    @ListColumn(field = "agency", width = 150)
+    @SearchFilter(field = "leadName")
+    @ListColumn(field = "leadName")
+    private Booking booking;
+
+```
 
 ## @Badges
 
