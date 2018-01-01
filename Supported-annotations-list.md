@@ -731,16 +731,28 @@ public class User {
 ```
 
 
-## @Badges
-
+## @QLForCombo
 ### Description
-
+By default a combo is used to view ManyToOne references. Use this annotation when you want to override the default JPQL sentence used to fill the combo. 
 ### Scope
-
+TYPE
 ### Parameters
-
+|Name|Type|Description|
+|---|---|---|
+|ql|String|The JPQL sentence|
 ### Example
+```java
 
+@Entity
+@Getter
+@Setter
+@QLForCombo(ql = "select x.code, x.name.es from HotelCategory x order by x.name.es")
+public class HotelCategory {
+
+    @Id
+    private String code;
+
+```
 
 ## @Badges
 
