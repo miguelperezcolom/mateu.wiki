@@ -340,16 +340,35 @@ None
 
 ```
 
-## @Badges
+## @ListColumn
 
 ### Description
 
+Use it when you want to state that the annotated field should be used to create a column at the list view.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|value|String|The column caption|
+|ql|String|Use it to override the default generated jpql for this column|
+|field|String|Use it when you want to show a nested field|
+|order|boolean|Use it if you want this field to be included in the order part of the JPQL statement|
+|width|int|With of the column, in pixels|
+
+
 ### Example
 
+```java
+
+    @ListColumn("Name")
+    private String name;
+
+```
 
 ## @Badges
 
