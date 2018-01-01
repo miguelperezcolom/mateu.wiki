@@ -437,16 +437,33 @@ FIELD
 
 ```
 
-## @Badges
+## @NewNotAllowed
 
 ### Description
 
+Use it to avoid showing the "New" button in the list view.
+
 ### Scope
+
+TYPE
 
 ### Parameters
 
+None
+
 ### Example
 
+```java
+
+@Entity
+@Getter@Setter
+@NewNotAllowed
+public class AuthToken {
+
+    @Id
+    private String id;
+
+```
 
 ## @Badges
 
