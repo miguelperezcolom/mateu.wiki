@@ -283,16 +283,34 @@ FIELD
 
 ```
 
-## @Badges
+## @KeyQL
 
 ### Description
 
+Use it when you want to show a combo for choosing the key value inside a map entry.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|value|String|JPQL sentence used to fill the combo. Value will be taken from the first column|
+
+
 ### Example
 
+```java
+
+    @ElementCollection
+    @MapLabels(labelForKey = "Moneda", labelForValue = "Usuario")
+    @KeyQL("select x.isoCode, x.name from Currency x order by x.name")
+    @ValueClass(User.class)
+    private Map<String, String> currencyUser = new HashMap<>();
+
+```
 
 ## @Badges
 
