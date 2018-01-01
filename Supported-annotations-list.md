@@ -312,16 +312,33 @@ FIELD
 
 ```
 
-## @Badges
+## @Links
 
 ### Description
 
+Use it annotate a method which is returning a list of links which must be shown under the editor header.
+
 ### Scope
+
+METHOD
 
 ### Parameters
 
+None
+
 ### Example
 
+```java
+
+    @Links
+    public List<MDDLink> getLinks() {
+        List<MDDLink> l = new ArrayList<>();
+        l.add(new MDDLink("Purchase Orders", PurchaseOrder.class, 
+                   ActionType.OPENLIST, new Data("sendingTasks.id", getId())));
+        return l;
+    }
+
+```
 
 ## @Badges
 
