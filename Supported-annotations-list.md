@@ -618,15 +618,32 @@ None
 
 ```
 
-## @Badges
+## @Owned
 
 ### Description
 
+Use it to state that the referenced object is edited inside this editor form.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|fields|String|Comma separated list of fields|
+|label|String|Comma separated list of labels for fields|
+
 ### Example
+
+```java
+
+    @ManyToOne(cascade = CascadeType.ALL)
+    @Owned
+    private Propiedad hijo;
+
+```
 
 
 ## @Badges
