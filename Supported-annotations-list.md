@@ -514,27 +514,58 @@ None
 
 ```
 
-## @Badges
+## @OptionsClass
 
 ### Description
 
+Use this annotation when you want the user to choose from a list of entities. The field annotated with @Id will be used.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|value|Class|Entity class to fill the combo|
+
+
 ### Example
 
+```java
 
-## @Badges
+    @OptionsClass(RoomType.class)
+    private String room;
+
+```
+
+
+## @OptionsQL
 
 ### Description
 
+Use this annotation when you want the user to choose from the result of JPQL query. The first column will be used.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|value|String|The JPQL sentence used to fill the combo|
+
+
 ### Example
 
+```java
+
+    @OptionsQL("select x.code, x.name from RoomType x order by x.name")
+    private String room;
+
+```
 
 ## @Badges
 
