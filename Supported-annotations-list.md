@@ -222,16 +222,38 @@ None
 
 ```
 
-## @Badges
+## @Indelible
 
 ### Description
 
+Use it to state that no "Delete" button should be shown.
+
 ### Scope
+
+TYPE
 
 ### Parameters
 
+None
 ### Example
 
+```java
+
+/**
+ * Created by miguel on 28/4/17.
+ */
+@Entity(name = "Task")
+@Getter
+@Setter
+@NewNotAllowed
+@Indelible
+public abstract class AbstractTask {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private long id;
+
+```
 
 ## @Badges
 
