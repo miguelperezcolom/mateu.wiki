@@ -151,16 +151,27 @@ None
 
 ```
 
-## @Badges
+## @FullWidth
 
 ### Description
 
+Use it when you want to state that the annotated field must be full width (as wide as the screen).
+
 ### Scope
 
-### Parameters
+FIELD, PARAMETER, METHOD
 
+### Parameters
+None
 ### Example
 
+```java
+
+    @FullWidth
+    @ElementCollection
+    private List<String> akas = new ArrayList<>();
+
+```
 
 ## @Badges
 
