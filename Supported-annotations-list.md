@@ -173,16 +173,32 @@ None
 
 ```
 
-## @Badges
+## @Help (no implementado!)
 
 ### Description
 
+Use it to state a help message for the annotated field.
+
 ### Scope
+
+FIELD, PARAMETER
 
 ### Parameters
 
+|Name|Type|Description|
+|---|---|---|
+|value|String|Help message|
+
+
 ### Example
 
+```java
+
+    @SearchFilter
+    @Help("Full name of the user")
+    private String name;
+
+```
 
 ## @Badges
 
