@@ -128,16 +128,28 @@ None
 
 ```
 
-## @Badges
+## @EndTabs
 
 ### Description
 
+Use it when you want to close a tabs element. By default it would be closed with te las field of the class.
+
 ### Scope
+
+FIELD
 
 ### Parameters
 
+None
+
 ### Example
 
+```java
+
+    @EndTabs
+    private String address;
+
+```
 
 ## @Badges
 
