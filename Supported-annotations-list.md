@@ -879,59 +879,159 @@ None
 ```
 
 ## Separator
-
 ### Description
-
+Used to add a separator before this field.
 ### Scope
-
+FIELD, PARAMETER
 ### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|String|Caption/label|
 
 ### Example
-## @Badges
 
+```java
+
+    @Separator("More data")
+    private String email;
+
+```
+
+
+## @Show
 ### Description
-
+Used to include the result of calling a method as an output field.
 ### Scope
-
+METHOD
 ### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|String|Caption/label for this pseudo field|
 
 ### Example
-## @Badges
 
+```java
+
+    @Show("Texto")
+    public String test2() {
+        return "Hola!!!";
+    }
+
+
+```
+
+
+## @ShowAsHtml
 ### Description
-
+Same as @Show, but the resulting text is parsed as html.
 ### Scope
-
+METHOD
 ### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|String|Caption/label for this pseudo field|
 
 ### Example
-## @Badges
 
+```java
+
+    @ShowAsHtml("Método")
+    public String metodo() {
+        return "<h1>Hola!!!</h1>";
+    }
+
+```
+
+
+## @StartTabs
 ### Description
-
+Use it to start a new tabs container inside a parent tab.
 ### Scope
-
+FIELD
 ### Parameters
+None
+### Example
+
+```java
+
+    @StartTabs
+    @FullWidth
+    @Tab("General")
+    private String currencyIsoCode;
+
+```
+
+## @Stereotype
+### Description
+Use it to show this field wtih a different behaviour
+### Scope
+FIELD
+### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|Class|A converter class|
 
 ### Example
-## @Badges
 
+```java
+
+    @Stereotype(Converter1.class)
+    private String a;
+
+```
+
+```java
+
+public class Converter1 implements Converter<String, Integer> {
+
+
+    @Override
+    public Integer load(String from) {
+        return (from != null)?Integer.parseInt(from):null;
+    }
+
+    @Override
+    public String save(Integer from) {
+        return (from != null)?"" + from:null;
+    }
+}
+
+```
+
+## @Subtitle
 ### Description
-
+The annotated method will be called to guess the editor view subtitle.
 ### Scope
-
+METHOD
 ### Parameters
-
+None
 ### Example
-## @Badges
 
-### Description
+```java
 
-### Scope
+    @Subtitle
+    public String getSubitle() {
+        String s = super.toString();
+        TransferService r = null;
+        for (Service sv : getBooking().getServices()) {
+            if (sv.getId() != getId() && sv instanceof TransferService) {
+                r = (TransferService) sv;
+                break;
+            }
+        }
+        s += ". ";
+        if (r != null) {
+            if (TransferDirection.OUTBOUND.equals(r.getDirection())) s += "Returns " + r.getFlightTime().format(DateTimeFormatter.ofPattern("yyyy-MM-dd hh:mm")) + ". ";
+            else  s += "Arrives " + r.getFlightTime().format(DateTimeFormatter.ofPattern("yyyy-MM-dd hh:mm")) + ". ";
+        } else s += "This is the only service in this booking. ";
+        if (isArrivalNoShow()) {
+            s += "Arrival was no show. ";
+        }
+        return s;
+    }
 
-### Parameters
+```
 
-### Example
 ## @Badges
 
 ### Description
