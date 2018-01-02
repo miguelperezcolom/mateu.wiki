@@ -1288,5 +1288,25 @@ None
 
 ```
 
+## @Wizard
+### Description
+Use it on a parameter to state that a wizard should be used to fill a Data parameter.
+### Scope
+PARAMETER
+### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|Class|A class extending BaseServerSideWizard|
+
+### Example
+
+```java
+
+    @Action(name = "Test wizard")
+    public void testWizard(@Wizard(MiWizard.class) Data parametros) {
+        System.out.println("parametros = " + parametros);
+    }
+
+```
 
 # JPA and validation supported annotations
