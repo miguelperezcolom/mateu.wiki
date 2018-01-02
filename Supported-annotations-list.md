@@ -778,6 +778,115 @@ None
 
 ```
 
+## @SearchFilter
+### Description
+Use it to state that a field should be used as a search filter at the list view.
+### Scope
+FIELD
+### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|String|Caption/label|
+|ql|String|The JPQL sentence|
+|field|String|Used to state a nested field when it is an entity reference|
+|exactMatch|String|By default all string matches are ilike '%xxx%' (contains and case insensitive). If true then the match must be exact|
+### Example
+
+```java
+
+    @ListColumn("Name")
+    @NotNull
+    @SearchFilter
+    private String name;
+
+```
+## @SearchFilterIsNull
+### Description
+Same as @SearchFilter, but it shows a checkbox and, when marked, a "is null" filter is added to the JPQL sentence.
+### Scope
+FIELD
+### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|String|Caption/label|
+|ql|String|The JPQL sentence|
+|field|String|Used to state a nested field when it is an entity reference|
+
+### Example
+
+```java
+
+    @ManyToOne
+    @SearchFilter
+    @SearchFilterIsNull(value = "Unmapped")
+    private TransferPoint point;
+
+```
+
+
+## @SearchFilters
+### Description
+Used to contain several @SearchFilter annotations.
+### Scope
+FIELD
+### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|SearchFilter[]|A list of @SearchFilter annotations|
+
+### Example
+
+```java
+
+    @Tab("General")
+    @FullWidth
+    @ManyToOne
+    @NotNull
+    @SearchFilter(value="Booking Id", field = "id")
+    @SearchFilter(field = "agencyReference")
+    @SearchFilter(field = "agency")
+    @ListColumn(value="Boking", field = "id")
+    @ListColumn(field = "agencyReference", width = 150)
+    @ListColumn(field = "agency", width = 150)
+    @SearchFilter(field = "leadName")
+    @ListColumn(field = "leadName")
+    private Booking booking;
+
+```
+
+## @Selection
+### Description
+Used to state that a List<Data> with the selected items at the list view must be injected at the annotated parameter.
+### Scope
+PARAMETER
+### Parameters
+None
+### Example
+```java
+
+    @Action(name = "Price")
+    public static void price(EntityManager em, @Selection List<Data> selection) {
+        for (Data d : selection) {
+            PurchaseOrder po = em.find(PurchaseOrder.class, d.get("_id"));
+            try {
+                po.price(em);
+            } catch (Throwable e) {
+                e.printStackTrace();
+            }
+        }
+    }
+
+```
+
+## Separator
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
 ## @Badges
 
 ### Description
@@ -787,6 +896,239 @@ None
 ### Parameters
 
 ### Example
+## @Badges
 
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
+## @Badges
+
+### Description
+
+### Scope
+
+### Parameters
+
+### Example
 
 # JPA and validation supported annotations
