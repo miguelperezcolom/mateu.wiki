@@ -1091,6 +1091,23 @@ None
 
 ```
 
+## @Unmodifiable
+### Description
+Use it on fields which can only be edited for new records, not when modifying an existing entity.
+### Scope
+FIELD
+### Parameters
+None
+### Example
+
+```java
+
+    @Unmodifiable
+    private String xxx;
+
+```
+
+
 ## @UseAutocompleteToSelect (COMPROBAR QUE FUNCIONA)
 ### Description
 For a ManyToOne relation, use autocomplete instead of a combo to select the referenced entity. It will search inside the "name" field, if present.
@@ -1271,22 +1288,5 @@ None
 
 ```
 
-## @Wizard
-### Description
-Use 
-### Scope
-FIELD, PARAMETER
-### Parameters
-|Name|Type|Description|
-|---|---|---|
-|value|Class|A class extending BaseServerSideWizard|
-
-### Example
-
-```java
-
-FALTA EJEMPLO
-
-```
 
 # JPA and validation supported annotations
