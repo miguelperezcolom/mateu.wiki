@@ -1174,158 +1174,119 @@ FIELD
 
 ```
 
-## @Badges
-
+## @UseIdToSelect
 ### Description
-
+For a ManyToOne relation, use an id base autocomplete field instead of a combo to select the referenced entity. It will search inside the @Id annotated field, if present.
 ### Scope
-
+TYPE
 ### Parameters
+|Name|Type|Description|
+|---|---|---|
+|ql|String|JPQL sentence to use, replacing xxxx by the text field content|
 
 ### Example
-## @Badges
 
+```java
+
+/**
+ * holder for booking. Basically a booking locator associated with a customer, under which we will
+ * keep a list of booked services, charges, etc
+ *
+ * Created by miguel on 13/9/16.
+ */
+@Entity
+@Getter
+@Setter
+@UseIdToSelect(ql = "select x.id, concat(x.leadName, ' - ', x.agency.name, ' - ', x.id) as text from Booking x where x.id = xxxx")
+public class Booking implements WithTriggers {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @SearchFilter
+    @Order(desc = true, priority = 10)
+    private long id;
+
+    @Embedded
+    @Output
+    @SearchFilter(field="created")
+    @SearchFilter(field="modified")
+    private Audit audit;
+
+
+```
+
+
+## @ValueClass
 ### Description
-
+In a Map or a List field, use stated class to present a combo of possible values. Target class @Id annotated field will be used to fill the value part of the map field.
 ### Scope
-
+FIELD
 ### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|Class|The target type|
 
 ### Example
-## @Badges
 
+```java
+
+    @ElementCollection
+    @ValueClass(RoomType.class)
+    private List<String> habitaciones = new ArrayList<>();
+
+```
+
+## @ValueQL
 ### Description
-
+In a Map or a List field, use stated JPQL sentence to present a combo of possible values.
 ### Scope
-
+FIELD
 ### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|String|The JPQL sentence to be used to fill the combo|
+### Example
+
+```java
+
+    @ElementCollection
+    @ValueQL("select x.id, x.name from RoomType x order by x.name")
+    private List<String> habitaciones = new ArrayList<>();
+
+```
+
+## @WeekDays
+### Description
+Use it on a bool[] field to state that it is a week days flags container.
+### Scope
+FIELD
+### Parameters
+None
+### Example
+
+```java
+
+    @WeekDays
+    private boolean[] weekDays = {false, false, false, false, false, false, false};
+
+```
+
+## @Wizard
+### Description
+Use 
+### Scope
+FIELD, PARAMETER
+### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|Class|A class extending BaseServerSideWizard|
 
 ### Example
-## @Badges
 
-### Description
+```java
 
-### Scope
+FALTA EJEMPLO
 
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
-## @Badges
-
-### Description
-
-### Scope
-
-### Parameters
-
-### Example
+```
 
 # JPA and validation supported annotations
