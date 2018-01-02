@@ -1021,8 +1021,14 @@ None
         }
         s += ". ";
         if (r != null) {
-            if (TransferDirection.OUTBOUND.equals(r.getDirection())) s += "Returns " + r.getFlightTime().format(DateTimeFormatter.ofPattern("yyyy-MM-dd hh:mm")) + ". ";
-            else  s += "Arrives " + r.getFlightTime().format(DateTimeFormatter.ofPattern("yyyy-MM-dd hh:mm")) + ". ";
+            if (TransferDirection.OUTBOUND.equals(r.getDirection())) s += "Returns " 
+              + r.getFlightTime().format(
+                     DateTimeFormatter.ofPattern("yyyy-MM-dd hh:mm")) 
+              + ". ";
+            else  s += "Arrives " + 
+              r.getFlightTime().format(
+                     DateTimeFormatter.ofPattern("yyyy-MM-dd hh:mm")) 
+              + ". ";
         } else s += "This is the only service in this booking. ";
         if (isArrivalNoShow()) {
             s += "Arrival was no show. ";
@@ -1032,33 +1038,58 @@ None
 
 ```
 
-## @Badges
-
+## @Tab
 ### Description
-
+Use it to start a tab containing the following fields.
 ### Scope
-
+FIELD
 ### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|String|The tab caption/label|
 
 ### Example
-## @Badges
 
+```java
+
+    @Tab("Listas")
+    @FullWidth
+    @ElementCollection
+    private List<String> akas = new ArrayList<>();
+
+```
+
+## @Table
 ### Description
-
+Use it to show a table containing the list elements instead of showing a grid (with a scrollbar).
 ### Scope
-
+FIELD
 ### Parameters
+|Name|Type|Description|
+|---|---|---|
+|fields|String|Comma separated list of columns|
+|label|String|Comma separated list of labels for columns|
+|totalize|String|Comma separated list of columns which must be totalized|
 
 ### Example
-## @Badges
 
+NO IMPLEMENTADO TODAVÍA
+
+## @TextArea
 ### Description
-
+Use it on String fields when you want a textarea to be used instead of a simple text field.
 ### Scope
-
+FIELD, PARAMETER
 ### Parameters
-
+None
 ### Example
+
+```java
+
+
+
+```
+
 ## @Badges
 
 ### Description
