@@ -2,6 +2,7 @@
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
   - [Create your model](Create-your-model)
+  - [Organize your app](Organize-your-app)
   - [Views](Views)
   - [Wizards](Wizards)
   - [Parameter injection](Parameter-injection)
