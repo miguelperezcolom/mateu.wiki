@@ -4,6 +4,7 @@
   - [Create your project](Create-your-project)
   - [Create your model](Create-your-model)
   - [Views](Views)
+  - [Wizards](Wizards)
   - [Parameter injection](Parameter-injection)
   - [Authentication and others](Authentication-and-others)
   - [Not only JPA](Not-only-JPA)
