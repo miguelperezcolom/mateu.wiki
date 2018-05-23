@@ -37,4 +37,11 @@ mvn jetty:run
 
 After some seconds, your mateu mdd app will be available at http://localhost:8080
 
+
+And that's all!
+
+Now you have your own project and can start creating your own entities, actions and menus.
+
+In next chapters we will do deeper to know what can Mateu-MDD do for us.
+
  
