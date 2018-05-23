@@ -2,7 +2,9 @@ To create your mateu mdd project you just have to use the provided archetype:
 
 
 ```
-mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes -DarchetypeArtifactId=mdd-archetype -DarchetypeVersion=0.0.1
+mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes \
+-DarchetypeArtifactId=mdd-archetype \
+-DarchetypeVersion=0.0.1
 ```
 
 This archetype works against a postgresql database, so it must be available at
