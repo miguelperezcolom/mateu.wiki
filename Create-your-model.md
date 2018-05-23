@@ -112,7 +112,7 @@ public class MyApp extends BaseMDDApp {
 
 Now we can run our app by issuing
 
-    mvn test -Ptest-locally
+    mvn jetty:run
 
 And now we show the result when we run Mateu-MDD against our model. First, the list view which is accesible by a link `Currencies` shown in the `Admin` menu:
 
