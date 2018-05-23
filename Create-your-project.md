@@ -1,14 +1,16 @@
-There are two ways to use Mateu-MDD.
+To create your mateu mdd project you just have to use the provided archetype:
 
-You can create a new project by using our maven archetypes or you can add mateu-mdd dependencies to you existing project.
+  mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes -DarchetypeArtifactId=mdd-archetype -DarchetypeVersion=0.0.1
 
-> pendiente completar
+Then move to the your new project directory
+
+ cd xxxx
+
+And run
+
+  mvn jetty:run
 
 
-> Mateu-MDD archetype provides you with some base classes which are needed for authentication and File upload.
+Your mateu mdd app will be available at http://localhost:8080
 
-> If you are adding Mateu-MDD to your project you will have to implement some methods.
-
-
-> test in javafx, deploy to web as a war
-
+ 
