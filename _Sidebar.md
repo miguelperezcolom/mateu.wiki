@@ -8,6 +8,7 @@
   - [Not only JPA](Not-only-JPA)
   - [Deploy](Deploy)
   - [Project inheritance and composition](Project-inheritance-and-composition)
+  - [Extend Mateu MDD](Extend-Mateu-MDD)
 - [Supported annotations list](Supported-annotations-list)
 - [Internals](Internals)
   - [How does it work](How-does-it-work)
