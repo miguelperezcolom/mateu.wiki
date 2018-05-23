@@ -29,6 +29,6 @@ mvn jetty:run
 ```
 
 
-Your mateu mdd app will be available at http://localhost:8080
+After some seconds, your mateu mdd app will be available at http://localhost:8080
 
  
