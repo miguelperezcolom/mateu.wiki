@@ -21,8 +21,7 @@ So, you must first create your entities. For instance:
 
 package io.mateu.mdd.model.finnancials;
 
-import io.mateu.ui.mdd.server.annotations.Required;
-import io.mateu.ui.mdd.server.annotations.CRUD;
+import javax.validation.constraints.NotNull;
 import lombok.Getter;
 import lombok.Setter;
 
@@ -36,16 +35,15 @@ import javax.persistence.Id;
  */
 @Entity
 @Getter@Setter
-@CRUD(menu="/Admin/Currencies", public=true)
 public class Currency {
 
     @Id
-    @Required
+    @NotNull
     private String isoCode;
 
     private String iso4217Code;
 
-    @Required
+    @NotNull
     private String name;
 
     private int decimals;
