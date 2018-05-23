@@ -15,3 +15,13 @@ The .Net port should be there by the end of 2019.
 
 If the force is with me ;)
 
+## New ideas
+
+Lately I am thinking about going the way back.
+
+As much as MDD goes from model to ui, what about going from ui to model?
+
+So, we could just design the ui and the framework would persist everything in a database where ever.
+
+I think I will give it a try ;)   
+
