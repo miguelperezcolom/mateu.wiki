@@ -4,11 +4,14 @@ In fact you can also create a Mateu-MDD application without JPA.
 
 The same way that Mateu-MDD infers the views and components from our JPA entities by using java reflection we can do it by looking at our database schema.
 
+Please note that I am talking for both relational and nosql databases. 
+
 So, Mateu-MDD is able to look at your database schema and create a complete CRUD for your database tables.
 
 To extend the database schema with additional metadata to refine the way Mateu-MDD infers the views you can create and fill special tables. There you will put this additional info and Mateu-MDD will get it.
 
 The solution is less powerful than using JPA, but for simple scenarios it can do the work.
+
 
 ## Create an application from server side java classes
 
