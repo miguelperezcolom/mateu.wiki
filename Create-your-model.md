@@ -19,7 +19,7 @@ So, you must first create your entities. For instance:
 
 ```java
 
-package io.mateu.mdd.model.finnancials;
+package com.example.model;
 
 import javax.validation.constraints.NotNull;
 import lombok.Getter;
@@ -51,11 +51,62 @@ public class Currency {
 
 ```
 
-Note the `@CRUD(menu="/Admin/Currencies")` annotation. 
+So far we have our first model entity.
 
-Here is where we are stating where inside the application menu we want the link to our maintenance to be shown.
+JPA will create the database table for us. We do not need to do anything else.
 
-Besides using the CRUD annotation to publish your entity views, you can explicitly state it at your App class.
+## Add the menu option
+
+The only thing left for us is to show a menu option so the user can create, modify or delete currencies.
+
+To do it we must just add the option in our application menu:
+
+
+```java
+
+package com.example;
+
+import com.example.model.Curency;
+import com.google.common.collect.Lists;
+import io.mateu.common.BaseMDDApp;
+import io.mateu.ui.core.client.app.*;
+import io.mateu.ui.mdd.client.MDDAction;
+
+import java.util.List;
+
+public class MyApp extends BaseMDDApp {
+    @Override
+    public String getName() {
+        return "Demo app";
+    }
+
+    @Override
+    public List<AbstractArea> buildAreas() {
+        return Lists.newArrayList(new AbstractArea("Demo area") {
+            @Override
+            public List<AbstractModule> buildModules() {
+                return Lists.newArrayList(new AbstractModule() {
+                    
+
+                    @Override
+                    public List<MenuEntry> buildMenu() {
+                        return Lists.newArrayList(
+
+                           new MDDAction("Currencies", Currency.class)
+
+                        );
+                    }
+
+                });
+            }
+        });
+    }
+}
+
+```
+
+
+
 
 ## Run our app
 
