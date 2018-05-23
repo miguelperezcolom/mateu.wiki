@@ -17,7 +17,7 @@ If the force is with me ;)
 
 ## New ideas
 
-Lately I am thinking about going the way back.
+Lately I am thinking about going the way back. Specially as I work more and more with web components.
 
 As much as MDD goes from model to ui, what about going from ui to model?
 
