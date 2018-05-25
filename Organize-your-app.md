@@ -20,7 +20,7 @@ To deal with little and big applications we have created a clear application str
 
 So, your application will extend BaseMDDApplication and you will have to provide the areas, modules and menus which define your application, mainly by extending the provided abstract classes set.
 
-Please note that the these parts of your application are shareable among projects and that defining you application in such a way you can benefit os java inheritance, polimorfirsm, etc. 
+Please note that the these parts of your application are shareable among projects and that defining you application in such a way you can benefit of java inheritance, polymorfirsm, etc to build your apps. 
 
 You can for example spread your application in separate projects so each area or module resides in one different project, and then just add the dependency to that project to use it in your application.
 
@@ -28,7 +28,7 @@ You can also extend an existing application, area, module or menu to add new opt
   
 It's the base for application extension and composition.
 
-It's wornderful, believe me ;)
+It's wonderful, believe me ;)
 
 ### Areas
 
@@ -51,10 +51,16 @@ If your app has only 1 area, all this behaviour is hidden.
 
 For each area you will extend the AbstractArea class and so you will have to implement the buildModules() method.
 
-The buildModules method return a list of AbstractModule objects.
+The BaseMDDApplication.buildModules() method return a list of AbstractModule objects.
 
-A module 
+A module holds a group of menu options, and we mainly use it for organising our application menu.
 
+
+### Menu options
+
+This is the last element of our application structure.
+
+We use it to open CRUD maintenances for our model data, or to call methods of classes at the server side.
  
-
+We can create submenus and terminal menu options.
  
