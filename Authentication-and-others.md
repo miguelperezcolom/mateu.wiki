@@ -8,7 +8,7 @@ Authentication is today used at area and module level, and when building the men
 
 So, you can say if an area is available for public access or you can control which menu options are shown depending on the user.
 
-Please note that by default everything is private, so you must explicitly grant public access to your areas and modules. 
+Please note that **by default everything is private**, so you must explicitly grant public access to your areas and modules. 
 
 ```java
 
