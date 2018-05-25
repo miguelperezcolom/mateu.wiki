@@ -14,6 +14,7 @@
   - [Extend Mateu MDD](Extend-Mateu-MDD)
 - [Supported annotations list](Supported-annotations-list)
 - [Supported properties list](Supported-properties-list)
+<!--
 - [Internals](Internals)
   - [How does it work](How-does-it-work)
   - [Mateu-MDD explained](Mateu-MDD-explained)
@@ -22,5 +23,6 @@
   - [Metadata explained](Metadata-explained)
   - [Interfaces explained](Interfaces-explained)
   - [Logic behind JPQL creation](Logic-behind-JPQL-creation)
+-->
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [Roadmap](Roadmap)
