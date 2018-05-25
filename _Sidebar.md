@@ -1,4 +1,5 @@
 - [Home](./)
+- [See it in action](See-it-in-action)
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
   - [Change the database](Change-the-database)
