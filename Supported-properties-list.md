@@ -1,0 +1,43 @@
+There are some properties which Mateu-MDD applications support.
+
+Some of them are mateu-mdd particular, and some come from eclipselink.
+
+So for example you could use them to change the database url:
+
+`
+mvn jetty:run -Djavax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/yourdatabase
+`
+
+Mateu-MDD will look for a `appconf.properties` file in the classpath.
+
+You could also state a properties file when running your app:
+
+`
+mvn jetty:run -Dappconf=/home/miguel/myapp.properties
+`
+
+Here is a list with the usual ones
+
+```
+javax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/mateu-mdd
+###tmpurl=http://tmp
+###tmpdir=/Users/miguel/tmpnginx
+appname=Your Mateu-MDD app
+defaultpuname=yourapp
+
+eclipselink.logging.level=WARNING
+eclipselink.weaving=static
+javax.persistence.jdbc.driver=org.postgresql.Driver
+javax.persistence.jdbc.user=postgres
+javax.persistence.jdbc.password=aa
+
+eclipselink.ddl-generation=create-or-extend-tables
+eclipselink.ddl-generation.output-mode=database
+eclipselink.jdbc.uppercase-columns=true
+eclipselink.jpa.uppercase-column-names=true
+
+eclipselink.target-database=io.mateu.common.model.util.MiPostgreSQLPlatform
+
+```
+
+ 
