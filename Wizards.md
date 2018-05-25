@@ -13,11 +13,13 @@ In mateu-mdd you can use wizards as method parameters, instead of using methods 
 ```java
 
     @Action(name = "Book hotel")
-    public static MDDLink book(UserData user, HotelBookingWizard wizard) throws Throwable {
+    public static MDDLink book(UserData user, HotelBookingWizard wizard) 
+                        throws Throwable {
 
         // gather data from the wizard object and confirm the booking
 
-        return new MDDLink(HotelService.class, ActionType.OPENEDITOR, new Data("_id", serviceId));
+        return new MDDLink(HotelService.class, ActionType.OPENEDITOR, 
+                                 new Data("_id", serviceId));
     }
 
 ```
