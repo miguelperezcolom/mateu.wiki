@@ -2,7 +2,13 @@ There are some properties which Mateu-MDD applications support.
 
 Some of them are mateu-mdd particular, and some come from eclipselink.
 
-So for example you could use them to change the database url:
+So for example you could use them to change the jetty port:
+
+```
+mvn jetty:run -Djetty.port=8083
+``` 
+
+Or the database url:
 
 ```
 mvn jetty:run \
