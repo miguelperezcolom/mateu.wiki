@@ -11,4 +11,4 @@ Also, OpenXava is a completely mature project while Mateu-MDD is a newborn.
 
 I have already used Mateu-MDD in some projects and it is growing according to the problems I face in my projects.
 
-I think I will keep adding new functionalities to the framework for a year or so, and I understand that it will then became quite stable.
+I think I will keep adding new functionalities to the framework for a year or so, and I understand that it will then become quite stable.
