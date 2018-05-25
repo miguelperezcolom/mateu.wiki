@@ -2,7 +2,7 @@ Mateu MDD applications are just plain java projects with plain java classes.
 
 This means that all the benefits of java are there for you.
 
-Also maven and their dependencies mechanisms.
+So there are maven and their dependencies mechanisms.
 
 This way you can easily structure your applications by extending another ones, or composing them by including areas or modules of other projects.
 
