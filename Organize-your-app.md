@@ -18,7 +18,19 @@ To deal with little and big applications we have created a clear application str
     - Modules
       - Menus
 
-So, your application will extend BaseMDDApplication.
+So, your application will extend BaseMDDApplication and you will have to provide the areas, modules and menus which define your application, mainly by extending the provided abstract classes set.
+
+Please note that the these parts of your application are shareable among projects and that defining you application in such a way you can benefit os java inheritance, polimorfirsm, etc. 
+
+You can for example spread your application in separate projects so each area or module resides in one different project, and then just add the dependency to that project to use it in your application.
+
+You can also extend an existing application, area, module or menu to add new options or to hide existing ones, or just to change the order they appear.
+  
+It's the base for application extension and composition.
+
+It's wornderful, believe me ;)
+
+### Areas
 
 By extending BaseMDDApplication you will have to implement the buildAreas() method.
 
@@ -34,6 +46,14 @@ In fact, there is a search in menus option so he can directly call that menu opt
 
 If your app has only 1 area, all this behaviour is hidden.
 
+
+### Modules
+
+For each area you will extend the AbstractArea class and so you will have to implement the buildModules() method.
+
+The buildModules method return a list of AbstractModule objects.
+
+A module 
 
  
 
