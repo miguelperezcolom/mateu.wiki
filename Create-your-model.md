@@ -241,29 +241,23 @@ We will see:
 
 I we annotate the list with the @Table annotation Mateu-MDD will infer a table to show the list contents.
 
-> poner ejemplo
 
 
 If we annotate our list with the @Owned annotation Mateu-MDD will create a table with the options to add, edit or remove the records.
 
-> poner ejemplo
 
 
 In both cases (@Table and @Owned) we can filter which columns must be shown and we can state which columns must be totalized.  
 
-> poner ejemplo
 
 
 ## Map
 
 For map containers Mateu-MDD infers a table with the map key as the first column and the map value fields inside the rest of columns.
 
-> poner ejemplo 
-
 
 If you want Mateu-MDD to ignore a field you just need to annotate it with the @Ignored annotation.
 
-> poner ejemplo
 
 
 ## Exposing methods
