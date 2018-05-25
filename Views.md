@@ -72,9 +72,9 @@ public interface ListView<T> {
 
 ```
 
-<T> is the model class, where the fields and actions are gathered from.
+`<T>` is the model class, where the fields and actions are gathered from.
 
-Please note that <T> does not need to be a JPA entity class.
+Please note that `<T>` does not need to be a JPA entity class.
 
 By overwriting the list view methods you create a different view of your data.
 
@@ -400,7 +400,7 @@ public interface RpcView<T, S> {
 
 ```
 
-Please note that <T, S> define the columns of the query results and the editor fields.
+Please note that `<T, S>` define the columns of the query results and the editor fields.
 
 The query parameters are extracted from your RPCView implementation fields. 
 
