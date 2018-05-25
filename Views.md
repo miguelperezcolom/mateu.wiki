@@ -72,6 +72,8 @@ public interface ListView<T> {
 
 <T> is the model class, where the fields and actions are gathered from.
 
+Please note that <T> does not need to be a JPA entity class.
+
 By overwriting the list view methods you create a different view of your data.
 
 ```java
