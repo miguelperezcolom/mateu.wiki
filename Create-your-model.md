@@ -301,7 +301,6 @@ For instance:
     @Action(name = "Send pickup times")
     public static void sendPickupTimes(
               EntityManager em, 
-              Data parameters, 
               @Parameter(name = "Email")@Required String toEmail, 
               @Parameter(name = "Msg") String msg
          ) throws Throwable {
