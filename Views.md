@@ -285,12 +285,14 @@ public class StopSalesView implements RPCView<StopSalesMonth, StopSalesLine> {
 
         Map<LocalDate, StopSalesLine> m = new HashMap<>();
 
-        for (StopSalesLine l : getHotel().getStopSalesLines()) if (!l.getEnd().isBefore(desde)) {
-            for (LocalDate d = l.getStart(); !d.isAfter(l.getEnd()); d = d.plusDays(1)) if (!d.isBefore(desde)) {
+        for (StopSalesLine l : getHotel().getStopSalesLines()) 
+          if (!l.getEnd().isBefore(desde)) {
+            for (LocalDate d = l.getStart(); !d.isAfter(l.getEnd()); 
+                     d = d.plusDays(1)) if (!d.isBefore(desde)) {
                 m.put(d, l);
                 if (d.isAfter(hasta)) hasta = d;
             }
-        }
+          }
 
 
         GridData gd = new GridData();
@@ -333,7 +335,8 @@ public class StopSalesView implements RPCView<StopSalesMonth, StopSalesLine> {
 
 
     @Action(name = "Enter stop sales")
-    public void add(UserData user, StopSalesAction action, LocalDate start, LocalDate end,
+    public void add(UserData user, StopSalesAction action, 
+                    LocalDate start, LocalDate end,
                     List<Room> rooms) throws Throwable {
 
         Helper.transact(new JPATransaction() {
