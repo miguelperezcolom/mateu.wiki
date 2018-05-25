@@ -89,7 +89,7 @@ By overwriting the list view methods you create a different view of your data.
 ```
 
 
-You can also just hide some elements of your model class like below
+You can also just make read only or hide some elements of your model class like below
 
 ```java
 
