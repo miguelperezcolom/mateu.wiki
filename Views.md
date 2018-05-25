@@ -1,4 +1,4 @@
-Usually CRUDs and publishing methods from server side classes will not be enough.
+CRUDs and publishing methods from server side classes will often not be enough.
 
 You always need to create reports or special views for things that go off of the road.
 
