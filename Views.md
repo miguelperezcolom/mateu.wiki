@@ -19,7 +19,9 @@ Currently there are the following view types available:
 
 The mother of all other views.  
 
-It's an interface you can implement to provide a different crud
+It's an interface you can implement to allow you users to query your database.
+
+Just parameters and the query result
 
 ```java
 
@@ -125,6 +127,34 @@ You can implement the View interface when you want to show a CRUD which is not t
 You can also use them if you do not want to pollute your model class with CRUD related annotations.
 
 Remember you will usually refine your CRUD by using JPA, validation and mateu-mdd annotations which let you control if a field is visible, required or whatever.
+
+The View interface just adds some methods to the ListView interface in order to create new instances of your data class and to know which fields must be presented to the user inside the editor view 
+
+```java
+
+package io.mateu.ui.mdd.server.interfaces;
+
+import io.mateu.ui.core.shared.Data;
+import io.mateu.ui.core.shared.UserData;
+
+import javax.persistence.EntityManager;
+
+public interface View<T> extends ListView<T> {
+
+    default String getFields() {
+        return null;
+    }
+
+    default boolean isFieldsListedOnly() { return true; }
+
+    default T newInstance(EntityManager em, UserData user) {
+        return null;
+    }
+
+}
+```
+
+Here you have an usage example
 
 ```java
 
