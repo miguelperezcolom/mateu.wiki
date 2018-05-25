@@ -377,7 +377,58 @@ I promise for snoopy ;)
 
 ## RPCView
 
+The RPCView allows you to give your user the chance query anything from the server side.
+
+Anything you state, obviously ;)
+
+It's a very much simple interface
+
+```java
+
+package io.mateu.ui.mdd.server.interfaces;
+
+import io.mateu.ui.core.shared.GridData;
+import io.mateu.ui.core.shared.UserData;
+
+import javax.persistence.EntityManager;
+
+public interface RpcView<T, S> {
+
+    GridData<S> rpc(EntityManager em, UserData user, T parameters);
+
+}
+
+```
+
+Please note that <T, S> define the columns of the query results and the editor fields.
+
+The query parameters are extracted from your RPCView implementation fields. 
+
+We have seen an example of RPCView before for the StopSalesView.
+
 ## JPQLView
 
+This is an special case of RPCView.
 
+Here you only have to implement the buildQuery method.
+
+```java
+
+package io.mateu.ui.mdd.server;
+
+import io.mateu.ui.core.shared.GridData;
+import io.mateu.ui.core.shared.UserData;
+import io.mateu.ui.mdd.server.interfaces.RpcView;
+
+import javax.persistence.EntityManager;
+import javax.persistence.Query;
+
+public abstract class AbstractJPQLView<S, T> implements RpcView<S, T> {
+
+    public abstract Query buildQuery(EntityManager em, UserData user, S parameters);
+
+    // ...
+}
+
+```
 
