@@ -12,4 +12,5 @@ For instance you could have an ERP application (an horizontal solution which sup
 
 ![](http://yuml.me/addc9377.svg)
 
+It is a very easy to understand schema and you can build extremely complicated and modular applications this way.
 
