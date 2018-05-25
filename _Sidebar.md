@@ -9,7 +9,6 @@
   - [Authentication and others](Authentication-and-others)
   - [Not only JPA](Not-only-JPA)
   - [Project inheritance and composition](Project-inheritance-and-composition)
-  - [UI](UI)
   - [Extend Mateu MDD](Extend-Mateu-MDD)
 - [Supported annotations list](Supported-annotations-list)
 - [Supported properties list](Supported-properties-list)
