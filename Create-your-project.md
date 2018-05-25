@@ -19,7 +19,7 @@ jdbc:postgresql://localhost:5432/mateu-mdd
 
 It must accept connections from `localhost` for user `postgres` and password `aa`.
 
-Anyway, you can change the database as explained [here](Change-the-database)
+Anyway, you can change the database as explained [here](Configure-the-database)
 
 
 ## Run your new app
