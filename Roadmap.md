@@ -23,7 +23,9 @@ Specially as I work more and more with web components.
 
 As much as MDD goes from model to ui, what about going from ui to model?
 
-So, we could just design the ui and the framework would persist everything in a database where ever.
+So, we could just design the ui and the framework would persist everything in a database (I am thinking about a nosql database) where ever.
+
+Should it be called UIDD (User Interface Driven Development)?
 
 I think I will give it a try ;)   
 
