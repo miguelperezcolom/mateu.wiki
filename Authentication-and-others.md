@@ -1,1 +1,48 @@
-pendiente
+Mateu-MDD provides you with some JPA entities for supporting authentication and file upload.
+
+So, there exists the User and Permission classes, which you can obviously extend as needed.
+
+Or just ignore them if you do not need authentication or if you prefer to use a different authentication mechanism.
+
+Authentication is today used at area and module level, and when building the menu.
+
+So, you can say if an area is available for public access or you can control which menu options are shown depending on the user.
+
+Please note that by default everything is private, so you must explicitly grant public access to your areas and modules. 
+
+```java
+
+package io.mateu.ui.sample.client;
+
+import io.mateu.ui.core.client.app.AbstractArea;
+import io.mateu.ui.core.client.app.AbstractModule;
+
+import java.util.Arrays;
+import java.util.List;
+
+/**
+ * Created by miguel on 9/8/16.
+ */
+public class ComponentsArea extends AbstractArea {
+
+    public ComponentsArea() {
+        super("Components");
+    }
+
+    public List<AbstractModule> buildModules() {
+        return Arrays.asList((AbstractModule) new ComponentsModule());
+    }
+
+    @Override
+    public boolean isPublicAccess() {
+        return true;
+    }
+}
+
+```
+
+Later I will work on allowing you to control access at other places, so you will be able to state if objects which objects can be seen by a user, or if can be edited or just shown.
+
+You will be able to state for example that a user or a group of users (if they have a particular permission) must see a different view of our objects.
+
+
