@@ -15,6 +15,8 @@ mvn jetty:run \
 -Djavax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/yourdatabase
 ```
 
+## Using a properties file
+
 Mateu-MDD will look for a `appconf.properties` file in the classpath.
 
 You could also state a properties file when running your app:
