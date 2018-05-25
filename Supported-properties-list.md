@@ -25,7 +25,7 @@ You could also state a properties file when running your app:
 mvn jetty:run -Dappconf=/home/miguel/myapp.properties
 `
 
-Here is a list with the usual ones
+Here is a list with the usual properties
 
 ```
 javax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/mateu-mdd
