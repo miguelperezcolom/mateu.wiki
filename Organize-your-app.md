@@ -9,7 +9,7 @@ This chapter focus on the second point.
 
 ## App structure
 
-An application can be quite huge, with lots of menus.
+An application can be quite huge, with lots of menus and submenus.
 
 To deal with little and big applications we have created a clear application structure.
 
