@@ -39,11 +39,10 @@ mvn jetty:run
 
 After some seconds, your mateu mdd app will be available at http://localhost:8080
 
+You can sign in by using user **admin** and password **1**.
+
 
 And that's all!
-
-
-You can enter by using user **admin** and password **1**.
 
 
 Now you have your own project and can start creating your own entities, actions and menus.
