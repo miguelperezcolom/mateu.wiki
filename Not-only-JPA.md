@@ -23,6 +23,13 @@ You can also do it with Mateu-MDD.
 
 This is something which can also be done with JPA.
 
+# Only JPA at the moment
+
+At this stage only JPA is supported.
+
+I will work on the other options as soon as I have time ;)
+ 
+
 > Pensar si lo estructuramos diferente, dando el mismo peso a las 3 posibilidades: JPA, esquema de base de datos y clases java sin JPA
 
 
