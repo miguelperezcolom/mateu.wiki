@@ -70,7 +70,7 @@ public interface ListView<T> {
 
 ```
 
-T is the model class, where the fields and actions are gathered from.
+<T> is the model class, where the fields and actions are gathered from.
 
 By overwriting the list view methods you create a different view of your data.
 
