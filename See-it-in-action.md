@@ -8,4 +8,4 @@ User: admin
 Password: 1
 
 
-This is the initial application created with the maven archetype as explained here
+This is the initial application created with the maven archetype as explained [here](Create-your-project)
