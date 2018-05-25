@@ -8,15 +8,161 @@ That's why I included views at mateu-mdd.
 
 Currently there are the following view types available:
 
-- View
 - ListView
+- View
 - CompositeView
 - RPCView
 - JPQLView
-- Wizard
+
+
+## ListView
+
+The mother of all other views.  
+
+It's an interface you can implement to provide a different crud
+
+```java
+
+package io.mateu.ui.mdd.server.interfaces;
+
+import io.mateu.ui.core.shared.Data;
+import io.mateu.ui.core.shared.UserData;
+
+import javax.persistence.EntityManager;
+
+public interface ListView<T> {
+
+    default String getViewTitle() { return null; };
+
+    default String getParams() {
+        return null;
+    }
+
+    default String getSums() {
+        return null;
+    }
+
+    default String getCols() {
+        return null;
+    }
+
+    default String getColHeaders() {
+        return null;
+    }
+
+    default String getOrderCriteria() {
+        return null;
+    }
+
+    default String getAdditionalFilters(EntityManager em, UserData user, 
+                                    Data parameters) {
+        return null;
+    }
+
+
+    default String buildQuery(EntityManager em, UserData user, 
+                                     Data parameters) {
+        return null;
+    }
+
+}
+
+
+```
+
+T is the model class, where the fields and actions are gathered from.
+
+By overwriting the list view methods you create a different view of your data.
+
+```java
+
+    @Override
+    public String getFields() {
+        return "leadname, start, end, confirmed";
+    }
+
+
+```
+
+
+You can also just hide some elements of your model class like below
+
+```java
+
+    @Override
+    public String getFields() {
+        return "-leadName, ¬agency, ¬lines";
+    }
+
+    @Override
+    public boolean isFieldsListedOnly() {
+        return false;
+    }
+
+``` 
+
+
+You would expose your view as follows
+
+```java
+
+  // when crating a menu inside one of your modules
+
+  menu.add(new MDDAction("View 2", View2.class));
+
+```
+
+As any other java class, views can be extended and methods can be overwritten as needed.
 
 
 
-> completar
+## View
+
+You can implement the View interface when you want to show a CRUD which is not the default one.
+
+You can also use them if you do not want to pollute your model class with CRUD related annotations.
+
+Remember you will usually refine your CRUD by using JPA, validation and mateu-mdd annotations which let you control if a field is visible, required or whatever.
+
+```java
+
+package io.mateu.mdd.model.tests.view;
+
+import io.mateu.ui.mdd.server.interfaces.View;
+
+public class View2 implements View<Booking> {
+
+    @Override
+    public String getFields() {
+        return "leadname, start, end, confirmed";
+    }
+
+    @Override
+    public String getParams() {
+        return "leadname";
+    }
+
+    @Override
+    public String getCols() {
+        return "id, leadname, cost, sale";
+    }
+
+    @Override
+    public String getOrderCriteria() {
+        return "confirmed";
+    }
+}
+
+
+``` 
+
+
+
+## CompositeView
+
+## RPCView
+
+## JPQLView
+
 
 
