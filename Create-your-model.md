@@ -9,7 +9,7 @@ This chapter focuses on the first point.
 
 ## JPA
 
-In short, JPA is a java specification which states how to persist your java classes (entities) to a database.
+In short, JPA is a java specification which states how to persist your java objects (entities) to a database and how to later recover them.
 
 Basically you use one object (an instance of EntityManager) to save and restore objects to and from your database. 
 
