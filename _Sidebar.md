@@ -8,7 +8,6 @@
   - [Parameter injection](Parameter-injection)
   - [Authentication and others](Authentication-and-others)
   - [Not only JPA](Not-only-JPA)
-  - [Deploy](Deploy)
   - [Project inheritance and composition](Project-inheritance-and-composition)
   - [UI](UI)
   - [Extend Mateu MDD](Extend-Mateu-MDD)
