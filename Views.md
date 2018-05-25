@@ -17,3 +17,6 @@ Currently there are the following view types available:
 
 
 
+> completar
+
+
