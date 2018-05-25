@@ -1,6 +1,7 @@
 - [Home](./)
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
+  - [Change the database](Change-the-database)
   - [Create your model](Create-your-model)
   - [Organize your app](Organize-your-app)
   - [Views](Views)
