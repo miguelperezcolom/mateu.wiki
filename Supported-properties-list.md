@@ -4,10 +4,10 @@ Some of them are mateu-mdd particular, and some come from eclipselink.
 
 So for example you could use them to change the database url:
 
-`
+```
 mvn jetty:run \
 -Djavax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/yourdatabase
-`
+```
 
 Mateu-MDD will look for a `appconf.properties` file in the classpath.
 
