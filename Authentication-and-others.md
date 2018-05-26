@@ -41,8 +41,8 @@ public class ComponentsArea extends AbstractArea {
 
 ```
 
-Later I will work on allowing you to control access at other places, so you will be able to state if objects which objects can be seen by a user, or if can be edited or just shown.
+Later I will work on allowing you to control access at other places, so you will be able to state which objects can be seen by a user, or if can be edited or must be just shown.
 
-You will be able to state for example that a user or a group of users (if they have a particular permission) must see a different view of our objects.
+You will also be able to state for example that a user or a group of users (if they have a particular permission) must see a different view of our objects.
 
 
