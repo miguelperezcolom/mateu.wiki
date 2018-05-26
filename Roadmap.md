@@ -1,8 +1,8 @@
 This is my roadmap:
 
-- complete with new use cases
-- refine
-- complete database (relational and nosql) schema source
+- complete the framework with new use cases
+- refine the framewrk
+- complete the database (relational and nosql) schema source
 - port to .Net
 
 I know, there are not dates, but please be patient.
