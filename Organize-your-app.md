@@ -32,7 +32,7 @@ It's wonderful, believe me ;)
 
 ### Areas
 
-By extending BaseMDDApplication you will have to implement the buildAreas() method.
+By extending BaseMDDApplication you will have to implement the `buildAreas()` method.
 
 Here you will return a list of the Areas of your application.
 
@@ -49,9 +49,9 @@ If your app has only 1 area, all this behaviour is hidden.
 
 ### Modules
 
-For each area you will extend the AbstractArea class and so you will have to implement the buildModules() method.
+For each area you will extend the AbstractArea class and so you will have to implement the `buildModules()` method.
 
-The BaseMDDApplication.buildModules() method return a list of AbstractModule objects.
+The `AbstractArea.buildModules()` method return a list of AbstractModule objects.
 
 A module holds a group of menu options, and we mainly use it for organising our application menu.
 
