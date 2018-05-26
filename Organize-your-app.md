@@ -20,7 +20,7 @@ To deal with little and big applications we have created a clear application str
 
 So, your application will extend BaseMDDApplication and you will have to provide the areas, modules and menus which define your application, mainly by extending the provided abstract classes set.
 
-Please note that the these parts of your application are shareable among projects and that defining you application in such a way you can benefit of java inheritance, polymorfirsm, etc to build your apps. 
+Please note that these parts of your application are shareable among projects and that by defining you application in such a way you can benefit of java inheritance, polymorfirsm, etc to build your apps. 
 
 You can for example spread your application in separate projects so each area or module resides in one different project, and then just add the dependency to that project to use it in your application.
 
