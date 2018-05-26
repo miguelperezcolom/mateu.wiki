@@ -1,6 +1,6 @@
 There are some properties which Mateu-MDD applications support.
 
-Some of them are mateu-mdd particular, and some come from eclipselink.
+Some of them are mateu-mdd particular, and some come from eclipselink or jetty.
 
 So for example you could use them to change the jetty port:
 
