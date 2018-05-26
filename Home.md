@@ -12,6 +12,8 @@ It's not only about writing code fast, but the resultant code is bullet proof. T
 
 As the written code is the minimum, there do not exist places to do coding mistakes ;)
 
+Another important benefit is protecting yourself against technology trends. As your application definition is absolutely independent from the technology used to create the user interface your investment is safe. A new wonderful technology appears? you just need to develop a new port for that technology while your app remains untouched. 
+
 
 It's quite powerful. Isn't it? Did you ever did so much with so little?
 
