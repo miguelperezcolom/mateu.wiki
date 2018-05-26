@@ -255,6 +255,7 @@ In both cases (@Table and @Owned) we can filter which columns must be shown and 
 
 For map containers Mateu-MDD infers a table with the map key as the first column and the map value fields inside the rest of columns.
 
+## Ignore fields
 
 If you want Mateu-MDD to ignore a field you just need to annotate it with the @Ignored annotation.
 
