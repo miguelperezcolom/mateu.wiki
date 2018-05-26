@@ -1,4 +1,4 @@
-Mateu-MDD provides you with some JPA entities for supporting authentication and file upload.
+Mateu-MDD provides you with some JPA entities for supporting common tasks as authentication and file upload.
 
 So, there exists the User and Permission classes, which you can obviously extend as needed.
 
