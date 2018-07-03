@@ -1,0 +1,30 @@
+In Mateu-MDD routing means the transformation of the url path to a specific view.
+
+It is also related to navigation and application state.
+
+It allows sharing a specific state of our app (view) by sharing our navigator url.
+
+
+Url pattern
+===========
+
+=================================================================== ==============================================
+/login
+/private
+/public
+/[private|public]/<area>
+/[private|public]/<area>/<module>
+/[private|public]/<area>/<module>/<menu>
+/[private|public]/<area>/<module>/<menu>/<menu>
+/[private|public]/<area>/<module>/<menu>/../<menu>/<action>
+../<action>/add
+../<action>/filters
+../<action>/<id>
+../<action>/[add|<id>]/<field>
+../<action>/[add|<id>]/<field>/add
+../<action>/[add|<id>]/<field>/filters
+../<action>/[add|<id>]/<field>/<id>
+=================================================================== ==============================================
+
+
+ 
