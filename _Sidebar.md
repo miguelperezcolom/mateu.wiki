@@ -23,4 +23,5 @@ Internals for new release
 
 - [Routing](Routing)
 - [Components](Components)
+- [Change JPA implementation](Change JPA implementation)
 
