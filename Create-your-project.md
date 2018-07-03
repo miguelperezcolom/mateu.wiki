@@ -9,6 +9,15 @@ mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes \
 -DarchetypeVersion=0.0.1
 ```
 
+## Oracle JDK needed
+
+Mateu-MDD is currently using javafx for data binding, so Oracle's JDK 8 is needed.
+
+I think OpenJDK 9 is including javafx, but I need to check.
+
+Not tested against JDK over 8.
+
+
 ## Create a database
 
 This archetype works against a postgresql database, so it must be available at
