@@ -8,6 +8,12 @@ It allows sharing a specific state of our app (view) by sharing our navigator ur
 Url pattern
 ===========
 
+As the user navigates through our app the url changes accordingly.
+
+A Mateu-mdd navigation is like the navigation of a usual mobile app (remember mateu-mdd follows the mobile-first principle): you go every time deeper and deeper, or back.
+
+Here are some url samples which more or less describe the url pattern:
+
 =================================================================== ==============================================
 /login                                                              Login form
 /private                                                            List of private areas
@@ -26,5 +32,5 @@ Url pattern
 ../<action>/[add|<id>]/<field>/<id>                                 Edit record <id> for field value
 =================================================================== ==============================================
 
-
+Not everything is in the url. The search parameters are not there, but I think it is enough. 
  
