@@ -9,7 +9,7 @@ mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes \
 -DarchetypeVersion=0.0.1
 ```
 
-## Oracle JDK needed
+## Oracle JDK 8 needed
 
 Mateu-MDD is currently using javafx for data binding, so Oracle's JDK 8 is needed.
 
