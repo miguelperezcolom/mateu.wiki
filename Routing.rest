@@ -12,6 +12,8 @@ As the user navigates through our app the url changes accordingly.
 
 A Mateu-mdd navigation is like the navigation of a usual mobile app (remember mateu-mdd follows the mobile-first principle): you go every time deeper and deeper, or back.
 
+Each step is a new folder (/<step>/) in the url, and corresponds to the stack where the application state is kept. 
+
 Here are some url samples which more or less describe the url pattern:
 
 =================================================================== ==============================================
