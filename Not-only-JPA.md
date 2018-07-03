@@ -23,6 +23,11 @@ You can also do it with Mateu-MDD.
 
 This is something which can also be done with JPA.
 
+
+## PMOs
+
+Explicar lo que es un PMO y como utilizarlos con Mateu-MDD
+
 # Only JPA at the moment
 
 At this stage only JPA is supported.
