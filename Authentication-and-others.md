@@ -46,3 +46,9 @@ Later I will work on allowing you to control access at other places, so you will
 You will also be able to state for example that a user or a group of users (if they have a particular permission) must see a different view of our objects.
 
 
+
+
+# Nota
+
+Pendiente añadir login social
+
