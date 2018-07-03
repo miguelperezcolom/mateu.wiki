@@ -1,0 +1,3 @@
+- diagrama de clases
+- diagramas de secuencia
+- explicación
