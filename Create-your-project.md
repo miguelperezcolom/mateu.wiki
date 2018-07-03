@@ -20,7 +20,7 @@ Not tested against JDK over 8.
 
 ## Create a database
 
-This archetype works against a postgresql database, so it must be available at
+This archetype works against a postgresql database (my favourite one), so it must be available at
 
 ```
 jdbc:postgresql://localhost:5432/mateu-mdd
