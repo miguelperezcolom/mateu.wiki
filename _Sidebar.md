@@ -21,4 +21,5 @@
 Internals for new release
 
 - [Routing](Routing)
+- [Components](Components)
 
