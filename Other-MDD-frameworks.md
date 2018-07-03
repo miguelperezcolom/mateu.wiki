@@ -8,3 +8,6 @@ I think their product is quite similar to Mateu-MDD, though I think we have arri
 
 Also, OpenXava is a completely mature project while Mateu-MDD is a newborn.
 
+## Nota
+
+Añadir linkki framework y jhipster
