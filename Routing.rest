@@ -9,21 +9,21 @@ Url pattern
 ===========
 
 =================================================================== ==============================================
-/login
-/private
-/public
-/[private|public]/<area>
-/[private|public]/<area>/<module>
-/[private|public]/<area>/<module>/<menu>
-/[private|public]/<area>/<module>/<menu>/<menu>
-/[private|public]/<area>/<module>/<menu>/../<menu>/<action>
-../<action>/add
-../<action>/filters
-../<action>/<id>
-../<action>/[add|<id>]/<field>
-../<action>/[add|<id>]/<field>/add
-../<action>/[add|<id>]/<field>/filters
-../<action>/[add|<id>]/<field>/<id>
+/login                                                              Login form
+/private                                                            List of private areas
+/public                                                             List of public areas 
+/[private|public]/<area>                                            List of area's modules
+/[private|public]/<area>/<module>                                   Module's menu options
+/[private|public]/<area>/<module>/<menu>                            List of submenu options
+/[private|public]/<area>/<module>/<menu>/<menu>                     List of submenu options (2nd level)
+/[private|public]/<area>/<module>/<menu>/../<menu>/<action>         Action result (a crud list view, and editor view, ...)
+../<action>/add                                                     Add a new register to a crud
+../<action>/filters                                                 Crud list view complete list of filters
+../<action>/<id>                                                    Edit record <id>
+../<action>/[add|<id>]/<field>                                      Edit field value
+../<action>/[add|<id>]/<field>/add                                  Create new record for field value
+../<action>/[add|<id>]/<field>/filters                              Crud list view filters for field value
+../<action>/[add|<id>]/<field>/<id>                                 Edit record <id> for field value
 =================================================================== ==============================================
 
 
