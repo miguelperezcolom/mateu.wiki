@@ -1,1 +1,3 @@
-Aquí links a algunos videos publicados en youtube (en inglés y en castellano)
+Just a few videos, to make it clearer:
+
+- [https://youtu.be/LtBYx4sWBug](https://youtu.be/LtBYx4sWBug)
