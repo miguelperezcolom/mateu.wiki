@@ -14,7 +14,7 @@ Also, OpenXava is a completely mature project while Mateu-MDD is a newborn.
 
 The [linkki framework](http://linkki-framework.org/) is another awesome framework which generates screens from PMOs.
 
-It is also based on Vaadin. 
+It is also based on Vaadin, as Mateu MDD does. 
 
 I have not had a deep look at it, yet, but I think it is a great project and I'm sure I will bring some of the ideas of the linkki framework to Mateu MDD.
 
