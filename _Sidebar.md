@@ -19,7 +19,7 @@
 - [Roadmap](Roadmap)
 
 
-Notes for new release
+Notes for next release
 
 - [Routing](Routing)
 - [Components](Components)
