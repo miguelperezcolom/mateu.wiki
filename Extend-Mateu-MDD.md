@@ -1,4 +1,4 @@
-We can create our ownVaadin components and show them inside our Mateu MDD application.
+We can create our own Vaadin components and show them inside our Mateu MDD application.
 
 In order to do it we must use the `MateuUI.showAtCenter(Component vaadinComponent)` and the `MateuUI.showInWindow(String caption, Component vaadinComponent, CloseListener closeListener)` methods.
 
