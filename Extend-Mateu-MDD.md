@@ -45,6 +45,6 @@ or from an entity method when published as an @Action:
 
 ## Nota
 
-Aquí explicaremos como crear tus propias anotaciones y componentes o como personalizar el estilo con un tema propio. 
+Aquí falta explicar como crear tus propias anotaciones y componentes o como personalizar el estilo con un tema propio. 
 
-Además, añadir UIs.
+Además, añadir otros UIs con sus urls, etc.
