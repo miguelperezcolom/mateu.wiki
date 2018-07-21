@@ -18,6 +18,7 @@ It is also based on Vaadin, as Mateu MDD does.
 
 I have not had a deep look at it, yet, but I think it is a great project and I'm sure I will bring some of the ideas of the linkki framework to Mateu MDD.
 
+
 ## JHipster
 
 Well, I think [JHipster](https://www.jhipster.tech/) is a giant.
