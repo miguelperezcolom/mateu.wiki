@@ -9,7 +9,7 @@
   - [Views](Views)
   - [Wizards](Wizards)
   - [Parameter injection](Parameter-injection)
-  - [Authentication and others](Authentication-and-others)
+  - [Authentication](Authentication)
   - [Not only JPA](Not-only-JPA)
   - [Project inheritance and composition](Project-inheritance-and-composition)
   - [Extend Mateu MDD](Extend-Mateu-MDD)
