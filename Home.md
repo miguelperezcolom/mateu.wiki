@@ -13,7 +13,9 @@ It's not only about writing code fast, but the resultant code is bullet proof. T
 As the written code is the minimum, there do not exist places to do coding mistakes ;)
 
 
-As I have invested more time in the project I realised that the main challenge of the framework is to leverage the power of Vaadin and the MDD functionality.
+As I have invested more time in the project I realised that the main challenge of the framework is to leverage the power of Vaadin and the MDD functionality. A real application is not only about maintaining entities with CRUDs, but you need to add custom views. 
+
+In Mateu MDD you can create you own Vaadin components and include them in your application. You can even change Mateu MDD default components by your own ones.  
 
 Also, Mateu MDD is also an application framework which you can use to build your own applications, even for non JPA projects. 
 
