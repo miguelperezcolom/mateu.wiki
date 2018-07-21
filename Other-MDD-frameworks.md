@@ -12,7 +12,7 @@ Also, OpenXava is a completely mature project while Mateu-MDD is a newborn.
 
 ## Linkki framework
 
-The [linkki framework](http://linkki-framework.org/) is another awesome framework which generates screens from PMOs.
+The [linkki framework](http://linkki-framework.org/) is another awesome framework which implements the Presentation Model Object (PMO) pattern.
 
 It is also based on Vaadin, as Mateu MDD does. 
 
@@ -22,8 +22,11 @@ I have not had a deep look at it, yet, but I think it is a great project and I'm
 
 Well, I think [JHipster](https://www.jhipster.tech/) is a giant.
 
-I have not had time yet to have a deep look at it, but I think it is not exactly the same as Mateu MDD.
+As far as I have seen JHipster is a code generator, rather than a runtime engine as Mateu MDD is.
 
-I think Mateu MDD is more java oriented than JHipster and jhipster seems quite more complicated, but it's just a first impression.
+Also, JHipster seems more like a way to create a project which includes a lot of cool stuff while Mateu MDD only cares about the application core. Currently Mateu MDD is not about deployment or log viewing.
+
+JHipster helps you create Angular + Spring applications, while Mateu MDD applications are pure java ones.
+
 
 As with the linkki framework, I think that I will bring some ideas from JHipster to Mateu MDD. 
