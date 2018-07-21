@@ -13,19 +13,8 @@ It's not only about writing code fast, but the resultant code is bullet proof. T
 As the written code is the minimum, there do not exist places to do coding mistakes ;)
 
 
-It's quite powerful. Isn't it? Did you ever did so much with so little?
+As I have invested more time in the project I realised that the main challenge of the framework is to leverage the power of Vaadin and the MDD functionality.
 
-
-Now seriously, not everything that shines is gold. 
-
-
-There are some drawbacks with MDD, specially if you need to do something out of the road. Also, you expect a nice looking result and it is difficult when you are dealing with an open source / non profit project.
-
-
-These are the challenges of this project. I would like to offer you a high quality open source framework to help you to develop faster, and so I expect you will have more time to spend with your family ;)
- 
-
-I hope I will be able to take the framework far enough so that you won't need to do things out of the road and, if you really need to, I hope I will add some kind of extension mechanism so you can do it.
- 
+Also, Mateu MDD is also an application framework which you can use to build your own applications, even for non JPA projects. 
 
 I hope you like it ;)
