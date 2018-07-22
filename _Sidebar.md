@@ -4,6 +4,7 @@
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
   - [Configure the database](Configure-the-database)
+  - [MDD](MDD)
   - [Create your model](Create-your-model)
   - [Organize your app](Organize-your-app)
   - [Views](Views)
