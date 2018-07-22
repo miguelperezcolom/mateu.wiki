@@ -56,6 +56,6 @@ And that's all!
 
 Now you have your own project and can start creating your own entities, actions and menus.
 
-In next chapters we will do deeper to know what can Mateu-MDD do for us.
+In next chapters we will go deeper to know what can Mateu-MDD do for us.
 
  
