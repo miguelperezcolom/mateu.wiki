@@ -15,7 +15,7 @@ Anyway, a real application is not only about maintaining entities with CRUDs, bu
 
 With Mateu MDD you can do it.
 
-## Workflow
+## Typical workflow
 
 These are the common choices for exposing you model entities, from the easiest one to the finest grained one. 
 
