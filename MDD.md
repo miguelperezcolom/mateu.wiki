@@ -14,3 +14,17 @@ As the written code is the minimum, there do not exist places to do coding mista
 Anyway, a real application is not only about maintaining entities with CRUDs, but you need to add custom views. 
 
 With Mateu MDD you can do it.
+
+## Workflow
+
+This is the common workflow
+
+### Expose your JPA entities with CRUDs
+
+### Annotate your JPA entities
+
+### Create CRUDs from custom queries
+
+### Create PMOs
+
+### Create custom Vaadin components
