@@ -3,7 +3,7 @@ To create a mateu-mdd application you basically have 2 tasks:
 - create a model
 - define your app structure and menus
 
-Remember you can create the model using JPA, a relational database, a nosql database or POJOS.
+Remember you can create the model using JPA or POJOS.
 
 This chapter focuses on the second point.
 
