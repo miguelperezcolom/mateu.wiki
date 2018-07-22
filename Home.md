@@ -17,6 +17,6 @@ As I have invested more time in the project I realised that the main challenge o
 
 In Mateu MDD you can create you own Vaadin components and include them in your application. You can even change Mateu MDD default components by your own ones.  
 
-Also, Mateu MDD is also an application framework which you can use to build your own applications, even for non JPA projects. 
+Mateu MDD is also an application framework which you can use to build your own applications, even for non JPA projects. 
 
 I hope you like it ;)
