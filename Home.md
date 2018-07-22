@@ -31,7 +31,7 @@ And I want to develop writing the least lines of code. Not only because I am laz
 
 As I did not find any framework neither technology offering this, I created my own framework.
 
-At the begining it is a big effort, but I have thoroughly verified that at mid and long term the benefits are absolutely huge. 
+At the begining it is a big effort, but I have thoroughly verified that at middle and long term the benefits are absolutely huge. 
 
 
 ### Actual status
