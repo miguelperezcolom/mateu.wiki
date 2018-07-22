@@ -17,7 +17,7 @@ Mateu MDD also provides tools to allow you to expose your model to your users by
 
 Mateu MDD uses the wonderful Vaadin framework to build the UI.
 
-In fact I have integrated the Vaadin framework in Mateu MDD so you can also open your own Vaadin components as if they were native Mateu MDD components.
+In fact I have integrated the Vaadin framework in Mateu MDD so you can also expose your own Vaadin components as if they were native Mateu MDD components.
 
 With Mate MDD you are in fact building Vaadin applications, and it is not hidden, so you can use in your application any Vaadin component you want.
 
