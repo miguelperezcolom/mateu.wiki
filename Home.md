@@ -4,7 +4,7 @@
 The main idea is to achive it by using **the least effort**.
 
 
-In Mateu MDD you **only** need to know java. This is very much important.
+In Mateu MDD you **only** need to know java. This is more important that it seems.
 
 Also, Mateu MDD already provides the basic application functionality as menu, navigation and authentication so you do not have to take care of them.
 
