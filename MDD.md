@@ -40,7 +40,18 @@ This line of code will add a menu option to your menu so the user can open a CRU
 
 ### Annotate your JPA entities
 
+This is the natural following step.
 
+Just by annotating your JPA class you can:
+
+- add filters to the list view
+- select columns which must appear in the list view
+- select kpis which must appear in your list view
+- remove fields from the CRUD
+- change the default presentation of a field
+- expose methods as actions, so the use can trigger method calls 
+
+If it is not enough or if you do not want to pollute your JPA entity class with UI related stuff, you would consider the following steps.
 
 ### Create CRUDs from custom queries
 
