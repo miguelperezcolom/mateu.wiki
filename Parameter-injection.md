@@ -3,8 +3,10 @@ When you publish a method from you server side classes there are some parameters
 Those special parameter types are:
 
 - EntityManager: if you want to enclose your method inside a JPA transaction 
-- UserData: the authenticated user data
-- Data: the view field values
+- Selected items from the list view
+
+Remember your model object is alteady binded to the UI.
+
 
 Some examples:
 
