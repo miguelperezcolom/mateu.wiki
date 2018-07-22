@@ -15,12 +15,23 @@ Mateu MDD also provides tools to allow you to expose your model to your users by
 - creating list views (and reports) from any rpc call or JPQL query
 - and implementing the PMO pattern
 
+Mateu MDD uses the wonderful Vaadin framework to build the UI.
+
+In fact I have integrated the Vaadin framework in Mateu MDD so you can also open your own Vaadin components as if they were native Mateu MDD components.
+
+With Mate MDD you are in fact building Vaadin applications, and it is not hidden, so you can use in your application any Vaadin component you want.
 
 ### Motivation
 
 Mateu MDD was born as the result of a particular view of the development process.
 
-This view 
+This view says that I do not want to develop as others say, but I want to develop as I want.
+
+And I want to develop writing the least lines of code. Not only because I am lazy, but mainly because it is the best way to avoid bugs and problems.
+
+As I did not find any framework neither technology offering this, I created my own framework.
+
+At the begining it is a big effort, but I have thoroughly verified that at mid and long term the benefits are absolutely huge. 
 
 
 ### Actual status
