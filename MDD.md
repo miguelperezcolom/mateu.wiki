@@ -47,6 +47,7 @@ Just by annotating your JPA class you can:
 - add filters to the list view
 - select columns which must appear in the list view
 - select kpis which must appear in your list view
+- prevent the user from adding or removing entities
 - remove fields from the CRUD
 - change the default presentation of a field
 - expose methods as actions, so the use can trigger method calls 
