@@ -11,4 +11,6 @@ It's not only about writing code fast, but the resultant code is bullet proof. T
 As the written code is the minimum, there do not exist places to do coding mistakes ;)
 
 
-As I have invested more time in the project I realised that the main challenge of the framework is to leverage the power of Vaadin and the MDD functionality. A real application is not only about maintaining entities with CRUDs, but you need to add custom views. 
+Anyway, a real application is not only about maintaining entities with CRUDs, but you need to add custom views. 
+
+With Mateu MDD you can do it.
