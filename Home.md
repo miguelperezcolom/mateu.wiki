@@ -36,7 +36,9 @@ At the begining it is a big effort, but I have thoroughly verified that at middl
 
 ### Actual status
 
-Mateu MDD is currently used in production for several projects, and as time goes by it becomes more useful and proofs to be a good choice for developing applications. Even for developing all of your applications, when a UI is needed.
+Mateu MDD is currently used in production for several projects, and as time goes by it becomes more useful and proofs to be a good choice for developing applications. 
+
+Even for developing all of your applications, when a UI is needed.
 
 
 
