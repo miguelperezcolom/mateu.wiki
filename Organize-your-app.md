@@ -62,5 +62,5 @@ This is the last element of our application structure.
 
 We use it to open CRUD maintenances for our model data, or to call methods of classes at the server side.
  
-We can create submenus and terminal menu options.
+We can create any number of levels, with submenus and leaf menu options.
  
