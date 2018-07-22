@@ -25,7 +25,7 @@ Well, I think [JHipster](https://www.jhipster.tech/) is a giant.
 
 As far as I have seen JHipster is a code generator, rather than a runtime engine as Mateu MDD is.
 
-Also, JHipster seems more like a way to create a project which includes a lot of cool stuff while Mateu MDD only cares about the application core. Currently Mateu MDD is not about deployment or log viewing.
+Also, JHipster seems more like a way to create a project which, out of the box, includes a lot of cool stuff while Mateu MDD only cares about the application core. Currently Mateu MDD is not about deployment or log viewing.
 
 JHipster helps you create Angular + Spring applications, while Mateu MDD applications are pure java ones.
 
