@@ -17,7 +17,7 @@ With Mateu MDD you can do it.
 
 ## Workflow
 
-This is the common workflow
+This is the common choices for exposing you model entities, from the easiest one to the finest grained one. 
 
 ### Expose your JPA entities with CRUDs
 
