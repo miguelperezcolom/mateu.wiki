@@ -16,15 +16,13 @@ Mateu MDD also provides tools to allow you to expose your model to your users by
 - and implementing the PMO pattern
 
 
+Mateu MDD was born as the result of a particular view of the development process.
+
+This view 
 
 
 
-   
-
-
-     
-
-
+Mateu MDD is currently used in production for several projects, and every time it becomes more useful and proofs to be a good choice for developing applications. Even for developing all of your applications, when a UI is needed.
 
 
 
