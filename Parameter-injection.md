@@ -5,7 +5,7 @@ Those special parameter types are:
 - EntityManager: if you want to enclose your method inside a JPA transaction 
 - Selected items from the list view
 
-Remember your model object is alteady binded to the UI.
+Remember your model object is already binded to the UI.
 
 
 Some examples:
