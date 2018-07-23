@@ -60,7 +60,7 @@ If it is not enough, or if you do not want to pollute your JPA entity class with
 
 ### Create custom Vaadin components
 
-### Expose your methods
+## Expose your methods
 
 Remember you can also expose your classes methods. You would simply write
 
