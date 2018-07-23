@@ -63,4 +63,10 @@ This is the last element of our application structure.
 We use it to open CRUD maintenances for our model data, or to call methods of classes at the server side.
  
 We can create any number of levels, with submenus and leaf menu options.
+
+## I do not need shuc structure
+
+If you do not need areas and modules, your application class could just extend the SimpleMDDApplication.
+
+You will just need to fill the `buildMenus` method.
  
