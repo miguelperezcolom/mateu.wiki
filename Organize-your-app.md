@@ -64,9 +64,9 @@ We use it to open CRUD maintenances for our model data, or to call methods of cl
  
 We can create any number of levels, with submenus and leaf menu options.
 
-## I do not need shuc structure
+## I do not need such structure
 
-If you do not need areas neither modules, your application class could just extend the SimpleMDDApplication.
+If you do not need areas neither modules, your application class could just extend the `SimpleMDDApplication`.
 
 You will just need to fill the `buildMenus` method.
 
