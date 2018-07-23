@@ -70,4 +70,14 @@ m.add(new MDDCallMethodAction("Send email to all customers"
                                   , Customer.class, "sendEmailToAll"));
 
 ```
-This line of code will add a menu option to your menu so the user can fill the parameters (if needed) and call your method
+This line of code will add a menu option to your menu so the user can fill the parameters (if needed) and call your method.
+
+You can return any object. Mateu MDD will take care of showing the result in the right way.
+
+Some sample return values are:
+
+- void: the user will go back
+- any java object: it will be shown
+- Vaadin component: it will be added to the result view
+- a JPQL query: a list view with the result will be shown
+- an RPC query: a list view with the result will be shown
