@@ -27,7 +27,7 @@ You just need to add a menu option to open a complete CRUD for your JPA entities
 
 ```java
 
-m.add(new MDDAction("Customers", Customer.class));
+m.add(new MDDOpenCRUDAction("Customers", Customer.class));
 
 ```
 This line of code will add a menu option to your menu so the user can open a CRUD for:
@@ -59,3 +59,14 @@ If it is not enough, or if you do not want to pollute your JPA entity class with
 ### Create PMOs
 
 ### Create custom Vaadin components
+
+### Expose your methods
+
+Remember you can also expose your classes methods. You would simply write
+
+```java
+
+m.add(new MDDCallMethodAction("Send email to all customers", Customer.class, "sendEmailToAll"));
+
+```
+This line of code will add a menu option to your menu so the user can fill the parameters (if needed) and call your method
