@@ -66,7 +66,8 @@ We can create any number of levels, with submenus and leaf menu options.
 
 ## I do not need shuc structure
 
-If you do not need areas and modules, your application class could just extend the SimpleMDDApplication.
+If you do not need areas neither modules, your application class could just extend the SimpleMDDApplication.
 
 You will just need to fill the `buildMenus` method.
- 
+
+One public area and one public module will be there, but you do not need to worry about them. 
