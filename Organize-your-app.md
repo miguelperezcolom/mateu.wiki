@@ -68,6 +68,6 @@ We can create any number of levels, with submenus and leaf menu options.
 
 If you do not need areas neither modules, your application class could just extend the `SimpleMDDApplication`.
 
-You will just need to fill the `buildMenus` method.
+You will just need to fill the `buildMenu` method.
 
 One public area and one public module will be there, but you do not need to worry about them. 
