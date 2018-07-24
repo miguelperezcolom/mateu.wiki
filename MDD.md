@@ -62,7 +62,11 @@ If it is not enough, or if you do not want to pollute your JPA entity class with
 
 ## Expose your methods
 
-Remember you can also expose your classes methods. You would simply write
+Remember you can also expose your classes methods. 
+
+By default any of your entity methods will be exposed as a button in the actions bar (inside the list view if it is a static method, or in the editor view if the method is not static).
+
+If you want to expose any method in the application menu, you would simply add an action like the following to your menu:
 
 ```java
 
