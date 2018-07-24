@@ -182,22 +182,7 @@ public class UseCasesModule extends AbstractModule {
         });
 
 
-
-
-        l.add(new AbstractMenu("Invoicing") {
-            @Override
-            public List<MenuEntry> buildEntries() {
-                List<MenuEntry> l = new ArrayList<>();
-
-
-                l.add(new MDDOpenCRUDAction("Customers", Customer.class));
-
-                l.add(new MDDOpenCRUDAction("Invoices", Invoice.class));
-
-                return l;
-            }
-        });
-
+        ... add more menus and submenus
 
 
         return l;
