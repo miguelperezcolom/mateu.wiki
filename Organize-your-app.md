@@ -7,6 +7,13 @@ Remember you can create the model using JPA or POJOS.
 
 This chapter focuses on the second point.
 
+
+## The simplest case
+
+Extender SimpleMDDApp
+
+It your application structure is more complex and you need submenus and things like this, please keep reading...
+
 ## App structure
 
 An application can be quite huge, with lots of menus and submenus.
@@ -18,7 +25,7 @@ To deal with little and big applications we have created a clear application str
     - Modules
       - Menus
 
-So, your application will extend BaseMDDApplication and you will have to provide the areas, modules and menus which define your application, mainly by extending the provided abstract classes set.
+So, your application will extend `BaseMDDApplication` and you will have to provide the areas, modules and menus which define your application, mainly by extending the provided abstract classes set.
 
 Please note that these parts of your application are shareable among projects and that by defining you application in such a way you can benefit of java inheritance, polymorfirsm, etc to build your apps. 
 
@@ -64,10 +71,3 @@ We use it to open CRUD maintenances for our model data, or to call methods of cl
  
 We can create any number of levels, with submenus and leaf menu options.
 
-## I do not need such structure
-
-If you do not need areas neither modules, your application class could just extend the `SimpleMDDApplication`.
-
-You will just need to fill the `buildMenu` method.
-
-One public area and one public module will be there, but you do not need to worry about them. 
