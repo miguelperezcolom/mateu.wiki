@@ -72,10 +72,82 @@ And remember the target entity of our cruds can be a plain POJO instead of a JPA
 
 If you do now want to pollute your JPA entities with UI related stuff, you could create plain pojos to expose your JPA entities.
 
+More or less the same idea of the PMOs inside the great [linkki framework](http://linkki-framework.org/).
+
+You create your plain java class and use it as the target of a CRUD view, like below:
+
+```java
+
+@Getter@Setter
+public class SampleJPQLToPMOCrudView extends AbstractJPQLCrudView<SampleJPQLToPMOCrudView.Row, SamplePMO> {
+
+    private String filter;
+
+    @Override
+    public Object deserializeId(String sid) {
+        return Long.parseLong(sid);
+    }
+
+    @Getter@Setter
+    public class Row {
+
+        @Ignored
+        private long id;
+
+        private String name;
+
+        private int age;
+
+        @Override
+        public String toString() {
+            return "" + id;
+        }
+    }
 
 
+    @Override
+    public Query buildQuery(EntityManager em, boolean forCount) {
 
-More or less the same idea of the PMOs inside the great linkki framework
+        String ql = "select ";
+
+        if (forCount) {
+            ql += " count(x) ";
+        } else {
+            ql += " x.id, x.stringField, x.intField ";
+        }
+
+        ql += " from " + BasicFieldsDemoEntity.class.getName() + " x ";
+
+
+        Map<String, Object> params = new HashMap<>();
+
+        if (!Strings.isNullOrEmpty(filter)) {
+
+            ql += " where lower(x.stringField) like :p0 ";
+
+            params.put("p0", "%" + filter.toLowerCase() + "%");
+
+        }
+
+        if (!forCount) {
+            ql += " order by x.id ";
+        }
+
+
+        Query q = em.createQuery(ql);
+
+        params.keySet().forEach(k -> q.setParameter(k, params.get(k)));
+
+        return q;
+    }
+
+    @Override
+    public Class getRowClass() {
+        return Row.class;
+    }
+}
+
+```
 
 
 ### Create custom Vaadin components
