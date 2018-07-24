@@ -79,7 +79,8 @@ You create your plain java class and use it as the target of a CRUD view, like b
 ```java
 
 @Getter@Setter
-public class SampleJPQLToPMOCrudView extends AbstractJPQLCrudView<SampleJPQLToPMOCrudView.Row, SamplePMO> {
+public class SampleJPQLToPMOCrudView extends 
+                  AbstractJPQLCrudView<SampleJPQLToPMOCrudView.Row, SamplePMO> {
 
     private String filter;
 
