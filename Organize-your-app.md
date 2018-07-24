@@ -10,7 +10,35 @@ This chapter focuses on the second point.
 
 ## The simplest case
 
-Extender SimpleMDDApp
+Your application can be just a class with methods that you want to expose.
+
+If this is your case, you could simply extend the `SimpleMDDApp` class and annotate the methods you want to publish.
+
+This is an example:
+
+```java
+
+package io.mateu.mdd.tester.app.simpleCase;
+
+import ...;
+
+@Caption("My simple app")
+public class SimpleApp extends SimpleMDDApplication {
+
+    @Action("Say hello")
+    public String hello(String name) {
+        return "Hello " + name + "!";
+    }
+
+
+    @Action
+    public AbstractAction maintainEntities() {
+        return new MDDOpenCRUDAction(BasicFieldsDemoEntity.class);
+    }
+
+}
+
+```
 
 It your application structure is more complex and you need submenus and things like this, please keep reading...
 
