@@ -150,6 +150,44 @@ public class SampleJPQLToPMOCrudView extends
 
 ```
 
+And the PMO would be like this:
+
+```java
+
+@Getter@Setter
+public class SamplePMO implements PMO {
+
+    private String name;
+
+    private int age;
+
+
+    @Override
+    public void save() throws Throwable {
+        System.out.println("save(" + Helper.toJson(this) + ")");
+        Helper.transact(em -> {
+            
+            // fill and save your entity
+            
+        });
+    }
+
+    @Override
+    public void load(Object id) throws Throwable {
+        System.out.println("load(" + id + ")");
+        setName("id = " + id);
+        
+        Helper.transact(em -> {
+            
+            // load your entity and fill this PMO
+            
+        });
+    }
+
+}
+
+
+```
 
 ### Create custom Vaadin components
 
