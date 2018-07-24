@@ -18,10 +18,6 @@ This is an example:
 
 ```java
 
-package ...;
-
-import ...;
-
 public class MySimpleApp extends SimpleMDDApplication {
 
     @Action
