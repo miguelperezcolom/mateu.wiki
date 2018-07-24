@@ -11,7 +11,6 @@
   - [Wizards](Wizards)
   - [Parameter injection](Parameter-injection)
   - [Authentication](Authentication)
-  - [Not only JPA](Not-only-JPA)
   - [Project inheritance and composition](Project-inheritance-and-composition)
   - [Custom Vaadin components](Custom-Vaadin-components)
 - [Supported annotations list](Supported-annotations-list)
