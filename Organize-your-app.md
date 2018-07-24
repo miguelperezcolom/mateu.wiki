@@ -203,30 +203,24 @@ Here you have an example:
 
 ```java
 
-public class UseCasesModule extends AbstractModule {
+    l is a list of MenuEntry, when building the menu of a module or inside another menu
 
-    ...
+    l.add(new AbstractMenu("Bank account") {
 
-    @Override
-    public List<MenuEntry> buildMenu() {
-        List<MenuEntry> l = new ArrayList<>();
+        @Override
+        public List<MenuEntry> buildEntries() {
+            List<MenuEntry> l = new ArrayList<>();
 
-        l.add(new AbstractMenu("Bank account") {
-            @Override
-            public List<MenuEntry> buildEntries() {
-                List<MenuEntry> l = new ArrayList<>();
+            l.add(new MDDOpenCRUDAction("Accounts", BankAccount.class));
 
-                l.add(new MDDOpenCRUDAction("Accounts", BankAccount.class));
+            l.add(new MDDOpenCRUDAction("Payments", Payment.class));
 
-                l.add(new MDDOpenCRUDAction("Payments", Payment.class));
+            return l;
+        }
 
-                return l;
-            }
-        });
+     });
 
-        return l;
-    }
-}
+       
 
 ```
 
