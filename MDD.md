@@ -68,10 +68,14 @@ If you do not want a CRUD, but just a list view, you can:
 
 And remember the target entity of our cruds can be a plain POJO instead of a JPA entity.
 
-### Create PMOs
+### Create POJOs
 
-This part comes from the great Linkkin framework.
+If you do now want to pollute your JPA entities with UI related stuff, you could create plain pojos to expose your JPA entities.
 
+
+
+
+More or less the same idea of the PMOs inside the great linkki framework
 
 
 ### Create custom Vaadin components
