@@ -219,10 +219,8 @@ Here you have an example:
 ```java
 
 public class UseCasesModule extends AbstractModule {
-    @Override
-    public String getName() {
-        return "Use cases";
-    }
+
+    ...
 
     @Override
     public List<MenuEntry> buildMenu() {
