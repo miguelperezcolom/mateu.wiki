@@ -152,6 +152,59 @@ The `AbstractArea.buildModules()` method return a list of AbstractModule objects
 
 A module holds a group of menu options, and we mainly use it for organising our application menu.
 
+A typical module looks like this:
+
+```java
+
+public class UseCasesModule extends AbstractModule {
+    @Override
+    public String getName() {
+        return "Use cases";
+    }
+
+    @Override
+    public List<MenuEntry> buildMenu() {
+        List<MenuEntry> l = new ArrayList<>();
+
+
+
+        l.add(new AbstractMenu("Bank account") {
+            @Override
+            public List<MenuEntry> buildEntries() {
+                List<MenuEntry> l = new ArrayList<>();
+
+                l.add(new MDDOpenCRUDAction("Accounts", BankAccount.class));
+
+                l.add(new MDDOpenCRUDAction("Payments", Payment.class));
+
+                return l;
+            }
+        });
+
+
+
+
+        l.add(new AbstractMenu("Invoicing") {
+            @Override
+            public List<MenuEntry> buildEntries() {
+                List<MenuEntry> l = new ArrayList<>();
+
+
+                l.add(new MDDOpenCRUDAction("Customers", Customer.class));
+
+                l.add(new MDDOpenCRUDAction("Invoices", Invoice.class));
+
+                return l;
+            }
+        });
+
+
+
+        return l;
+    }
+}
+
+```
 
 ### Menu options
 
@@ -160,4 +213,38 @@ This is the last element of our application structure.
 We use it to open CRUD maintenances for our model data, or to call methods of classes at the server side.
  
 We can create any number of levels, with submenus and leaf menu options.
+
+Here you have an example:
+
+```java
+
+public class UseCasesModule extends AbstractModule {
+    @Override
+    public String getName() {
+        return "Use cases";
+    }
+
+    @Override
+    public List<MenuEntry> buildMenu() {
+        List<MenuEntry> l = new ArrayList<>();
+
+        l.add(new AbstractMenu("Bank account") {
+            @Override
+            public List<MenuEntry> buildEntries() {
+                List<MenuEntry> l = new ArrayList<>();
+
+                l.add(new MDDOpenCRUDAction("Accounts", BankAccount.class));
+
+                l.add(new MDDOpenCRUDAction("Payments", Payment.class));
+
+                return l;
+            }
+        });
+
+        return l;
+    }
+}
+
+```
+
 
