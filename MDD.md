@@ -87,3 +87,4 @@ Some sample return values are:
 - Vaadin component: it will be added to the result view
 - a JPQL query: a list view with the result will be shown
 - an RPC query: a list view with the result will be shown
+- an Action: the action will be executed and any view opened from the action will be shown
