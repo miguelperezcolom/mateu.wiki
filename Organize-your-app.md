@@ -203,7 +203,8 @@ Here you have an example:
 
 ```java
 
-    l is a list of MenuEntry, when building the menu of a module or inside another menu
+    // l is a list of MenuEntry, when building the menu of a module 
+    // or inside another menu
 
     l.add(new AbstractMenu("Bank account") {
 
