@@ -34,7 +34,7 @@ public class MySimpleApp extends SimpleMDDApplication {
 
 ```
 
-Here you see how to open a CRUD fro your entities:
+Here you see how to open a CRUD for your entities:
 
 ```java
 
