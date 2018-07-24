@@ -58,9 +58,9 @@ If you want to use it, you must provide application id and secret for each of th
 
 ```
 
-If you are using localhost:8080 for development, you do not need to provide them.
+If you are using `localhost:8080` for development, you do not need to provide them.
 
-If you do not want to enable them during development you should override the `isOAuthAllowed()` of your application to return `false`:
+If you do not want to see them during development you should override the `isOAuthAllowed()` of your application to return `false`:
 
 ```java
 
