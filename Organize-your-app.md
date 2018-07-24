@@ -38,9 +38,9 @@ Here you see how to open a CRUD fro your entities:
 
 ```java
 
-    @Action
-    public AbstractAction maintainEntities() {
-        return new MDDOpenCRUDAction(BasicFieldsDemoEntity.class);
+    @Action("Customers")
+    public AbstractAction openCrud() {
+        return new MDDOpenCRUDAction(Customer.class);
     }
 
 ```
