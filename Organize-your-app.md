@@ -166,21 +166,10 @@ public class UseCasesModule extends AbstractModule {
     public List<MenuEntry> buildMenu() {
         List<MenuEntry> l = new ArrayList<>();
 
+        l.add(new MDDOpenCRUDAction("Accounts", BankAccount.class));
 
-
-        l.add(new AbstractMenu("Bank account") {
-            @Override
-            public List<MenuEntry> buildEntries() {
-                List<MenuEntry> l = new ArrayList<>();
-
-                l.add(new MDDOpenCRUDAction("Accounts", BankAccount.class));
-
-                l.add(new MDDOpenCRUDAction("Payments", Payment.class));
-
-                return l;
-            }
-        });
-
+        l.add(new MDDOpenCRUDAction("Payments", Payment.class));
+        
 
         ... add more menus and submenus
 
