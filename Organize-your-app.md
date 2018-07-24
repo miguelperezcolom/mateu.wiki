@@ -18,27 +18,33 @@ This is an example:
 
 ```java
 
-package io.mateu.mdd.tester.app.simpleCase;
+package ...;
 
 import ...;
 
-@Caption("My simple app")
-public class SimpleApp extends SimpleMDDApplication {
+public class MySimpleApp extends SimpleMDDApplication {
 
-    @Action("Say hello")
-    public String hello(String name) {
+    @Action
+    public String sayHello(String name) {
         return "Hello " + name + "!";
     }
 
+
+}
+
+```
+
+Here you see how to open a CRUD fro your entities:
+
+```java
 
     @Action
     public AbstractAction maintainEntities() {
         return new MDDOpenCRUDAction(BasicFieldsDemoEntity.class);
     }
 
-}
-
 ```
+
 
 It your application structure is more complex and you need submenus and things like this, please keep reading...
 
