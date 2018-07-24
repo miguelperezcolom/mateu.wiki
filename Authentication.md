@@ -51,6 +51,8 @@ You will also be able to state for example that a user or a group of users (if t
 
 Mateu MDD supports OAuth authentication for GitHub, Google and Microsoft.
 
+![](https://raw.githubusercontent.com/miguelperezcolom/mateu-mdd/master/doc/images/login.png)
+
 If you want to use it, you must provide application id and secret for each of the OAuth providers by filling the following java properties:
 
 ```
