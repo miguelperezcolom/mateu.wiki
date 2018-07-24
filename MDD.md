@@ -70,7 +70,15 @@ And remember the target entity of our cruds can be a plain POJO instead of a JPA
 
 ### Create PMOs
 
+This part comes from the great Linkkin framework.
+
+
+
 ### Create custom Vaadin components
+
+You can also integrate your own Vaadin components inside a Mateu MDD application.
+
+
 
 ## Expose your methods
 
