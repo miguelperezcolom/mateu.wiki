@@ -95,6 +95,32 @@ In fact, there is a search in menus option so he can directly call that menu opt
 If your app has only 1 area, all this behaviour is hidden.
 
 
+Here you have a simple example:
+
+```java
+
+public class MainArea extends AbstractArea {
+    
+    public MainArea() {
+        super("Main area");
+        defaultAction = new MDDOpenCRUDAction("Welcome page", 
+                BasicFieldsDemoEntity.class);
+    }
+
+    @Override
+    public List<AbstractModule> buildModules() {
+        return Arrays.asList(new DeepMenusModule(), new MainModule());
+    }
+
+    @Override
+    public boolean isPublicAccess() {
+        return true;
+    }
+
+}
+
+```
+
 ### Modules
 
 For each area you will extend the AbstractArea class and so you will have to implement the `buildModules()` method.
