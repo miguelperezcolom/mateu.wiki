@@ -191,7 +191,7 @@ public class SamplePMO implements PMO {
 
 ### Create custom Vaadin components
 
-You can also integrate your own Vaadin components inside a Mateu MDD application.
+If none of the previous options is enough, you can also integrate your own Vaadin components inside a Mateu MDD application.
 
 Any class which extends Vaadin's Component class can be shown.
 
@@ -212,7 +212,8 @@ Or create an action when building any menu:
 
   // when building a menu
 
-  l.add(new MDDOpenCustomComponentAction("Custom component", CustomComponent.class));
+  l.add(new MDDOpenCustomComponentAction("Custom component", 
+                                           CustomComponent.class));
 
 ```
 
