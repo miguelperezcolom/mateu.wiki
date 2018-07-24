@@ -13,7 +13,7 @@
   - [Authentication](Authentication)
   - [Not only JPA](Not-only-JPA)
   - [Project inheritance and composition](Project-inheritance-and-composition)
-  - [Extend Mateu MDD](Extend-Mateu-MDD)
+  - [Custom Vaadin components](Custom-Vaadin_components)
 - [Supported annotations list](Supported-annotations-list)
 - [Supported properties list](Supported-properties-list)
 - [Other MDD frameworks](Other-MDD-frameworks)
