@@ -150,7 +150,7 @@ public class SampleJPQLToPMOCrudView extends
 
 ```
 
-And the PMO would be like this:
+And the PMO would be something like this:
 
 ```java
 
