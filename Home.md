@@ -17,6 +17,8 @@ Mateu MDD also provides tools to allow you to expose your model to your users by
 
 Remember model does not only means data, but also your business logic.
 
+You can also expose your class methods.
+
 ### Married to Vaadin
 
 Mateu MDD uses the wonderful Vaadin framework to build the UI.
