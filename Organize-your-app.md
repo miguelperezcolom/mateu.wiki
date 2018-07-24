@@ -82,7 +82,23 @@ It's wonderful, believe me ;)
 
 By extending BaseMDDApplication you will have to implement the `buildAreas()` method.
 
-Here you will return a list of the Areas of your application.
+```java
+
+public class MyApp extends BaseMDDApp {
+
+    public String getName() {
+        return "My Appp";
+    }
+
+    public List<AbstractArea> buildAreas() {
+        return Arrays.asList(new MainArea(), new UseCasesArea(), new PrivateArea());
+    }
+
+}
+
+```
+
+As you can see above, you will return a list of the Areas of your application.
 
 An area is a big piece of your application (e.g. admin, financial, operations, booking, ...).
 
@@ -95,7 +111,7 @@ In fact, there is a search in menus option so he can directly call that menu opt
 If your app has only 1 area, all this behaviour is hidden.
 
 
-Here you have a simple example:
+Here you have a simple area example:
 
 ```java
 
@@ -124,6 +140,13 @@ public class MainArea extends AbstractArea {
 ### Modules
 
 For each area you will extend the AbstractArea class and so you will have to implement the `buildModules()` method.
+
+```java
+    @Override
+    public List<AbstractModule> buildModules() {
+        return Arrays.asList(new DeepMenusModule(), new MainModule());
+    }
+```
 
 The `AbstractArea.buildModules()` method return a list of AbstractModule objects.
 
