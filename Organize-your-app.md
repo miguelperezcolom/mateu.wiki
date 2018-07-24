@@ -41,6 +41,17 @@ Here you see how to open a CRUD for your entities:
 
 ```
 
+And, if you want to protect your app, just extend the `isAuthenticationNeeded` method:
+
+```java
+
+    @Override
+    public boolean isAuthenticationNeeded() {
+        return true;
+    }
+
+```
+
 
 It your application structure is more complex and you need submenus and things like this, please keep reading...
 
