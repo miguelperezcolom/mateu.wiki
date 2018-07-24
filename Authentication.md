@@ -47,8 +47,33 @@ You will also be able to state for example that a user or a group of users (if t
 
 
 
+# OAuth login
 
-# Nota
+Mateu MDD supports OAuth authentication for GitHub, Google and Microsoft.
 
-Pendiente añadir login social
+If you want to use it, you must provide application id and secret for each of the OAuth providers by filling the following java properties:
 
+```
+
+
+```
+
+If you are using localhost:8080 for development, you do not need to provide them.
+
+If you do not want to enable them during development you should override the `isOAuthAllowed()` of your application to return `false`:
+
+```java
+
+@Caption("My simple app")
+public class SimpleApp extends SimpleMDDApplication {
+
+    ...
+
+    @Override
+    public boolean isOAuthAllowed() {
+        return false;
+    }
+
+}
+
+```
