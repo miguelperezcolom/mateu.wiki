@@ -67,12 +67,15 @@ oauth.microsoft.client_id=<your application id at microsoft>
 oauth.microsoft.client_secret=<your application secret at microsoft>
 
 oauth.newusersallowed=true
+oauthonly=false
 
 ```
 
 Please not the `oauth.newusersallowed` property. If not present or with a value different than `true` users need to be present in your database.
 
 If `oauth.newusersallowed`'s value is true then a new user is created in our database when a new user authenticates with any of the OAuth providers.
+
+If the `oauthonly`property is `true`, then only the OAuth buttons will be visible. You will not be able to enter with Mateu MDD authentication.
 
 If you are using `localhost:8080` for development, you do not need to provide them.
 
