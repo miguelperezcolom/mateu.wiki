@@ -59,12 +59,12 @@ If it is not enough, or if you do not want to pollute your JPA entity class with
 If you want to customize the list view of the CRUD, you can:
 
 - extend AbstractJPQLCrudView, if you want to customize the JPQL query
-- implement the RpcCrudView interface, if you want to get the list of entities from a non JPQL query 
+- implement the RpcCrudView interface, if you do not want to get the list of entities from a JPQL query 
 
 If you do not want a CRUD, but just a list view, you can:
 
 - extend AbstractJPQLListView and provide the JPQL query
-- implement the RpcView interface, if you want to get the list elements from a non JPQL query 
+- implement the RpcView interface, if you do not want to get the list elements from a non JPQL query 
 
 And remember the target entity of our cruds can be a plain POJO instead of a JPA entity.
 
