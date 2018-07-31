@@ -12,6 +12,7 @@
   - [Parameter injection](Parameter-injection)
   - [Custom Vaadin components](Custom-Vaadin-components)
   - [Authentication](Authentication)
+  - [Multilanguage](Multilanguage)
   - [Project inheritance and composition](Project-inheritance-and-composition)
   - [Create your reports](Create-your-reports)
   - [Change the JPA provider](Change-the-JPA-provider)
