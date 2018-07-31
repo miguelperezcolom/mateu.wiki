@@ -12,7 +12,7 @@ This chapter focuses on the second point.
 
 Your application can be just a class with methods that you want to expose.
 
-If this is your case, you could simply extend the `SimpleMDDApp` class and annotate the methods you want to publish.
+If this is your case, you could simply extend the `SimpleMDDApplication` class and annotate the methods you want to publish.
 
 This is an example:
 
