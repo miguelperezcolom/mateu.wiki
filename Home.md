@@ -22,9 +22,7 @@ You can also expose your classes methods as menu options, or as actions inside l
 
 Mateu MDD uses the wonderful Vaadin framework to build the UI.
 
-In fact I have integrated the Vaadin framework in Mateu MDD so you can also expose your own Vaadin components as if they were native Mateu MDD components.
-
-With Mateu MDD you are in fact building Vaadin web applications, and it is not hidden, so you can use any Vaadin component you want in your application.
+With Mateu MDD you are in fact building Vaadin web applications, and it is not hidden, so you can use any Vaadin component you want, as if they were native Mateu MDD components, in your application.
 
 
 ### Motivation
