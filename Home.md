@@ -10,7 +10,7 @@ Also, Mateu MDD already provides the basic application functionality as menu, na
 
 Mateu MDD also provides tools to allow you to expose your model to your users by:
 
-- creating UIs for any POJO
+- creating UIs from any POJO
 - creating CRUDs from your JPA entities
 - creating list views (and reports) from any rpc call or JPQL query
 - and implementing the PMO pattern
