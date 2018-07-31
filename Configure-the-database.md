@@ -19,3 +19,15 @@ eclipselink.target-database=io.mateu.common.model.util.MiPostgreSQLPlatform
 ```
 
 Please note that they are not mateu-mdd related but pure jpa / eclipselink properties. 
+
+### A different database in production
+
+Obviously you only need to provide different properties if you want to use a different database in production than the one you use during development.
+
+Remember you can specify a properties file by issuing:
+
+```
+mvn jetty:run \
+-Dappconf=your_properties_file_path
+...
+```
