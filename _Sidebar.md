@@ -14,6 +14,7 @@
   - [Authentication](Authentication)
   - [Project inheritance and composition](Project-inheritance-and-composition)
   - [Change the JPA provider](Change-the-JPA-provider)
+  - [Deploy your app](Deploy-your-app)
 - [Supported annotations list](Supported-annotations-list)
 - [Supported properties list](Supported-properties-list)
 - [Other MDD frameworks](Other-MDD-frameworks)
