@@ -8,7 +8,7 @@ mvn jetty:run \
 ...
 ```
 
-Here are the main database related properties
+Here are the postgresql database related properties:
 
 ```
 javax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/mateu-mdd
