@@ -1,6 +1,6 @@
-Mateu-MDD uses [Eclipselink](http://www.eclipse.org/eclipselink/) under the hood, so Mateu-MDD supports any database supported by Eclipselink.
+Mateu-MDD uses JPA under the hood, so Mateu-MDD supports any database supported by your JPA provider.
 
-One way to change the database is by providing a java property when running your app
+One way to change the database is by providing java properties when running your app
 
 ```
 mvn jetty:run \
