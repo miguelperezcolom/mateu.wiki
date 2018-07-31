@@ -13,6 +13,7 @@
   - [Custom Vaadin components](Custom-Vaadin-components)
   - [Authentication](Authentication)
   - [Project inheritance and composition](Project-inheritance-and-composition)
+  - [Change the JPA provider](Change-the-JPA-provider)
 - [Supported annotations list](Supported-annotations-list)
 - [Supported properties list](Supported-properties-list)
 - [Other MDD frameworks](Other-MDD-frameworks)
