@@ -1,3 +1,12 @@
+## Maven and Oracle JDK 8 needed
+
+Mateu-MDD is currently using javafx for data binding so, in order to make it easy, Oracle's JDK 8 is required.
+
+I think OpenJDK 9 is including javafx, but I need to check.
+
+Not tested against JDK over 8.
+
+
 ## Create you project
 
 To create your mateu mdd project you just have to use the provided archetype:
@@ -8,14 +17,6 @@ mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes \
 -DarchetypeArtifactId=mdd-archetype \
 -DarchetypeVersion=0.0.6
 ```
-
-## Oracle JDK 8 needed
-
-Mateu-MDD is currently using javafx for data binding so, in order to make it easy, Oracle's JDK 8 is required.
-
-I think OpenJDK 9 is including javafx, but I need to check.
-
-Not tested against JDK over 8.
 
 
 ## The database
