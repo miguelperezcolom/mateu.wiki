@@ -13,6 +13,7 @@
   - [Custom Vaadin components](Custom-Vaadin-components)
   - [Authentication](Authentication)
   - [Project inheritance and composition](Project-inheritance-and-composition)
+  - [Create-your-reports](Create-your-reports)
   - [Change the JPA provider](Change-the-JPA-provider)
   - [Deploy your app](Deploy-your-app)
 - [Supported annotations list](Supported-annotations-list)
