@@ -16,7 +16,7 @@ Mateu MDD also provides tools to allow you to expose your model to your users by
 
 And remember model does not only means data, but also your business logic.
 
-You can also expose your class methods as menu options or actions inside list views and editors.
+You can also expose your classes methods as menu options or actions inside list views and editors.
 
 ### Married to Vaadin
 
