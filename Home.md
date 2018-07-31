@@ -14,7 +14,7 @@ Mateu MDD also provides tools to allow you to expose your model to your users by
 - creating CRUDs from your JPA entities
 - creating list views (and reports) from any rpc call or JPQL query
 
-Remember model does not only means data, but also your business logic.
+And remember model does not only means data, but also your business logic.
 
 You can also expose your class methods as menu options or actions inside list views and editors.
 
