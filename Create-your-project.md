@@ -22,7 +22,7 @@ Not tested against JDK over 8.
 
 This archetype generates a project which uses a H2 file persisted database.
 
-It will create the files ~/mateu-mdd.*
+It will create the files int the form `~/mateu-mdd.*`
 
 Anyway, you can change the database as explained [here](Configure-the-database)
 
