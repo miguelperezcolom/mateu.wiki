@@ -18,15 +18,11 @@ I think OpenJDK 9 is including javafx, but I need to check.
 Not tested against JDK over 8.
 
 
-## Create a database
+## The database
 
-This archetype works against a postgresql database (my favourite one), so it must be available at
+This archetype generates a project which uses a H2 file persisted database.
 
-```
-jdbc:postgresql://localhost:5432/mateu-mdd
-```
-
-It must accept connections from `localhost` for user `postgres` and password `aa`.
+It will create the files ~/mateu-mdd.*
 
 Anyway, you can change the database as explained [here](Configure-the-database)
 
