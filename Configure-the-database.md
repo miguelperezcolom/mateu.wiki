@@ -5,6 +5,7 @@ One way to change the database is by providing a java property when running your
 ```
 mvn jetty:run \
 -Djavax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/yourdatabase
+...
 ```
 
 Here are the main database related properties
