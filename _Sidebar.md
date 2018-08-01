@@ -15,6 +15,7 @@
   - [Multilanguage](Multilanguage)
   - [Project inheritance and composition](Project-inheritance-and-composition)
   - [Create your reports](Create-your-reports)
+  - [Full text search](Full-text-search)
   - [Change the JPA provider](Change-the-JPA-provider)
   - [Deploy your app](Deploy-your-app)
   - [Monitor your app](Monitor-your-app)
