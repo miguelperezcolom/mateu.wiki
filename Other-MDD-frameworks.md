@@ -45,7 +45,7 @@ I have not had time to have a deep look at it but, as far as I can see, I think 
 
 It seems to be a complete and well finished development framework.
 
-I think that if I saw it before Mateu MDD would not exist.  
+I think that if I saw it before Mateu MDD would not exist ;)
 
 
 
