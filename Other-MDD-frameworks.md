@@ -60,7 +60,9 @@ At the end I understand that you have to choose the one which better suits your 
 
 I would say that, from the list, my favourite one is the Cuba framework. If I would have known it before, Mateu MDD would definitely not exist.
 
-Anyway I like more the way that Mateu MDD faces the development. I think it is a more java like view of the development, and this brings a lot of good things to you. Also, I see it as a lighter / less intrusive framework.     
+Anyway I like more the way that Mateu MDD faces the development. I think Mateu MDD is a more java like view of the development, and this brings a lot of good things to you. Also, I see Mateu MDD as a lighter and less intrusive framework.
+
+Perhaps it has sense that both frameworks exist.     
 
 I will update this list as I know about other MDD (or similar) tools.
 
