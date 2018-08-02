@@ -31,3 +31,26 @@ JHipster helps you create Angular + Spring applications, while Mateu MDD applica
 
 
 As with the linkki framework, I think that I will bring some ideas from JHipster to Mateu MDD. 
+
+
+## Cuba Framework
+
+The [Cuba Framework](https://www.cuba-platform.com/) is a Rapid Application Development (RAD) solution which generates a Vaadin based UI.
+
+It provides it's own IDE (the CubaStudio) to define the entities and views.
+
+The Cuba framework is also about BPM, reporting, charts, BI and full text search.
+
+I have not had time to have a deep look at it but, as far as I can see, I think I would definitely use it instead of Mateu MDD.
+
+It seems to be a complete and well finished development framework.
+
+I think that if I saw it before Mateu MDD would not exist.  
+
+
+
+
+
+
+
+
