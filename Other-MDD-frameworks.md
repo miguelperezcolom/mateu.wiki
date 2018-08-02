@@ -54,7 +54,7 @@ Fortunately there are some wonderful frameworks for helping you to develop faste
 
 Though all of them are great, I think none is perfect.
 
-Also, there are a lot of factors that you must consider when choosing your development tool (your team members skills, the kind of applications you build, the mid and long term, and a huge lot more) so I understand that there is not a silver bullet which is the right solution for everyone.
+Also, there are a lot of factors that you must consider when choosing your development tool (your team members skills, the kind of applications you build, the mid and long term, and a huge lot more) so I understand that there is not a silver bullet, which would be the right solution for everyone.
 
 At the end I understand that you have to choose the one which better suits your needs, and do your best to assume its weaknesses.
 
