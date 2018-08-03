@@ -8,7 +8,7 @@ You have several ways to use your own native Vaadin components:
 - return it from a published method call
 - use the `MDDOpenCustomComponentAction`
 
-### @FieldBuilder
+### Annotate your field with @FieldBuilder
 
 The `FieldBuilder` annotation allows you to change the components that Mateu MDD creates, for an specific field.
 
