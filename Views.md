@@ -12,6 +12,8 @@ Currently you can create a list view (a browser with filters) from anything:
 - a jpql query
 - a method call
 
+## List any thing
+
 You just need to implement the `RpcView<F, C>`  interface, where F is the filters class and C is the result row class. 
 
 So, you could do something like this:
@@ -49,7 +51,11 @@ public class MyRPCListView
 
 ```
 
+## CRUD any thing
+
 If you want to use the list view as a mean to access and edit records, you should implement the `RpcCrudView<F, C, T>` instead of the `RpcView<F, C>` interface, where the added `T` is the target POJO or entity type. 
+
+## JPQL views
 
 While the rpc views are absolutely generic interfaces, there are some useful JPA oriented base abstract classes:
 
