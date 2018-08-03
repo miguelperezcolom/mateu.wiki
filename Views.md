@@ -36,7 +36,8 @@ public class MyRPCListView
     }
 
     @Override
-    public List<MyRPCListView.Row> rpc(MyRPCListView filters, int offset, int limit) {
+    public List<MyRPCListView.Row> rpc(MyRPCListView filters, 
+                                             int offset, int limit) {
         // Do the rpc call and return results
     }
 
