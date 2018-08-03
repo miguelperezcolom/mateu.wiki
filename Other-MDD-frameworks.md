@@ -6,9 +6,9 @@ Fortunately there are other awesome MDD frameworks out there.
 
 I think the one that I like more is [OpenXava](http://www.openxava.org/).
 
-I think their product is quite similar to Mateu-MDD, though I think we have arrived by different ways.
+I think their product is quite similar to Mateu MDD, though I think we have arrived by different ways.
 
-Also, OpenXava is a completely mature project while Mateu-MDD is a newborn.
+Also, OpenXava is a completely mature project while Mateu MDD is a newborn.
 
 ## Linkki framework
 
@@ -17,7 +17,6 @@ The [linkki framework](http://linkki-framework.org/) is another awesome framewor
 It is also based on Vaadin, as Mateu MDD does. 
 
 I have not had a deep look at it, yet, but I think it is a great project and I'm sure I will bring some of the ideas of the linkki framework to Mateu MDD.
-
 
 ## JHipster
 
