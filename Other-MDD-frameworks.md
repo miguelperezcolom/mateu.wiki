@@ -42,7 +42,7 @@ It provides it's own IDE (the CubaStudio) to define the entities and views.
 
 The Cuba framework is also about BPM, reporting, charts, BI and full text search.
 
-It seems to be a complete and well finished development framework. It seems to me like JHipster, but better done.
+It is a complete and well finished development framework. It seems to me like JHipster, but better done.
 
 I think that if I saw it before Mateu MDD would not exist ;)
 
