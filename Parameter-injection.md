@@ -14,11 +14,11 @@ Some examples:
 
 @Action(name = "Enter inventory")
     public void add(EntityManager em, UserData user,
-                    @Parameter(name = "Action") @NotNull InventoryAction action,
-                    @Parameter(name = "Start") @NotNull LocalDate start,
-                    @Parameter(name = "End") @NotNull LocalDate end,
-                    @Parameter(name = "Room") @NotNull RoomType room,
-                    @Parameter(name = "Nr of rooms") @NotNull int quantity
+                    @NotNull InventoryAction action,
+                    @NotNull LocalDate start,
+                    @NotNull LocalDate end,
+                    @NotNull RoomType room,
+                    @Caption(name = "Nr of rooms") @NotNull int quantity
                     ) throws Throwable {
 
 ```
@@ -26,26 +26,9 @@ Some examples:
 
 ```java
 
-    @Action(name = "Save and return")
-    public Data saveAndReturn(UserData user, Data _data) throws Throwable {
-        ERPServiceImpl s = new ERPServiceImpl();
-        Data data = (Data) s.set(user, TransferService.class.getName()
-                 , TransferService.class.getName(), _data);
-        Data aux = _data.get("pickupText");
-        _data.set("pickupText", _data.get("dropoffText"));
-        _data.set("dropoffText", aux);
-        aux = _data.get("pickup");
-        _data.set("pickup", _data.get("dropoff"));
-        _data.set("dropoff", aux);
-        _data.remover("flightNumber");
-        _data.remover("flightTime");
-        _data.remover("flightOriginOrDestination");
-        _data.remover("pickupTime");
-        _data.remover("pickupConfirmed");
-        _data.remover("pickupConfirmedThrough");
-        _data.remover("_id");
-        //_data.set("_id", null);
-        return _data;
+    @Action(name = "Send emails")
+    public void saveAndReturn(UserData user, List<Customer>) throws Throwable {
+        // iterate the list of customers and send an email to each
     }
 
 
