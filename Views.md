@@ -4,7 +4,53 @@ You always need to create reports or special views for things that go off of the
 
 Or perhaps you want to show a different view of an object, beside the default view which is created from the annotated class.
 
-That's why I included views at mateu-mdd.
+That's why I included views at Mateu mdd.
+
+Currently you can create a list view (a browser with filters) from anything:
+
+- an rpc call
+- a jpql query
+- a method call
+
+You just need to implement the `RpcView<F, C>`  interface, where F is the filters class and C is the result row class. 
+
+So, you could do something like this:
+
+```java
+
+@Getter@Setter
+public class MyRPCListView 
+         implements 
+             RpcView<MyRPCListView, MyRPCListView.Row> {
+
+    @MainSearchFilter
+    private String name;
+
+
+
+    @Getter@Setter
+    public class Row {
+        private String id;
+        private String name;
+        private String email;
+    }
+
+    @Override
+    public List<MyRPCListView.Row> rpc(MyRPCListView filters, int offset, int limit) {
+        // Do the rpc call and return results
+    }
+
+    @Override
+    public int gatherCount(SampleCustomizedRPCListView filters) {
+        // return the number of matching rows
+    }
+}
+
+```
+
+
+# Deprecated
+
 
 Currently there are the following view types available:
 
