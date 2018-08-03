@@ -4,7 +4,7 @@ Fortunately there are other awesome MDD frameworks out there.
 
 ## OpenXava
 
-I think the one that I like more is [OpenXava](http://www.openxava.org/).
+[OpenXava](http://www.openxava.org/) is a great framework with a lot of excellent features.
 
 I think their product is quite similar to Mateu MDD, though I think we have arrived by different ways.
 
