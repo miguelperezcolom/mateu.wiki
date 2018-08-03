@@ -1,0 +1,5 @@
+- cambiar el estilo utilizando clases
+- lista de clases disponibles
+- habilitar / deshabilitar campos y acciones
+- visualizar / ocultar campos y acciones
+- como definir nuevas clases
