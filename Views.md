@@ -53,8 +53,8 @@ If you want to use the list view as a mean to access and edit records, you shoul
 
 While the rpc views are absolutely generic interfaces, there are some useful JPA oriented base abstract classes:
 
-- AbstractJPQLListView<R>
-- AbstractJPQLCrudView<R, T>
+- `AbstractJPQLListView<R>`
+- `AbstractJPQLCrudView<R, T>`
 
 Just feel free to use them if you want to create a list view from a JPQL query result, as in the following code:
 
