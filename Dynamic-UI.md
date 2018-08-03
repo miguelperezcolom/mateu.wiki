@@ -1,0 +1,4 @@
+- en que consiste
+- utilizando subclases
+- utilizando listeners
+- utilizando stylist
