@@ -1,6 +1,6 @@
 Mateu MDD uses JPA under the hood, so Mateu MDD supports any database supported by your JPA provider.
 
-Please note that, in Mateu MDD, the default JPA provider is EclipseLink.
+Please note that, in Mateu MDD archetypes, the default JPA provider is [Eclipselink](http://www.eclipse.org/eclipselink/).
 
 One way to change the database is by providing java properties when running your app
 
