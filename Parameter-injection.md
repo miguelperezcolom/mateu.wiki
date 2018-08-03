@@ -12,7 +12,7 @@ Some examples:
 
 ```java
 
-@Action(name = "Enter inventory")
+    @Action(name = "Enter inventory")
     public void add(EntityManager em, UserData user,
                     @NotNull InventoryAction action,
                     @NotNull LocalDate start,
@@ -26,8 +26,10 @@ Some examples:
 
 ```java
 
-    @Action(name = "Send emails")
-    public void saveAndReturn(UserData user, List<Customer>) throws Throwable {
+    // static method inside the Customer entity
+
+    @Action
+    public static void sendEmails(UserData user, List<Customer> selection) throws Throwable {
         // iterate the list of customers and send an email to each
     }
 
