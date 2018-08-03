@@ -12,6 +12,8 @@ Some examples:
 
 ```java
 
+    // here the EntityManager and the UserData parameters are injected by Mateu MDD
+
     @Action(name = "Enter inventory")
     public void add(EntityManager em, UserData user,
                     @NotNull InventoryAction action,
@@ -27,6 +29,8 @@ Some examples:
 ```java
 
     // static method inside the Customer entity
+    // the list of Customers contains the items selected by the user
+    // in the list view of the CRUD 
 
     @Action
     public static void sendEmails(UserData user, List<Customer> selection) throws Throwable {
