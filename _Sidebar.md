@@ -10,6 +10,7 @@
   - [Views](Views)
   - [Wizards](Wizards)
   - [Parameter injection](Parameter-injection)
+  - [Dynamic UI](Dynamic-UI)
   - [Custom Vaadin components](Custom-Vaadin-components)
   - [Authentication](Authentication)
   - [Multilanguage](Multilanguage)
