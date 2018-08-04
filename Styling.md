@@ -1,4 +1,4 @@
-You can provide a subclass of `` for changing the styles of an editor according to the model data.
+You can provide a subclass of `AbstractStylist` for changing the styles of an editor according to the model data.
 
 In this class, you can provide methods to know which css classes must be added to any component of your editor form.
 
