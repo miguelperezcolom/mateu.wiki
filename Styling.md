@@ -48,11 +48,12 @@ Here comes the list of available CSS classes:
 
 > PENDIENTE
 
+You can also create your own css classes as explained here.
+
+> PENDIENTE
 
 # Styling grids
 
 > PENDIENTE
 
-You can also create your own css classes as explained here.
 
-> PENDIENTE
