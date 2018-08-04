@@ -16,6 +16,8 @@ public class MyStylist extends AbstractStylist<StyledDemoEntity> {
         return Arrays.asList((model.getValue() >= 10)?"hidden":"");
     }
 
+
+
     // there is a myAction method in the StyledDemoEntity class
 
     public boolean isMyActionEnabled(StyledDemoEntity model) {
