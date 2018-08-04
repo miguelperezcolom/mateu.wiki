@@ -23,6 +23,7 @@ public class MyStylist extends AbstractStylist<StyledDemoEntity> {
         return model.getValue() > 25;
     }
 
+
     // there is a myAction method in the StyledDemoEntity class
 
     public boolean isMyActionEnabled(StyledDemoEntity model) {
