@@ -28,6 +28,20 @@ public class MyStylist extends AbstractStylist<StyledDemoEntity> {
 
 ```
 
+The only thing left to do is to annotate the entity class to tell Mateu MDD which stylist it should use:
+
+
+```java
+
+@Stylist(MyStylist.class)
+public class StyledDemoEntity {
+
+  ...
+
+}
+
+```
+
 ## Available CSS classes
 
 Here comes the list of available CSS classes:
