@@ -17,6 +17,11 @@ public class MyStylist extends AbstractStylist<StyledDemoEntity> {
     }
 
 
+    // there is an aux field in the StyledDemoEntity class
+
+    public boolean isAuxVisible(StyledDemoEntity model) {
+        return model.getValue() > 25;
+    }
 
     // there is a myAction method in the StyledDemoEntity class
 
