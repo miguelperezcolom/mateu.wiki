@@ -67,7 +67,8 @@ Just feel free to use them if you want to create a list view from a JPQL query r
 ```java
 
 @Getter@Setter
-public class SampleJPQLLIstView extends AbstractJPQLListView<SampleJPQLLIstView.Row> {
+public class SampleJPQLLIstView 
+         extends AbstractJPQLListView<SampleJPQLLIstView.Row> {
 
     private String filter;
 
