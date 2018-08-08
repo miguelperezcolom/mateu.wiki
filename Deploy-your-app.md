@@ -28,7 +28,9 @@ Every day there are more and better platforms to deploy our apps: Amazon, Google
 
 These platforms allow to deploy wars or docker images. You can also use the managed services (databases, message queues, ...) they offer.
 
-Here you have some useful links:
+If you have a service where requirements are highly dependant on day hours, or on week days, you could perhaps benefit from cloud rates where you pay for what you use.
+
+Here you have some useful links which can be applied to Mateu MDD apps:
 
 - [Cloud deployment explained at Spring](https://docs.spring.io/spring-boot/docs/current/reference/html/cloud-deployment.html)
 - [Deployment explained at the Cuba Framework](https://doc.cuba-platform.com/manual-6.9/deployment_variants.html)
