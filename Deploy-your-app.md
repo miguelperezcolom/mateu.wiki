@@ -1,6 +1,6 @@
 At some point you will want to deploy your app.
 
-There you have 2 main options:
+Here you mainly have 2 options:
 
 - use dedicated servers
 - deploy to cloud
