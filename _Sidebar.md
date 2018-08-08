@@ -14,7 +14,7 @@
   - [Styling](Styling)
   - [Custom Vaadin components](Custom-Vaadin-components)
   - [Authentication](Authentication)
-  - [Multilanguage *](Multilanguage)
+  - [I18n *](I18n)
   - [Project inheritance and composition](Project-inheritance-and-composition)
   - [Create your reports *](Create-your-reports)
   - [Full text search *](Full-text-search)
