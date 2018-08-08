@@ -17,6 +17,8 @@ Why?
 
 While cloud platforms are still expensive, dedicated servers offer a good rate between service, performance and price.  
 
+With dedicated servers (IAAS platforms) you get hardware, network, location and DDOS protection and possibly you can get new servers in minutes. 
+
 I also sometimes need an exhaustive control on hardware. When you need high CPU, memory and IOPS I prefer dedicated servers where I know exactly what I get.   
 
 I am using [OVH](https://www.ovh.es/) today for my personal projects and customers, and I have successfully used for [Cherry Servers](https://www.cherryservers.com/) for several years. They both offer a great service and prices.
