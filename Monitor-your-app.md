@@ -12,5 +12,5 @@ Also notice that these tools require some learning and dedication, you should be
 
 I usually mix linux monitoring tools and my own tools to monitor my apps, where I mix system and business measures, and where I configure email and SMS notifications.  
 
-Ssh access completes my picture.
+SSH access to servers completes my picture.
  
