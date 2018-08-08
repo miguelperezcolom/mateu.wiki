@@ -5,7 +5,7 @@ You will usually also want to look after your logs.
 And I usually also include business values in my monitoring in order to know if the app is working well or not. 
 
 
-APM is a whole world, where we can use those wonderful tools like Newrelic, Dynatrace or Appdynamics if you can afford the cost.
+APM is a whole world, where we can use those wonderful tools like Newrelic, Dynatrace, Retrace or Appdynamics if you can afford the cost.
 
   
 Also notice that these tools require some learning and dedication, you should be aware of.
