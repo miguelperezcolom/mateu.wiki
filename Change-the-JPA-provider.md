@@ -11,12 +11,29 @@ Here you see how to do use Mateu MDD with OpenJPA:
 ```xml
 
 
-<!-- https://mvnrepository.com/artifact/org.apache.openjpa/openjpa-all -->
-<dependency>
-    <groupId>org.apache.openjpa</groupId>
-    <artifactId>openjpa-all</artifactId>
-    <version>3.0.0</version>
-</dependency>
+    <dependency>
+      <groupId>io.mateu</groupId>
+      <artifactId>mdd-core</artifactId>
+      <version>0.0.2-SNAPSHOT</version>
+
+
+      <!-- exclude eclipselink -->
+      <exclusions>
+        <exclusion>
+          <groupId>org.eclipse.persistence</groupId>
+          <artifactId>eclipselink</artifactId>
+        </exclusion>
+      </exclusions>
+
+    </dependency>
+
+    <!-- add your desired jpa provider -->
+    <dependency>
+      <groupId>org.datanucleus</groupId>
+      <artifactId>datanucleus-accessplatform-jpa-rdbms</artifactId>
+      <version>4.0.0-release</version>
+      <type>pom</type>
+    </dependency>
 
 
 ```
