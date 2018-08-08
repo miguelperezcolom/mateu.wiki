@@ -11,3 +11,7 @@ Mateu MDD uses the browser language as the target language.
 Not only texts are translated, but also locales are respected.
 
 This means that amounts and dates will respect the browser settings.
+
+## Pendiente
+
+explicar como gestionar el multiidioma y como mantener las traducciones
