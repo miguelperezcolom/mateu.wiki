@@ -5,6 +5,7 @@ Here you mainly have 2 options:
 - use dedicated servers
 - deploy to cloud
 
+
 ## Dedicated servers
 
 This is my favourite option.
@@ -18,7 +19,9 @@ While cloud platforms are still expensive, dedicated servers offer a good rate b
 
 I am using [OVH](https://www.ovh.es/) today for my personal projects and customers, and I have successfully used for [Cherry Servers](https://www.cherryservers.com/) for several years. They both offer a great service and prices.
 
-You must have some linux knowledge, but it always worths it and, anyway you also have to learn the managed platforms.
+You must have some linux knowledge, but it always worths it and, anyway, you also have to learn the managed platforms.
+
+
 
 ## Deploy to cloud
 
@@ -30,3 +33,15 @@ Here you have some useful links:
 
 - [Cloud deployment explained at Spring](https://docs.spring.io/spring-boot/docs/current/reference/html/cloud-deployment.html)
 - [Deployment explained at the Cuba Framework](https://doc.cuba-platform.com/manual-6.9/deployment_variants.html)
+
+
+## Conclussion
+
+Nothing is free.
+
+You have to choose among the cool platform managed services and doing it by yourself. 
+
+Unfortunately I usually have not unlimited resources, so I have to carefully look at cost.
+
+  
+
