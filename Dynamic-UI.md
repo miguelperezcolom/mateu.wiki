@@ -6,9 +6,9 @@ Or the options of a dropbox or radio buttons could change accordingly to other f
 
 We could also need to change the color of some content, or enable or disable buttons when a field value changes.
 
+There are several ways to do this:
 
-
-- en que consiste
-- utilizando subclases
-- utilizando listeners
-- utilizando stylist
+- using the stylist
+- subclassing referenced objects
+- attaching listeners to field value changes
+- using value providers
