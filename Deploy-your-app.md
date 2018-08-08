@@ -37,6 +37,9 @@ Here you have some useful links which can be applied to Mateu MDD apps:
 - [Cloud deployment explained at Spring](https://docs.spring.io/spring-boot/docs/current/reference/html/cloud-deployment.html)
 - [Deployment explained at the Cuba Framework](https://doc.cuba-platform.com/manual-6.9/deployment_variants.html)
 
+Anyway it's plenty of videos and tutorials about deploying wars, creating and deploying docker images with Kubernetes, Openshift or whatever.
+
+
 
 ## Conclussion
 
