@@ -11,6 +11,13 @@ Here you see how to do use Mateu MDD with OpenJPA:
 ```xml
 
 
+<!-- https://mvnrepository.com/artifact/org.apache.openjpa/openjpa-all -->
+<dependency>
+    <groupId>org.apache.openjpa</groupId>
+    <artifactId>openjpa-all</artifactId>
+    <version>3.0.0</version>
+</dependency>
+
 
 ```
 
