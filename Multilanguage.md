@@ -1,6 +1,6 @@
 Mateu MDD is i18n friendly.
 
-This means that every label which appears in the UI is translated.
+This means that every label which appears in the UI is translated, and dates and amounts are locale formatted.
 
 The key for translation lookup is the label text.
 
