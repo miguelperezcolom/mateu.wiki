@@ -8,12 +8,7 @@ Here you mainly have 2 options:
 
 ## Dedicated servers
 
-This is my usual option.
-
-Why? 
-
-- price
-- control on hardware
+Today this is my usual option.
 
 While cloud platforms are still expensive, dedicated servers offer a good rate between service, performance and price.  
 
@@ -31,7 +26,7 @@ You must have some linux knowledge, but it always worths it and, anyway, you als
 
 Every day there are more and better platforms to deploy our apps: Amazon, Google, Heroku, Cloud Foundry.
 
-These platforms allow to deploy wars or docker images.
+These platforms allow to deploy wars or docker images. You can also use the managed services (databases, message queues, ...) they offer.
 
 Here you have some useful links:
 
