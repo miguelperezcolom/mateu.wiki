@@ -8,7 +8,7 @@ Here you mainly have 2 options:
 
 ## Dedicated servers
 
-This is my favourite option.
+This is my usual option.
 
 Why? 
 
