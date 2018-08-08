@@ -21,7 +21,7 @@
   - [Change the JPA provider *](Change-the-JPA-provider)
   - [Deploy your app](Deploy-your-app)
   - [Monitor your app](Monitor-your-app)
-  - [Scale your app *](Scale-your-app)
+  - [Scale your app](Scale-your-app)
 - [Supported annotations list](Supported-annotations-list)
 - [Supported properties list](Supported-properties-list)
 - [Other MDD frameworks](Other-MDD-frameworks)
