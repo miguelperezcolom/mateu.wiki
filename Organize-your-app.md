@@ -41,7 +41,7 @@ Here you see how to open a CRUD for your entities:
 
 ```
 
-And, if you want to protect your app, just extend the `isAuthenticationNeeded` method:
+And, if you want to protect your app, just overwrite the `isAuthenticationNeeded` method:
 
 ```java
 
