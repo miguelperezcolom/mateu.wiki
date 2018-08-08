@@ -30,6 +30,8 @@ These platforms allow to deploy wars or docker images. You can also use the mana
 
 If you have a service where requirements are highly dependant on day hours, or on week days, you could perhaps benefit from cloud rates where you pay for what you use.
 
+## How to do it
+
 Here you have some useful links which can be applied to Mateu MDD apps:
 
 - [Cloud deployment explained at Spring](https://docs.spring.io/spring-boot/docs/current/reference/html/cloud-deployment.html)
