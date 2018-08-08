@@ -2,10 +2,10 @@ At some point you will want to deploy your app.
 
 There you have 2 main options:
 
-- use your own servers
+- use dedicated servers
 - deploy to cloud
 
-## Use your own servers
+## Dedicated servers
 
 This is my favourite option.
 
@@ -14,7 +14,9 @@ Why?
 - price
 - control on hardware
 
+While cloud platforms are still expensive, dedicated servers offer a good rate between service, performance and price.  
 
+I am using [OVH](https://www.ovh.es/) today for my personal projects and customers, and I have successfully used for [Cherry Servers](https://www.cherryservers.com/) for several years. They both offer a great service and prices.
 
 
 ## Deploy to cloud
@@ -25,4 +27,5 @@ These platforms allow to deploy wars or docker images.
 
 Here you have some useful links:
 
-- [At Spring](https://docs.spring.io/spring-boot/docs/current/reference/html/cloud-deployment.html)
+- [Cloud deployment explained at Spring](https://docs.spring.io/spring-boot/docs/current/reference/html/cloud-deployment.html)
+- [Deployment explained at the Cuba Framework](https://doc.cuba-platform.com/manual-6.9/deployment_variants.html)
