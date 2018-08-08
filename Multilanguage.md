@@ -1,3 +1,13 @@
-Pendiente
+Mateu MDD is i18n friendly.
 
-Tener en cuenta locales (importes, fecha, ...)
+This means that every label which appears in the UI is translated.
+
+The key for translation lookup is the label text.
+
+If we want to use translation ids instead of full texts, you just have to use the `id` attribute of the  `@Caption` annotation.
+
+Mateu MDD uses the browser language as the target language.
+
+Not only texts are translated, but also locales are respected.
+
+This means that amounts and dates will respect the browser settings.
