@@ -2,13 +2,15 @@ There are some things you should monitor in your apps: memory, cpu, disk and net
 
 You will usually also want to look after your logs. 
 
-And I usually also include business values in my monitoring. 
+And I usually also include business values in my monitoring in order to know if the app is working well or not. 
 
 
 It is a whole world, where we can use those wonderful APM tools like Newrelic, Dynatrace or Appdynamics if you can afford the cost.
+
   
-Also notice that these tools require some learning and dedication.
+Also notice that these tools require some learning and dedication, you should be aware of.
 
 I usually mix linux monitoring tools and my own tools to monitor my apps, where I mix system and business measures, and where I configure email and SMS notifications.  
 
+Ssh access completes my picture.
  
