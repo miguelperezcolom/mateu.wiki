@@ -6,7 +6,7 @@ Some great JPA providers are [OpenJPA](http://openjpa.apache.org/), [Hibernate](
 
 In order to change it you must modify the pom.xml file.
 
-Here you see how to do use Mateu MDD with OpenJPA:
+Here you see how to do use Mateu MDD with DataNucleus:
 
 ```xml
 
