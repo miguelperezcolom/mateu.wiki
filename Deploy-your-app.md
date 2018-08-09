@@ -8,8 +8,6 @@ Here you mainly have 2 options:
 
 ## Dedicated servers
 
-Today this is my usual option.
-
 While cloud platforms are still expensive, dedicated servers offer a good rate between service, performance and price.  
 
 With dedicated servers (IAAS platforms) you get hardware, network, location and DDOS protection and possibly you can get new servers in minutes. 
@@ -43,11 +41,9 @@ Anyway it's plenty of videos and tutorials about deploying wars, creating and de
 
 ## Conclussion
 
-Nothing is free.
+I try to get the best of both worlds.
 
-You have to choose among the cool platform managed services and doing it by yourself. 
+While I use cloud platforms and managed services for webs deployment, I also use dedicated servers to hold my applications core.
 
-Unfortunately I usually have not unlimited resources, so I have to carefully look at cost.
-
-  
+Nothing is free, and you must carefully think about performance and cost (both infrastructure and human work hours) balancing.
 
