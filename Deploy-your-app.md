@@ -22,11 +22,13 @@ You must have some linux knowledge, but it always worths it and, anyway, you als
 
 ## Deploy to cloud
 
-Every day there are more and better platforms to deploy our apps: Amazon, Google, Heroku, Cloud Foundry.
+Every day there are more and better platforms to deploy our apps: Amazon, Google, Heroku, Cloud Foundry, ....
 
 These platforms allow to deploy wars or docker images. You can also use the managed services (databases, message queues, ...) they offer.
 
 If you have a service where requirements are highly dependant on day hours, or on week days, you could perhaps benefit from cloud rates where you pay for what you use.
+
+
 
 ## How to do it
 
