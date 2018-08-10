@@ -39,13 +39,16 @@ Also performance is superior in java and, when you need to scale your app, it is
 
 Here comes a comparison table:
 
-Transactions
-Restrictions
-Triggers
-Queries
+| Database  | Java  |
+|---|---|
+| Transactions  | Transactions  |
+| Tables | Entities (you should change your chip) |
+| Relations  | Collections and references  |
+| Constraints  | Bean validation api  |
+| Triggers | Override setters, entity listeners and callbacks |
+| SQL | JPQL and native SQL |
+| Stored procedures | Class methods |
 
-Inheritance
-UI
 
 
 
