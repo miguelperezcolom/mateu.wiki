@@ -1,0 +1,2 @@
+- Explicar las equivalencias entre el trabajo clásico con bd relacional (restricciones y procedimientos almacenados) y JPA
+- algo más, pero no me acuerdo de que
