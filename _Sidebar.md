@@ -25,6 +25,7 @@
 - [Supported annotations list](Supported-annotations-list)
 - [Supported properties list](Supported-properties-list)
 - [Other MDD frameworks](Other-MDD-frameworks)
+- [OOP and JPA](OOP-and-JPA)
 - [Roadmap](Roadmap)
 
 
