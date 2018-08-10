@@ -39,7 +39,9 @@ Here you have some useful links which can be applied to Mateu MDD apps:
 
 Anyway it's plenty of videos and tutorials about deploying wars, creating and deploying docker images with Kubernetes, Openshift or whatever.
 
+## Resources consumption
 
+> Pendiente
 
 ## Conclussion
 
