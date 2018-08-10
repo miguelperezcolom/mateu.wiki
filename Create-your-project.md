@@ -1,6 +1,6 @@
 ## Maven and JDK >= 8 needed
 
-Mateu MDD needs java 8+.
+Mateu MDD needs maven and java 8+.
 
 I have successfully run it with java 9.
 
