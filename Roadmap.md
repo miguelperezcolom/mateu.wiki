@@ -1,17 +1,12 @@
-This is my roadmap:
+This is my roadmap (revisited):
 
-- complete the framework with new use cases
-- refine the framewrk
-- complete the database (relational and nosql) schema source
-- port to .Net
+- complete and document the framework
+- add unit tests as posiible
+- migrate to Vaadin 10
 
 I know, there are not dates, but please be patient.
 
-Mateu-MDD is already in production in some projects and I think the JPA source will be complete by 2Q2018.
-
-The database schema source is already there, and I think it will be completed by the end of 2018.
-
-The .Net port should be there by the end of 2019.
+Mateu MDD is already in production in some projects and I think it will be complete by the end of 2018.
 
 If the force is with me ;)
 
