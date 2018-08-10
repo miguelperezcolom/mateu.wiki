@@ -1,11 +1,10 @@
-## Maven and Oracle JDK 8 needed
+## Maven and JDK >= 8 needed
 
-Mateu-MDD is currently using javafx for data binding so, in order to make it easy, Oracle's JDK 8 is required.
+Mateu MDD needs java 8+.
 
-I think OpenJDK 9 is including javafx, but I need to check.
+I have successfully run it with java 9.
 
-Not tested against JDK over 8.
-
+I have also successfully deployed it on Heroku.
 
 ## Create you project
 
