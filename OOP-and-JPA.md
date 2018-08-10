@@ -11,7 +11,7 @@ You would also create triggers that react to data changes, and create stored pro
 
 You would also shard your database when you need to horizontally scale.
 
-Over all this, you would create a UI layer to access your database.
+On top of all this, you would create a UI layer to access your database.
 
 This approach is a very much good one and I have used it for many years.
 
