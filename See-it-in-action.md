@@ -9,7 +9,7 @@ To see it in action just go to [http://mdddemo.mateu.io/](http://mdddemo.mateu.i
 It is a showcase which shows the main Mateu MDD usages.
 
 
-You can also try [default app at Heroku](https://artefacto.herokuapp.com/)
+You can also try [the default app deployed at Heroku](https://artefacto.herokuapp.com/)
 
 This is the default project that you get when you create a project using the Mateu MDDD artifact.
 
