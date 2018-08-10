@@ -15,7 +15,6 @@ Basically you use one object (an instance of EntityManager) to save and restore 
 
 You define which objects are persistible by annotating their class with the @Entity annotation, and you can refine the mapping by annotating your classes fields.
 
-**If you do not want to use JPA please go to [Not only JPA](Not-only-JPA)**
 
 ## Create our JPA entities
 
