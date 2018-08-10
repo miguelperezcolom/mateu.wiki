@@ -24,7 +24,7 @@ Please note that they are not mateu-mdd related but pure jpa / eclipselink prope
 
 ### A different database in production
 
-Obviously you only need to provide different properties if you want to use a different database in production than the one you use during development.
+Obviously you just need to provide different properties if you want to use a different database in production than the one you use during development.
 
 While they both are supported by your JPA provider everything should work.
 
