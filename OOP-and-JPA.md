@@ -42,7 +42,7 @@ Here comes an equivalence table:
 | Database  | Java  |
 |---|---|
 | Transactions  | Transactions  |
-| Tables | Entities (you should change your chip) |
+| Tables | Entities (you should change your chip, though) |
 | Relations  | Collections and references  |
 | Constraints  | Bean validation api  |
 | Triggers | Override setters, entity listeners and callbacks |
