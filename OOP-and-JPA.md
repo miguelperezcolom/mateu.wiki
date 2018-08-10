@@ -31,7 +31,13 @@ Java is also a better language than PLSQL, and the Java ecosystem is extremely r
 
 Also, the wonderful java IDEs and tools help.
 
+If you need to develop a complicated logic, you will absolutely prefer to do it with java than with PLSQL.
+
 So, developing in Java is very much more productive than programming in PLSQL.
+
+Also performance is superior in java and, when you need to scale your app, it is easier to achive it with java than with the database.
+
+
 
 
 
