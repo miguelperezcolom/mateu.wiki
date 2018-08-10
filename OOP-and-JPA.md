@@ -9,7 +9,7 @@ You would create the primary and foreign keys, and other restrictions as needed.
 
 You would also create triggers that react to data changes, and create stored procedures to hold your logic.
 
-You would also shard your database when you need to scale.
+You would also shard your database when you need to horizontally scale.
 
 Over all this, you would create a UI layer to access your database.
 
