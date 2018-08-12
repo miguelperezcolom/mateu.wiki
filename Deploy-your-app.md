@@ -8,7 +8,11 @@ This for me means deploying your app with Heroku.
 
 ## Deploying on Heroku
 
-To deploy your app on Heroku you only need to create an account, create an app and link it to you Github repository, and add a Postgresql add-on to your app.
+To deploy your app on Heroku you only need to 
+
+1. create an account, 
+2. create an app inside Heroku and link it to you Github repository, 
+3. and add a Postgresql add-on to your app.
 
 For example: [Sample Mateu MDD app running on Heroku](https://artefacto.herokuapp.com/)
  
