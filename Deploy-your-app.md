@@ -1,8 +1,8 @@
 At some point you will want to deploy your app.
 
-This can be a huge and complicated task and it is out of the scope of this manual, so I will only talk about the simplest deployment.
+This can be a huge and complicated task and it is out of the scope of this manual, so I will only talk about the simplest deployment cases presupposing you have no linux neither database administration knowledge.
 
-This for me means deploying your app with Heroku.
+This means deploying to cloud and use managed services.
 
 ## Deploying on Heroku
 
@@ -18,3 +18,8 @@ You will have you app running, with a postgresql database and a public url.
 
 For example: [Sample Mateu MDD app running on Heroku](https://artefacto.herokuapp.com/)
  
+## Deploying on Google
+
+
+## Deploying on Amazon
+
