@@ -4,7 +4,7 @@ This can be a huge and complicated task and it is out of the scope of this manua
 
 This means deploying to cloud and using managed services.
 
-## Deploying on Heroku
+## Deploying to Heroku
 
 To deploy your app on Heroku you only need to:
 
@@ -21,9 +21,9 @@ For example: [Sample Mateu MDD app running on Heroku](https://artefacto.herokuap
 Here you have a [video]() which explains the process. 
 
  
-## Deploying on Google
+## Deploying to Google
 
 
-## Deploying on Amazon
+## Deploying to Amazon
 
 ## My choice
