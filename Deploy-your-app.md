@@ -6,7 +6,7 @@ This means deploying to cloud and use managed services.
 
 ## Deploying on Heroku
 
-To deploy your app on Heroku you only need to 
+To deploy your app on Heroku you only need to:
 
 1. create an account at Heroku, 
 2. create an app inside Heroku and link it to you Github repository, 
@@ -17,6 +17,9 @@ and that's all.
 You will have you app running, with a postgresql database and a public url.
 
 For example: [Sample Mateu MDD app running on Heroku](https://artefacto.herokuapp.com/)
+
+Here you have a [video]() which explains the process. 
+
  
 ## Deploying on Google
 
