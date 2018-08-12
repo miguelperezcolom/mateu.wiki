@@ -1,8 +1,6 @@
 At some point you will want to deploy your app.
 
-This can be a huge and complicated task.
-
-I will only talk about the simplest deployment.
+This can be a huge and complicated task and it is out of the scope of this manual, so I will only talk about the simplest deployment.
 
 This for me means deploying your app with Heroku.
 
