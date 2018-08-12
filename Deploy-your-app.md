@@ -1,6 +1,6 @@
 At some point you will want to deploy your app.
 
-This can be a huge and complicated task and it is out of the scope of this manual, so I will only talk about the simplest deployment cases presupposing you have no linux neither database administration knowledge.
+This can be a huge and complicated task and it is out of the scope of this manual, so I will only talk about the simplest deployment cases, presupposing you have no linux neither database administration knowledge.
 
 This means deploying to cloud and use managed services.
 
