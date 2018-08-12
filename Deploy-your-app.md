@@ -14,5 +14,9 @@ To deploy your app on Heroku you only need to
 2. create an app inside Heroku and link it to you Github repository, 
 3. and add a Postgresql add-on to your app.
 
+and that's all.
+
+You will have you app running, with a postgresql database and a public url.
+
 For example: [Sample Mateu MDD app running on Heroku](https://artefacto.herokuapp.com/)
  
