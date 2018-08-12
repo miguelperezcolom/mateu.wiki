@@ -4,6 +4,8 @@ This can be a huge and complicated task and it is out of the scope of this manua
 
 This means deploying to cloud and using managed services.
 
+I have already added some files to the basic Mateu MDD archetype so you can easyly deploy to Heroku, to the Google Cloud Platform or to Amazon AWS.
+
 ## Deploying to Heroku
 
 To deploy your app on Heroku you only need to:
