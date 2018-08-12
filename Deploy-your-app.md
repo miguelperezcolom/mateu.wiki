@@ -10,7 +10,7 @@ This for me means deploying your app with Heroku.
 
 To deploy your app on Heroku you only need to 
 
-1. create an account, 
+1. create an account at Heroku, 
 2. create an app inside Heroku and link it to you Github repository, 
 3. and add a Postgresql add-on to your app.
 
