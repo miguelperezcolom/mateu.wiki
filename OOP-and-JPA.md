@@ -4,7 +4,7 @@ Here follow some words about Object Oriented Programming (OOP) which I think tha
 
 In a classic databse based development you would create a database schema to reflect your data model.
 
-You would create the primary and foreign keys, and other restrictions as needed.
+You would create the primary and foreign keys, and other constraints as needed.
 
 You would also create triggers that react to data changes, and create stored procedures to hold your logic and to get data graphs.
 
