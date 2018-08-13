@@ -1,4 +1,4 @@
-So your application has hopefully success and you need to scale.
+So your application has success and you need to scale.
 
 ## Scale the UI
 
