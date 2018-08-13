@@ -1,5 +1,4 @@
-- Explicar las equivalencias entre el trabajo clásico con bd relacional (restricciones, triggers y procedimientos almacenados) y JPA
-- algo más, pero no me acuerdo de que (transacciones)
+Here follow some words about Object Oriented Programming (OOP) which I think that could be useful for someone.
 
 ## Classic development
 
