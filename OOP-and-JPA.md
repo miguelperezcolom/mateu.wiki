@@ -24,7 +24,7 @@ This approach has several benefits.
 
 With java you can use OOP so you can benefit from inheritance and polymorphism.
 
-Your logic can be spread among your classes in a natural distribution, so you find the code where you think it should be. 
+Your logic can be spread among your classes in a natural distribution, so you (should) find the code where you think it should be. 
 
 Java is also a better language than PLSQL, and the Java ecosystem is extremely richer.  
 
