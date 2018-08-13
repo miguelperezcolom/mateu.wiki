@@ -22,9 +22,7 @@ I have not had a deep look at it, yet, but I think it is a great project and I'm
 
 ## JHipster
 
-Well, I think [JHipster](https://www.jhipster.tech/) is a giant.
-
-As far as I have seen JHipster is a code generator, rather than a runtime engine as Mateu MDD is.
+As far as I have seen [JHipster](https://www.jhipster.tech/) is a code generator, rather than a runtime engine as Mateu MDD is.
 
 Also, JHipster seems more like a way to create a project which, out of the box, includes a lot of cool stuff while Mateu MDD only cares about the application core. Currently Mateu MDD is not about deployment or log viewing.
 
