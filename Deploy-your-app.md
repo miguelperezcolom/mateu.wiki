@@ -10,7 +10,7 @@ I have already added some files to the basic Mateu MDD archetype so you can easy
 
 Mateu MDD applications generate just a war file.
 
-You only need a servlet container to deploy it.
+You only need a servlet container (jetty, tomcat, undertow, ...) to deploy it.
 
 ## Deploying to Heroku
 
