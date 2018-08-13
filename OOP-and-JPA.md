@@ -2,7 +2,7 @@ Here follow some words about Object Oriented Programming (OOP) which I think tha
 
 ## Classic development
 
-In a classic bd based development you would create a database schema to reflect your data model.
+In a classic databse based development you would create a database schema to reflect your data model.
 
 You would create the primary and foreign keys, and other restrictions as needed.
 
