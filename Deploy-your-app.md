@@ -27,7 +27,7 @@ and that's all.
 
 You will have you app running, with a postgresql database and a public url.
 
-For example: [Sample Mateu MDD app running on Heroku](https://artefacto.herokuapp.com/)
+To see it in action visit [Sample Mateu MDD app running on Heroku](https://artefacto.herokuapp.com/)
 
 Here you have a [video]() which explains the process. 
 
