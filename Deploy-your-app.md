@@ -21,7 +21,7 @@ To deploy your app on Heroku you only need to:
 
 1. create an account at Heroku, 
 2. create an app inside Heroku and link it to you Github repository, 
-3. and add a Postgresql add-on to your app (if you use JPA).
+3. and add a Postgresql add-on to your app (if you want to persist you JPA entities).
 
 and that's all.
 
