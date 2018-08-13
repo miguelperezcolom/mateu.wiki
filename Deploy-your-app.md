@@ -6,7 +6,7 @@ This means deploying to cloud and using managed services.
 
 I have already added some files to the basic Mateu MDD archetype so you can easyly deploy to Heroku, to the Google Cloud Platform or to Amazon AWS.
 
-## The basis
+## Remember
 
 Mateu MDD applications generate just a war file.
 
