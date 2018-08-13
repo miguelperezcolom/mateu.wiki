@@ -20,6 +20,8 @@ Anyway, there is a quite better approach with java.
 
 With JPA you can move the weight of your application from your database to the java layer.
 
+You basically work with objects which can be persisted.
+
 This approach has several benefits.
 
 With java you can use OOP so you can benefit from inheritance and polymorphism.
