@@ -29,9 +29,9 @@ For example: [Sample Mateu MDD app running on Heroku](https://artefacto.herokuap
 Here you have a [video]() which explains the process. 
 
  
-## Deploying to Google
+## Deploying to Google Cloud Platform
 
 
-## Deploying to Amazon
+## Deploying to Amazon AWS
 
 ## My choice
