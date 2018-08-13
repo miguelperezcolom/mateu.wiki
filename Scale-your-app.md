@@ -1,6 +1,6 @@
 So your application has success and you need to scale.
 
-You need to be aware of 2 points:
+You should be aware of 2 points:
 
 - scale the UI
 - scale JPA
