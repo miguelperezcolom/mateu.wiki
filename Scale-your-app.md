@@ -1,5 +1,12 @@
 So your application has success and you need to scale.
 
+You need to be aware of 2 points:
+
+- scale the UI
+- scale JPA
+
+
+
 ## Scale the UI
 
 Using Vaadin has some benefits and some drawbacks.
