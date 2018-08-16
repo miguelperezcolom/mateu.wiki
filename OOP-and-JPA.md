@@ -45,7 +45,7 @@ Here comes an equivalence table:
 | Transactions  | Transactions  |
 | Tables | Entities (you should change your chip, though) |
 | Relations  | Collections and references  |
-| Constraints  | Bean validation api  |
+| Constraints  | Bean validation api and JPA annotations |
 | Triggers | Override setters, entity listeners and callbacks |
 | SQL | JPQL and native SQL |
 | Stored procedures | Class methods |
