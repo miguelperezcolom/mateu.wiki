@@ -52,6 +52,7 @@ And, if you want to protect your app, just overwrite the `isAuthenticationNeeded
 
 ```
 
+You can do a lot more things with Mateu MDD, but here we are just opening your appetite ;)
 
 It your application structure is more complex and you need submenus and things like this, please keep reading...
 
