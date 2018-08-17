@@ -16,7 +16,8 @@ Some examples:
     // here the EntityManager and the UserData parameters are injected by Mateu MDD
 
     public static Person returnsEntity(EntityManager em) {
-        return (Person) em.createQuery("select x from " + Person.class.getName() + " x").getResultList().get(0);
+        return (Person) em.createQuery("select x from " + 
+                          Person.class.getName() + " x").getResultList().get(0);
     }
 
 ```
