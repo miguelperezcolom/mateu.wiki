@@ -9,11 +9,12 @@ Those special parameter types are:
 Remember your model object is already binded to the UI.
 
 
-Some examples:
+Here you have an example of EntityManager injection:
 
 ```java
 
-    // here the EntityManager and the UserData parameters are injected by Mateu MDD
+    // here the EntityManager is injected by Mateu MDD
+    // and the method is run inside a JPA transtaction
 
     public static Person returnsEntity(EntityManager em) {
         return (Person) em.createQuery("select x from " + 
@@ -21,6 +22,9 @@ Some examples:
     }
 
 ```
+
+
+And here you have an example of `PushWriter`injection:
 
 
 ```java
@@ -38,6 +42,7 @@ Some examples:
 
 ```
 
+And here you have an example of CRUD list view selection injection:
 
 ```java
 
