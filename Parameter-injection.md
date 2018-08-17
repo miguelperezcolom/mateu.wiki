@@ -33,6 +33,7 @@ And here you have an example of `PushWriter`injection:
     // Here Mateu MDD injects a PushWriter to push notifications 
     // while the process is running
 
+    @Action
     public static void longRunning(PushWriter pw) throws Exception {
         int maxSeconds = 20;
         for (int i = 0; i < maxSeconds; i++) {
