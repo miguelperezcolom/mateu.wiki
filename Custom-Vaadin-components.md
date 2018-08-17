@@ -20,7 +20,7 @@ So, you just annotate your field and provide the field builder:
     private String value;
 
 ```   
-Here `MyFieldBuilder` must extend the `JPAFieldBuilder` abstract class. 
+Here `MyFieldBuilder` must extend the `AbstractFieldBuilder` abstract class. 
 
 ### Return it from a method call
 
