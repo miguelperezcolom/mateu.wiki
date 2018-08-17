@@ -24,6 +24,7 @@
   - [Scale your app](Scale-your-app)
 - [Supported annotations list *](Supported-annotations-list)
 - [Supported properties list *](Supported-properties-list)
+- [Provided classes list *](Provided-classes-list)
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [OOP and JPA](OOP-and-JPA)
 - [Roadmap](Roadmap)
