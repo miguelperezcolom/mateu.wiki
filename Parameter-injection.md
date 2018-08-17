@@ -15,14 +15,25 @@ Some examples:
 
     // here the EntityManager and the UserData parameters are injected by Mateu MDD
 
-    @Action(name = "Enter inventory")
-    public void add(EntityManager em, UserData user,
-                    @NotNull InventoryAction action,
-                    @NotNull LocalDate start,
-                    @NotNull LocalDate end,
-                    @NotNull RoomType room,
-                    @Caption(name = "Nr of rooms") @NotNull int quantity
-                    ) throws Throwable {
+    public static Person returnsEntity(EntityManager em) {
+        return (Person) em.createQuery("select x from " + Person.class.getName() + " x").getResultList().get(0);
+    }
+
+```
+
+
+```java
+
+    // Here Mateu MDD injects a PushWriter to push notifications while the process is running
+
+    public static void longRunning(PushWriter pw) throws Exception {
+        int maxSeconds = 20;
+        for (int i = 0; i < maxSeconds; i++) {
+            pw.push("Completed " + Math.round(100d * i / maxSeconds) + "%");
+            Thread.sleep(1000);
+        }
+        pw.done("Finished");
+    }
 
 ```
 
