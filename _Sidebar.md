@@ -11,7 +11,7 @@
   - [Wizards *](Wizards)
   - [Parameter injection](Parameter-injection)
   - [Dynamic UI *](Dynamic-UI)
-  - [Styling](Styling)
+  - [Styling *](Styling)
   - [Custom Vaadin components](Custom-Vaadin-components)
   - [Authentication](Authentication)
   - [I18n *](I18n)
