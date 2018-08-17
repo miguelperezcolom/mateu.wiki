@@ -30,7 +30,7 @@ public class MySimpleApp extends SimpleMDDApplication {
 
 ```
 
-Here you see how to open a CRUD for your entities:
+If you want to let you users maintain any of your JPA entities you can tell Mateu MDD to expose a CRUD as follows:
 
 ```java
 
