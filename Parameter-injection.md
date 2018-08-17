@@ -16,6 +16,7 @@ Here you have an example of EntityManager injection:
     // here the EntityManager is injected by Mateu MDD
     // and the method is run inside a JPA transtaction
 
+    @Action
     public static Person returnsEntity(EntityManager em) {
         return (Person) em.createQuery("select x from " + 
                           Person.class.getName() + " x").getResultList().get(0);
