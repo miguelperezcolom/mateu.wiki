@@ -73,7 +73,7 @@ oauthonly=false
 
 If you are using `localhost:8080` for development, you do not need to provide them. Just use the default values provided by the archetype.
 
-Please not the `oauth.newusersallowed` property. If not present or with a value different than `true` users need to be present in your database.
+Please note the `oauth.newusersallowed` property. If not present or with a value different than `true` users need to be present in your database.
 
 If `oauth.newusersallowed`'s value is true then a new user is created in our database when a new user authenticates with any of the OAuth providers.
 
