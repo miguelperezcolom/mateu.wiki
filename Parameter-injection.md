@@ -29,7 +29,8 @@ And here you have an example of `PushWriter`injection:
 
 ```java
 
-    // Here Mateu MDD injects a PushWriter to push notifications while the process is running
+    // Here Mateu MDD injects a PushWriter to push notifications 
+    // while the process is running
 
     public static void longRunning(PushWriter pw) throws Exception {
         int maxSeconds = 20;
@@ -51,7 +52,8 @@ And here you have an example of CRUD list view selection injection:
     // in the list view of the CRUD 
 
     @Action
-    public static void sendEmails(UserData user, List<Customer> selection) throws Throwable {
+    public static void sendEmails(UserData user, List<Customer> selection) 
+                                            throws Throwable {
         // iterate the list of customers and send an email to each
     }
 
