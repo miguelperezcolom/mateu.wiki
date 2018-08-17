@@ -8,7 +8,7 @@
   - [MDD](MDD)
   - [Create your model *](Create-your-model)
   - [Views](Views)
-  - [Wizards](Wizards)
+  - [Wizards *](Wizards)
   - [Parameter injection](Parameter-injection)
   - [Dynamic UI *](Dynamic-UI)
   - [Styling](Styling)
