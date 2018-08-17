@@ -34,6 +34,5 @@ Notes for next release
 
 - [Routing](Routing)
 - [Components](Components)
-- [Change JPA implementation](Change-JPA-implementation)
-- [Deploy to cloud](Deploy-to-cloud)
+
 
