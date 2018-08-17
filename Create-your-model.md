@@ -334,7 +334,7 @@ So far we have seen how to expose our data model to a UI, we have seen what Mate
 
 In next chapters we will look at some special cases like views and wizards.
 
-And remember you can have a look at the complete supported annotations list at [Supported annotations list](Supported-annotations-list).
+And remember you can see the whole possibilities at [http://mdddemo.mateu.io/](http://mdddemo.mateu.io/) and you can have a look at the complete supported annotations list at [Supported annotations list](Supported-annotations-list).
 
 
 
