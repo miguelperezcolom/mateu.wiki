@@ -4,10 +4,13 @@ They say it's better one image than 1000 words.
 
 
 
+## Showcase
+
 To see it in action just go to [http://mdddemo.mateu.io/](http://mdddemo.mateu.io/).
 
 It is a showcase which shows the main Mateu MDD usages.
 
+## Simple app
 
 You can also try [the default app deployed at Heroku](https://artefacto.herokuapp.com/). 
 
