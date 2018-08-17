@@ -3,7 +3,7 @@ When you publish a method from you server side classes there are some parameters
 Those special parameter types are:
 
 - `EntityManager`: if you want to enclose your method inside a JPA transaction 
-- Selected items from the list view
+- Selected items from a list view
 - `PushWriter`: for reporting during long running tasks  
 
 Remember your model object is already binded to the UI.
