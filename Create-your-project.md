@@ -51,7 +51,8 @@ And that's all!
 Now you have your own project and can start creating your own entities, actions and menus.
 
 
-For deploying your app please see [this chapter of the manual](Deploy-your-app).
+For deploying your app and make it visible please see [this chapter of the manual](Deploy-your-app).
+
 
 In next chapters we will go deeper to know what can Mateu-MDD do for us.
 
