@@ -22,6 +22,8 @@ So, you just annotate your field and provide the field builder:
 ```   
 Here `MyFieldBuilder` must extend the `AbstractFieldBuilder` abstract class. 
 
+Please check the project at Github for examples.
+
 ### Return it from a method call
 
 In order to open you Vaadin component you can return it from any method annotated as an action:
