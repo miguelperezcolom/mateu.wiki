@@ -6,7 +6,7 @@ In a classic databse based development you would create a database schema to ref
 
 You would create the primary and foreign keys, and other constraints as needed.
 
-You would also create triggers that react to data changes, and create stored procedures to hold your logic and to get data graphs.
+You would also create triggers that react to data changes, and create stored procedures to hold your logic and to get data graphs out of the database.
 
 You would also shard your database when you need to horizontally scale.
 
