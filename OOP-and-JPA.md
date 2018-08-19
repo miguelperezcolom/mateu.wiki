@@ -12,7 +12,7 @@ You would also shard your database when you need to horizontally scale.
 
 On top of all this, you would create a UI layer to access your database.
 
-This approach is a very much good one and I have used it for many years. It is rock solid.
+This approach is a very much good one and I have used it for many years. It is rock solid and very much clear.
 
 Anyway, there is a quite better approach with java.
 
