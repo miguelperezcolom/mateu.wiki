@@ -4,7 +4,7 @@ So, there exist the User and Permission classes, which you can obviously extend 
 
 Or just ignore them if you do not need authentication or if you prefer to use a different authentication mechanism.
 
-Authentication is today used at area and module level, and when building the menu.
+Authentication is today used at aaplication, area and module level, and when building the menu.
 
 So, you can say if an area is available for public access or you can control which menu options are shown depending on the user.
 
