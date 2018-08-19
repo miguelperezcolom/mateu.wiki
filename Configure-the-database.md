@@ -10,6 +10,15 @@ mvn jetty:run \
 ...
 ```
 
+Remember you can specify a properties file by issuing:
+
+```
+mvn jetty:run \
+-Dappconf=your_properties_file_path
+...
+```
+
+
 Here are the postgresql database related properties:
 
 ```
@@ -28,10 +37,3 @@ Obviously you just need to provide a different set of properties if you want to 
 
 While both databases are supported by your JPA provider everything should work.
 
-Remember you can specify a properties file by issuing:
-
-```
-mvn jetty:run \
--Dappconf=your_properties_file_path
-...
-```
