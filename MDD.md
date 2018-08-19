@@ -1,4 +1,4 @@
-Mateu MDD is a lightweight Model Driven Development (aka MDD) framework.
+Mateu MDD is a light Model Driven Development (aka MDD) framework.
 
 So, you define your data model using annotated java classes (tipically JPA entities, **though not only**) and Mateu-MDD inspects them to create on the fly a responsive web application to maintain your data.
 
@@ -80,7 +80,8 @@ You create your plain java class and use it as the target of a CRUD view, like b
 
 @Getter@Setter
 public class SampleJPQLToPMOCrudView extends 
-                  AbstractJPQLCrudView<SampleJPQLToPMOCrudView.Row, SamplePMO> {
+                  AbstractJPQLCrudView<SampleJPQLToPMOCrudView.Row
+                                                , SamplePersistentPOJO> {
 
     private String filter;
 
@@ -155,7 +156,7 @@ And the PMO would be something like this:
 ```java
 
 @Getter@Setter
-public class SamplePMO implements PMO {
+public class SamplePPOJO implements PersistentPOJO {
 
     private String name;
 
@@ -223,7 +224,7 @@ Or create an action when building any menu:
 
 Remember you can also expose your classes methods. 
 
-By default any of your entity methods will be exposed as a button in the actions bar (inside the list view if it is a static method, or in the editor view if the method is not static).
+By default any of your entity methods which are annotated with `@Action` will be exposed as a button in the actions bar (inside the list view if it is a static method, or in the editor view if the method is not static).
 
 If you want to expose any method in the application menu, you would simply add an action like the following to your menu:
 
@@ -241,7 +242,7 @@ You can return any object. Mateu MDD will take care of showing the result in the
 
 Some sample return values are:
 
-- void: the user will go back
+- void: a message of `Done` will be shown
 - any java object: it will be shown
 - Vaadin component: it will be added to the result view
 - a JPQL query: a list view with the result will be shown
