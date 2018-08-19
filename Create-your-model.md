@@ -3,9 +3,9 @@ To create a mateu-mdd application you basically have 2 tasks:
 - create a model
 - define your app structure and menus
 
-Remember you can create the model using JPA, a relational database, a nosql database or POJOS.
-
 This chapter focuses on the first point.
+
+Remember you can create the model using JPA, a relational database, a nosql database or POJOS.
 
 ## JPA
 
@@ -13,7 +13,7 @@ In short, JPA is a java specification which states how to persist your java obje
 
 Basically you use one object (an instance of EntityManager) to save and restore objects to and from your database. 
 
-You define which objects are persistible by annotating their class with the @Entity annotation, and you can refine the mapping by annotating your classes fields.
+You define which objects are persistible by annotating their class with the @Entity annotation, and you can refine the mapping by annotating your class fields.
 
 
 ## Create our JPA entities
@@ -72,48 +72,18 @@ To do it we must just add the option in our application menu:
 
 ```java
 
-package com.example;
+public class MyApp extends SimpleMDDApplication {
 
-import com.example.model.Curency;
-import com.google.common.collect.Lists;
-import io.mateu.common.BaseMDDApp;
-import io.mateu.ui.core.client.app.*;
-import io.mateu.ui.mdd.client.MDDAction;
 
-import java.util.List;
-
-public class MyApp extends BaseMDDApp {
-    @Override
-    public String getName() {
-        return "Demo app";
+    @Action
+    public AbstractAction mascotas() {
+        return new MDDOpenCRUDAction("Mis mascotas", Mascota.class);
     }
 
-    @Override
-    public List<AbstractArea> buildAreas() {
-        return Lists.newArrayList(new AbstractArea("Demo area") {
-            @Override
-            public List<AbstractModule> buildModules() {
-                return Lists.newArrayList(new AbstractModule() {
-                    
 
-                    @Override
-                    public List<MenuEntry> buildMenu() {
-                        return Lists.newArrayList(
-
-                           new MDDAction("Currencies", Currency.class)
-
-                        );
-                    }
-
-                });
-            }
-        });
-    }
 }
 
 ```
-
-
 
 
 ## Run our app
