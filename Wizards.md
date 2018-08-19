@@ -29,7 +29,8 @@ In Mateu MDD you can use wizards as method parameters, instead of using methods 
 ```java
 
     @Action("Book hotel")
-    public static AbstractAction book(UserData user, HotelBookingWizardFirstPage wizard) 
+    public static AbstractAction book(UserData user, 
+                              HotelBookingWizardFirstPage wizard) 
                         throws Throwable {
 
         // gather data from the wizard object and confirm the booking
