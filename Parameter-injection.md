@@ -1,4 +1,4 @@
-When you expose a method from you server side classes there are some parameters whose values will be injected by mateu-mdd.
+When you expose a method from you server side classes there are some parameters whose values will be injected by Mateu MDD.
 
 Those special parameter types are:
 
