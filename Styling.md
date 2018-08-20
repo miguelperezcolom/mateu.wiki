@@ -60,6 +60,54 @@ You can also create your own css classes as explained here.
 
 # Styling grids
 
-> PENDIENTE
+There are 2 ways to style grids:
+
+- by annotating column fields with the `CellStyleGenerator` annotation
+- by making your entity implement the `GridDecorator` interface and overriding the `decorateGrid` method 
+
+## Annotate with @CellStyleGenerator
+
+Let's say you have a column which is inferred from a field of your row class.
+
+You only need to annotate the field with the `CellStyleGenerator` annotation to provide a class for knowing which css styles must be added to each cell.
+
+That class must implement the `ICellStyleGenerator` interface.
+
+Here you have an exampple:
+
+```java
+
+    @CellStyleGenerator(SentCellStyleGenerator.class)
+    private boolean sent;
+
+```
+
+Where the `SentCellStyleGenerator` class is something like this:
+
+```java
+
+/**
+ * Created by miguel on 24/4/17.
+ */
+public class SentCellStyleGenerator implements ICellStyleGenerator {
+
+    @Override
+    public String getStyles(Object row, Object value) {
+        return (value != null && value instanceof Boolean && ((Boolean)value))?"success":"info";
+    }
+
+    @Override
+    public boolean isContentShown() {
+        return false;
+    }
+}
+
+```
+
+ 
+
+## Implement the GridDecorator interface
+
+
 
 
