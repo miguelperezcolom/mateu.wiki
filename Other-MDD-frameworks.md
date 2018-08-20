@@ -12,6 +12,10 @@ I think their product is quite similar to Mateu MDD, though I think we have arri
 
 Also, OpenXava is a completely mature project while Mateu MDD is a newborn.
 
+## Apache Isis
+
+> Pendiente revisar y comentar
+
 ## Linkki framework
 
 The [linkki framework](http://linkki-framework.org/) is another awesome framework which implements the Presentation Model Object (PMO) pattern.
