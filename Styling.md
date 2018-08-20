@@ -109,6 +109,42 @@ public class SentCellStyleGenerator implements ICellStyleGenerator {
 
 ## Implement the GridDecorator interface
 
+You can access the Vaadin Grid component and modify it from within your entiry class.
+
+To do it, you just need to implement the `GridDecorator` interface.
+
+
+Here you have an example:
+
+```java
+
+@Entity
+@Getter@Setter
+public class GridDecoratorDemoEntity implements GridDecorator {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private long id;
+
+
+    @SearchFilter
+    private String stringField;
+
+    private int intField;
+
+
+    @Override
+    public void decorateGrid(Grid grid) {
+        grid.getColumn("stringField").setStyleGenerator(new StyleGenerator() {
+            @Override
+            public String apply(Object o) {
+                return (((Integer)((Object[])o)[3]) > 20)?"green":"";
+            }
+        });
+    }
+}
+
+```
 
 
 
