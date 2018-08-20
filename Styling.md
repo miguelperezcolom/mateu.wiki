@@ -93,7 +93,8 @@ public class SentCellStyleGenerator implements ICellStyleGenerator {
 
     @Override
     public String getStyles(Object row, Object value) {
-        return (value != null && value instanceof Boolean && ((Boolean)value))?"success":"info";
+        return (value != null && value instanceof Boolean && ((Boolean)value))
+                                  ?"success":"info";
     }
 
     @Override
