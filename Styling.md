@@ -65,7 +65,7 @@ There are 2 ways to style grids:
 - by annotating column fields with the `CellStyleGenerator` annotation
 - by making your entity implement the `GridDecorator` interface and overriding the `decorateGrid` method 
 
-## Annotate with @CellStyleGenerator
+## Annotate fields with @CellStyleGenerator
 
 Let's say you have a column which is inferred from a field of your row class.
 
