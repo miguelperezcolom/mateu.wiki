@@ -6,11 +6,16 @@ For these cases I added support for wizards inside Mateu MDD.
 
 A wizard is just a set of steps the user must follow when filling some values or parameters.
 
+We can open wizards in 3 cases:
+
+- by using the `MDDOpenWizard` action
+- as a field editor, by using the `@Wizard` annotation
+- when returned from a method
+
+
 To create a wizard you must implement the `WizardPage` interface for each of the wizard pages:
 
 ```java
-
-package io.mateu.mdd.core.interfaces;
 
 public interface WizardPage {
 
@@ -18,41 +23,23 @@ public interface WizardPage {
 
     WizardPage getNext();
 
+    default boolean isValid() {
+        return true;
+    }
+
+    default void onOk() throws Throwable {
+        System.out.println("wizard done");
+    }
+
 }
 
 ```
 
-The wizard allows also to state some actions for the gathered data.
-
-In Mateu MDD you can use wizards as method parameters, instead of using methods with a lot of parameters.
-
-```java
-
-    @Action("Book hotel")
-    public static AbstractAction book(HotelBookingWizardFirstPage wizard) 
-                        throws Throwable {
-
-        // gather data from the wizard object and confirm the booking
-
-        return new MDDOpenEditorAction(booking);
-
-    }
-
-```
-
-
-
-
-Remember that your method will be exposed to the user as a view action or as a menu option.
-
-So, when the user wants to call your method where you application logic resides, he will be presented a wizard and he will have to follow all of the steps, filling the parameter values.
+The user will navigate through the wizard pages until `getNext()` return `null`, when the user will be presented a button to call the last page's `onOk` method.
 
 For each step you can query your database to fill the following step, or whatever you need to do.
 
-Finally, the user will click `OK` and the method will be called.
-
-All of the data values entered by the user will be available inside your wizard object at your method.
-
+All of the data values entered by the user are available inside your wizard pages at any moment.
 
 And that's all.
 
