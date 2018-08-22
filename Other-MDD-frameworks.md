@@ -14,7 +14,13 @@ Also, OpenXava is a completely mature project while Mateu MDD is a newborn.
 
 ## Apache Isis
 
-> Pendiente revisar y comentar
+Apache Isis is a wonderful and very complete Domain Driven Development framework.
+
+It uses JDO for persistence.
+
+It relies on DataNucleus, Wicket and Shiro.
+
+I think it's more or less the same idea as Mateu MDD, though obviously far more complete and mature. 
 
 ## Linkki framework
 
