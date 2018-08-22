@@ -8,9 +8,9 @@ We could also need to change the color of some content, or enable or disable but
 
 There are several ways to do this:
 
-- using the stylist
+- using a stylist class
+- from within the POJO / entity class
 - subclassing referenced objects
-- updating other values from with setters
 
 
 ### Stylist
@@ -23,9 +23,14 @@ In your stylist class you can create methods like `List<String> get<field name>S
 
 You can also enable or disable action buttons by creating methods like `boolean isMyActionEnabled(M model)` in your stylist.
 
+### From your POJO / entity class
+
+The same methods that you create at the stylist can be created in your POJO / entity class.
+
+The resultant class can quickly become quite dirty, but for simple cases it can do the work.
+
 ### Subclasses
 
+If a referenced field is subclassed then a combobox is shown to select the subclass.
 
-
-### Code inside setters
-
+The UI changes accordingly to show the subclass fields. 
