@@ -6,7 +6,7 @@ Fortunately there are other awesome MDD frameworks out there.
 
 [OpenXava](http://www.openxava.org/) is a great framework with a lot of excellent features.
 
-As far as I have seen OpenXava generates CRUDs from our JPA entities. 
+As far as I have seen OpenXava generates, on the fly, CRUDs from our JPA entities. 
 
 I think their product is quite similar to Mateu MDD, though I think we have arrived by different ways.
 
