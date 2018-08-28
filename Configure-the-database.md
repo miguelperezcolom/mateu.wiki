@@ -26,7 +26,6 @@ javax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/mateu-mdd
 javax.persistence.jdbc.driver=org.postgresql.Driver
 javax.persistence.jdbc.user=postgres
 javax.persistence.jdbc.password=aa
-eclipselink.target-database=io.mateu.common.model.util.MiPostgreSQLPlatform
 ```
 
 Please note that they are not mateu-mdd related but pure jpa / eclipselink properties. 
