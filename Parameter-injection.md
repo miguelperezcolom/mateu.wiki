@@ -54,7 +54,7 @@ And here you have an example of CRUD list view selection injection:
     // in the list view of the CRUD 
 
     @Action
-    public static void sendEmails(UserData user, List<Customer> selection) 
+    public static void sendEmails(UserData user, Set<Customer> selection) 
                                             throws Throwable {
         // iterate the list of customers and send an email to each
     }
