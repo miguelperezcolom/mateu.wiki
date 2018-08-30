@@ -1,5 +1,5 @@
 - toString
-- explicar hashCode y equeals
+- explicar hashCode y equals
 - diferencias entre listas y sets
 - explicar cascade y orphanremoval
 - primary keys (generadas)
