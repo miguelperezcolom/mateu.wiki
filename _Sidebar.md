@@ -27,6 +27,7 @@
 - [Provided classes list *](Provided-classes-list)
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [OOP and JPA](OOP-and-JPA)
+- [Good practices](Good-practices)
 - [Roadmap](Roadmap)
 
 
