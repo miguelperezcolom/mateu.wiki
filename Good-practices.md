@@ -1,0 +1,7 @@
+- toString
+- explicar hashCode y equeals
+- diferencias entre listas y sets
+- explicar cascade y orphanremoval
+- primary keys (generadas)
+- lazy
+- ...
