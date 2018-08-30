@@ -1,6 +1,7 @@
 - toString
 - explicar hashCode y equals
 - diferencias entre listas y sets
+- explicar los mapas
 - explicar cascade y orphanremoval
 - primary keys (generadas)
 - lazy
