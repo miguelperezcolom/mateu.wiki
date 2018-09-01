@@ -1,6 +1,13 @@
 You can add some methods to your class for styling it depending on your model values.
 
 
+In this class, you can provide methods to know which css classes must be added to any component of your editor form.
+
+You can also provide methods to know if the editor fields must be visible or hidden.
+
+You can also provide methods to know if the editor actions must be enabled or disabled.
+
+
 Here you have an example:
 
 
@@ -57,12 +64,9 @@ public class StyledItselfDemoEntity {
 
 ```
 
+If you do not want to pollute your model class with style related stuff, you can move all of this logic to a separate class.
 
 You can provide a subclass of `AbstractStylist` for changing the styles of an editor according to the model data.
-
-In this class, you can provide methods to know which css classes must be added to any component of your editor form.
-
-You can also provide methods to know if the editor actions must be enabled or disabled.
 
 Here you have an example:
 
