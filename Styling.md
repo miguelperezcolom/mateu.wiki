@@ -1,3 +1,63 @@
+You can add some methods to your class for styling it depending on your model values.
+
+
+Here you have an example:
+
+
+```java
+@Entity
+@Getter@Setter
+public class StyledItselfDemoEntity {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private long id;
+
+
+    private String stringField = "zzzz";
+
+    private int value;
+
+    private String visibleWhenLessThan10 = "visible when value is lower than 10";
+
+    transient String visibleWhenMoreThan10 = "visible when value is greater than 10";
+
+    private String aux;
+
+    @Action
+    public void myAction() {
+        System.out.println("my action called");
+    }
+
+
+
+
+
+
+
+    public List<String> getVisibleWhenLessThan10Styles(StyledDemoEntity model) {
+        return Arrays.asList((model.getValue() >= 10)?"hidden":"");
+    }
+
+    public List<String> getVisibleWhenMoreThan10Styles(StyledDemoEntity model) {
+        return Arrays.asList((model.getValue() <= 10)?"hidden":"");
+    }
+
+
+    public boolean isAuxVisible(StyledDemoEntity model) {
+        return model.getValue() > 25;
+    }
+
+    public boolean isMyActionEnabled(StyledDemoEntity model) {
+        return model.getValue() > 20;
+    }
+
+
+}
+
+```
+
+
 You can provide a subclass of `AbstractStylist` for changing the styles of an editor according to the model data.
 
 In this class, you can provide methods to know which css classes must be added to any component of your editor form.
