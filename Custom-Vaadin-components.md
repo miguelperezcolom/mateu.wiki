@@ -7,6 +7,7 @@ You have several ways to use your own native Vaadin components:
 - use the `@FieldBuilder` annotation
 - return it from a published method call
 - use the `MDDOpenCustomComponentAction`
+- overwrite the `getFieldBuilder` method of your application
 
 ### Annotate your field with @FieldBuilder
 
@@ -50,3 +51,25 @@ Or create an action when building any menu:
 
 ```
 
+
+
+### Overwrite the `getFieldBuilder` method of your application
+
+
+```java
+
+/**
+ * Created by miguel on 3/1/17.
+ */
+public class ERPApp extends BaseMDDApp {
+
+    // here your app stuff
+
+    @Override
+    public AbstractFieldBuilder getFieldBuilder(FieldInterfaced field) {
+        if (FareValue.class.equals(field.getType())) return new FareValueFieldBuilder();
+        else return super.getFieldBuilder(field); // remember to call the super method ;)
+    }
+}
+
+``` 
