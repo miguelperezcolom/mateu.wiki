@@ -1,7 +1,7 @@
-To create a mateu-mdd application you basically have 2 tasks:
+As we pointed out in a previous chapter, for creating a mateu-mdd application you basically have 2 tasks:
 
-- create a model
-- define your app structure and menus
+1. create a model
+1. define your app structure and menus
 
 This chapter focuses on the first point.
 
