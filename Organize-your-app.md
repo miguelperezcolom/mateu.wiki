@@ -52,6 +52,51 @@ And, if you want to protect your app, just overwrite the `isAuthenticationNeeded
 
 ```
 
+
+## Add submenus
+
+You can add submenus quite easily by extending the `SubMenu` class:
+
+```java
+
+public class SubMenu {
+
+    @Action
+    public String option1() {
+        return "Returned from option 1";
+    }
+
+
+    @Action
+    public String option2() {
+        return "Returned from option 2";
+    }
+
+}
+
+
+```
+
+And then use it from your application class:
+
+```java
+
+public class SimpleApp extends SimpleMDDApplication {
+
+    ...
+
+    @SubApp(order = 3)
+    public SubMenu aSubMenu() {
+        return new SubMenu();
+    }
+
+    ...
+
+}
+
+```
+
+
 You can do a lot more things with Mateu MDD, but here we are just opening your appetite ;)
 
 It your application structure is more complex and you need submenus and things like this, please keep reading...
