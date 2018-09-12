@@ -23,7 +23,7 @@
 - [Supported properties list](Supported-properties-list)
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [OOP and JPA](OOP-and-JPA)
-- [Good practices](Good-practices)
+- [Good practices *](Good-practices)
 - [Roadmap](Roadmap)
 
 
