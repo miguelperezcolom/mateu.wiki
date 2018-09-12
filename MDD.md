@@ -6,7 +6,7 @@ So, you define your data model using annotated java classes (tipically JPA entit
 ![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd01.png?raw=true)
 
 
-It's not only about writing code fast, but the resultant code is bullet proof. There are no mistakes and the app works as expected. My experience is that maintenances done with MDD never fail and I live very much more calm. 
+It's not only about writing code fast, but the resultant code is bullet proof. There are no mistakes and the app works as expected. My experience is that maintenances done with MDD never fail and I live much more peacefully. 
 
 Since the written code is the minimum, there are no places to make coding errors;)
 
