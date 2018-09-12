@@ -12,7 +12,7 @@ Currently you can create a list view (a browser with filters) from anything:
 - a jpql query
 - a method call
 
-## List any thing
+## List anything
 
 You just need to implement the `RpcView<F, C>`  interface, where F is the filters class and C is the result row class. 
 
