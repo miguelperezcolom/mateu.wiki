@@ -27,7 +27,7 @@ and that's all.
 
 You will have you app running, with a postgresql database and a public url.
 
-To see it in action visit [Intro to Mateu MDD (Spanish)](https://youtu.be/Z482QqB4jYI).
+To see it in action visit this [sample app](https://artefacto.herokuapp.com/).
 
-Here you have a [video]() which explains the process. 
+Here you have a [video (in Spanish)](https://youtu.be/Z482QqB4jYI) which explains the process. 
 
