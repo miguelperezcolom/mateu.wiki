@@ -114,13 +114,30 @@ public class StyledDemoEntity {
 
 ## Available CSS classes
 
-Here comes the list of available CSS classes:
+The list of available CSS classes in as constant values at the `io.mateu.mdd.core.CSS` class:
 
-> PENDIENTE
+```java
 
-You can also create your own css classes as explained here.
+package io.mateu.mdd.core;
 
-> PENDIENTE
+public class CSS {
+
+    public static final String GREENBGD = "mdd-green-bgd";
+    public static final String ORANGEBGD = "mdd-orange-bgd";
+    public static final String REDBGD = "mdd-red-bgd";
+    public static final String YELLOWBGD = "mdd-yellow-bgd";
+    public static final String BROWNBGD = "mdd-brown-bgd";
+    public static final String GREYBGD = "mdd-grey-bgd";
+    public static final String WHITEBGD = "mdd-white-bgd";
+    public static final String BLUEBGD = "mdd-blue-bgd";
+
+    public static final String CANCELLED = "cancelled";
+    public static final String NOPADDING = "nopadding";
+
+    ...
+}
+
+```
 
 # Styling grids
 
