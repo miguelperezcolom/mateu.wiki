@@ -10,7 +10,7 @@ It's not only about writing code fast, but the resultant code is bullet proof. T
 
 Since the written code is the minimum, there are no places to make coding errors;)
 
-Anyway, a real application is not only about maintaining entities with CRUDs, but you need to add custom views. 
+Anyway, a real application is not just maintaining entities with CRUD, but you need to add custom components.
 
 With Mateu MDD you can do it.
 
