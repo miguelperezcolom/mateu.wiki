@@ -55,7 +55,7 @@ Or create an action when building any menu:
 
 ### Overwrite the `getFieldBuilder` method of your application
 
-Do this if you want to change the defalt field builder for a field type.  
+Do this if you want to change the **default** field builder for a field type for the whole application.  
 
 ```java
 
