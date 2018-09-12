@@ -22,7 +22,7 @@ mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes \
 
 This archetype generates a project which uses a H2 file persisted database.
 
-It will create the files int the form `~/<you-group-id>-<your-artifact-id>.*`
+It will create the files with the format of  `~/<you-group-id>-<your-artifact-id>.*`
 
 Anyway, you can change the database as explained [here](Configure-the-database)
 
