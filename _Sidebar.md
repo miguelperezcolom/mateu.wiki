@@ -11,12 +11,10 @@
   - [Wizards](Wizards)
   - [Parameter injection](Parameter-injection)
   - [Dynamic UI](Dynamic-UI)
-  - [Styling *](Styling)
+  - [Styling](Styling)
   - [Custom Vaadin components](Custom-Vaadin-components)
-  - [Authentication](Authentication)
-<!--  - [I18n *](I18n) -->
-  - [Project inheritance and composition](Project-inheritance-and-composition)
-<!--
+  - [Authentication](Authentication)<!--  - [I18n *](I18n) -->
+  - [Project inheritance and composition](Project-inheritance-and-composition)<!--
   - [Create your reports *](Create-your-reports)
   - [Full text search *](Full-text-search)
 -->
@@ -25,8 +23,7 @@
   - [Monitor your app](Monitor-your-app)
   - [Scale your app](Scale-your-app)
 - [Supported annotations list *](Supported-annotations-list)
-- [Supported properties list *](Supported-properties-list)
-<!--
+- [Supported properties list *](Supported-properties-list)<!--
 - [Provided classes list *](Provided-classes-list)
 -->
 - [Other MDD frameworks](Other-MDD-frameworks)
