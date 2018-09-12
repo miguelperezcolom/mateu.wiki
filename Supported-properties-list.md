@@ -48,8 +48,6 @@ eclipselink.ddl-generation.output-mode=database
 eclipselink.jdbc.uppercase-columns=true
 eclipselink.jpa.uppercase-column-names=true
 
-eclipselink.target-database=io.mateu.common.model.util.MiPostgreSQLPlatform
-
 ```
 
  
