@@ -32,7 +32,10 @@ javax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/mateu-mdd
 ###tmpurl=http://tmp
 ###tmpdir=/Users/miguel/tmpnginx
 appname=Your Mateu-MDD app
+
 defaultpuname=yourapp
+
+productionMode=true
 
 eclipselink.logging.level=WARNING
 eclipselink.weaving=static
