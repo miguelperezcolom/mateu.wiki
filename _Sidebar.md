@@ -26,10 +26,3 @@
 - [Good practices *](Good-practices)
 - [Roadmap](Roadmap)
 
-
-Notes for next release
-
-- [Routing](Routing)
-- [Components](Components)
-
-
