@@ -8,8 +8,7 @@ So, you define your data model using annotated java classes (tipically JPA entit
 
 It's not only about writing code fast, but the resultant code is bullet proof. There are no mistakes and the app works as expected. My experience is that maintenances done with MDD never fail and I live very much more calm. 
 
-As the written code is the minimum, there do not exist places to do coding mistakes ;)
-
+Since the written code is the minimum, there are no places to make coding errors;)
 
 Anyway, a real application is not only about maintaining entities with CRUDs, but you need to add custom views. 
 
