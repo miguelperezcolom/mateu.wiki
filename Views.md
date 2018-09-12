@@ -51,7 +51,7 @@ public class MyRPCListView
 
 ```
 
-## CRUD any thing
+## CRUD anything
 
 If you want to use the list view as a mean to access and edit records, you should implement the `RpcCrudView<F, C, T>` instead of the `RpcView<F, C>` interface, where the added `T` is the target POJO or entity type. 
 
