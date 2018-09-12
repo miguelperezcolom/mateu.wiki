@@ -149,13 +149,13 @@ As you can see above, you will return a list of the Areas of your application.
 
 An area is a big piece of your application (e.g. admin, financial, operations, booking, ...).
 
-You users will always be in 1 only area while working with your app, and will only see the options available in their current area.
+Your users will always be in 1 only area while working with your app, and they will only see the options available in that current area.
 
-If they want to do something which is in another area of your application, they will have to switch to that area to see the menus ad choose the option.
+If they want to do something which is in another area of your application, they will have to switch to that area to see the menus and choose the option.
 
-In fact, there is a search in menus option so he can directly call that menu option, but the idea is that the user will only see at each moment the options for the area he is working at.
+In fact, there is a search in menu options list so they can directly call a menu option from there, but the idea is the user to only see the options for the area he is working at.
 
-If your app has only 1 area, all this behaviour is hidden.
+If your app has 1 only area, all this behaviour is hidden.
 
 
 Here you have a simple area example:
