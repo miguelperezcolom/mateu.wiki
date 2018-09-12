@@ -55,7 +55,7 @@ And, if you want to protect your app, just overwrite the `isAuthenticationNeeded
 
 ## Add submenus
 
-You can add submenus quite easily by extending the `SubMenu` class:
+You can add submenus quite easily by creating a class with @Action annotated methods:
 
 ```java
 
