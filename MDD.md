@@ -10,11 +10,9 @@ It's not only about writing code fast, but the resultant code is bullet proof. T
 
 Since the written code is the minimum, there are no places to make coding errors;)
 
-Anyway, a real application is not just maintaining entities with CRUD, but you need to add custom components.
+On the other side, a real application is not just maintaining entities with CRUD, but you need to add custom components. With Mateu MDD you can do it.
 
-With Mateu MDD you can do it.
-
-## Typical workflow
+## Typical Mateu MDD workflow
 
 These are the common choices for exposing you model entities, from the easiest one to the finest grained one. 
 
