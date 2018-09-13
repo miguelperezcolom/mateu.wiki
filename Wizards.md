@@ -37,7 +37,7 @@ public interface WizardPage {
 
 ```
 
-The user will navigate through the wizard pages until `getNext()` return `null`, when the user will be presented a button to call the last page's `onOk` method.
+The user will navigate through the wizard pages until `hasNext()` returns `false`, when the user will be presented a button to call the last page's `onOk` method.
 
 For each step you can query your database to fill the following step, or whatever you need to do.
 
