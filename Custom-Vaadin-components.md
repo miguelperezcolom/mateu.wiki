@@ -8,7 +8,7 @@ You have several ways to use your own native Vaadin components:
 - return it from a published method call
 - use the `MDDOpenCustomComponentAction`
 - overwrite the `getFieldBuilder` method of your application
-- use it as any field type 
+- embed it in an editor 
 
 ### Annotate your field with @FieldBuilder
 
@@ -76,7 +76,7 @@ public class ERPApp extends BaseMDDApp {
 
 ``` 
 
-## Use it as any field type
+## Embed in an editor
 
 If you want to embed any Vaadin component in your editor, you just need to create fields in your entity / pojo with the Vaadin component as type:
 
