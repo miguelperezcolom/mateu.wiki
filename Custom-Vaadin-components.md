@@ -8,6 +8,7 @@ You have several ways to use your own native Vaadin components:
 - return it from a published method call
 - use the `MDDOpenCustomComponentAction`
 - overwrite the `getFieldBuilder` method of your application
+- use it as any field type 
 
 ### Annotate your field with @FieldBuilder
 
@@ -74,3 +75,43 @@ public class ERPApp extends BaseMDDApp {
 }
 
 ``` 
+
+## Use it as any field type
+
+If you want to embed any Vaadin component in your editor, you just need to create fields in your entity / pojo with the Vaadin component as type:
+
+```java
+
+@Getter@Setter
+public class CustomFieldsPOJO {
+
+    private String name;
+
+    private int age;
+
+    private String city;
+
+    @SameLine
+    private Button button = new Button("Fill rest of fields", e -> {
+        setState("Baleares");
+        setCountry("Spain");
+        setTelephone("+34 629 60 21 88");
+        setEmail("miguelperezcolom@gmail.com");
+
+        MDD.refreshUI();
+    });
+
+
+    private String state;
+
+    private String country;
+
+    private String telephone;
+
+    private String email;
+
+}
+
+```
+
+You can view the result at [the demo website](http://mdddemo.mateu.io/public/showcasearea/mainmodule/fields/morefields/vaadincomponentfields).
