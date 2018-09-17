@@ -1,9 +1,9 @@
 
 ## Thanks to
 
-SonarCould for their great tool, and for making it freely available for open source project
+SonarCloud for their great tool, and for making it freely available for open source projects
 
-<img src="https://sonarcloud.io/images/sonarcloud-logo.svg"/>
+<div style="background-color: black;"><img src="https://sonarcloud.io/images/sonarcloud-logo.svg" width="150px"/></div>
 
 
 Install4j and JProfiler for providing licenses of their great tools. I really appreciate it
