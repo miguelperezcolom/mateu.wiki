@@ -7,6 +7,15 @@ So here it is:
 [Mateu MDD at SonarCloud](https://sonarcloud.io/dashboard?id=miguelperezcolom_mateu-mdd)
 
 
+And for the bakery app:
+
+[The bakery app at SonarCloud](https://sonarcloud.io/dashboard?id=miguelperezcolom_bakery)
+
+
+Please notice that everything is green with the bakery app. The less code, the less errors ;)
+
+
+
 Thanks, Sonar!
 
 
