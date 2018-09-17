@@ -3,7 +3,7 @@
 
 Vaadin for their wonderful framework
 
-<img width="150px" src="https://vaadin.com/images/vaadin-logo.svg" style="background-color: darkgrey;"></img>
+<img width="150px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Vaadin_Logo.svg/1280px-Vaadin_Logo.svg.png" style="background-color: darkgrey;"></img>
 
 SonarCloud for their great tool, and for making it freely available for open source projects
 
