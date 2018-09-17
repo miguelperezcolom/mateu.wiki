@@ -12,7 +12,7 @@ And for the bakery app:
 [The bakery app at SonarCloud](https://sonarcloud.io/dashboard?id=miguelperezcolom_bakery)
 
 
-Please notice that everything is green with the bakery app. The less code, the less errors ;)
+**Please notice that everything is green with the bakery app. The less code, the less errors ;)**
 
 
 
