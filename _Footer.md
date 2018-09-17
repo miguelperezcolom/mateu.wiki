@@ -1,7 +1,7 @@
 
 ## Thanks to
 
-Vaadin for their wonderful framework
+Vaadin for their wonderful framework, and for offering it as open source
 
 <img width="150px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Vaadin_Logo.svg/1280px-Vaadin_Logo.svg.png" style="background-color: darkgrey;"></img>
 
