@@ -3,7 +3,7 @@
 
 SonarCloud for their great tool, and for making it freely available for open source projects
 
-<div style="background-color: black;"><img src="https://sonarcloud.io/images/sonarcloud-logo.svg" width="150px"/></div>
+<span style="background-color: black;"><img src="https://www.sonarqube.org/assets/logo-31ad3115b1b4b120f3d1efd63e6b13ac9f1f89437f0cf6881cc4d8b5603a52b4.svg" width="150px"/></span>
 
 
 Install4j and JProfiler for providing licenses of their great tools. I really appreciate it
