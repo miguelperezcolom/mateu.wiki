@@ -26,4 +26,5 @@
 - [Good practices *](Good-practices)
 - [Mateu MDD at SonarQube](Sonar)
 - [Roadmap](Roadmap)
+- [Thanks](Thanks)
 
