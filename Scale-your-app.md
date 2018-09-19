@@ -31,7 +31,7 @@ When you update an entity, all other servers are notified so they know they must
 
 Please read [this wiki article](https://wiki.eclipse.org/EclipseLink/Examples/JPA/CacheCoordination) to know how you can achive this with Eclipselink.  
 
-And finally you could be interested on database sharding but, as people say, this is another history ;)
+And finally you could be interested on database replication and sharding but, as people say, this is another history ;)
 
 
  
