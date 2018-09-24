@@ -34,7 +34,7 @@ And here you have an example of `PushWriter`injection:
     // while the process is running
 
     @Action
-    public static void longRunning(PushWriter pw) throws Exception {
+    public static void longRunningTask(PushWriter pw) throws Exception {
         int maxSeconds = 20;
         for (int i = 0; i < maxSeconds; i++) {
             pw.push("Completed " + Math.round(100d * i / maxSeconds) + "%");
