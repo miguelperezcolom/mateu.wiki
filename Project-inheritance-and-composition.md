@@ -14,3 +14,49 @@ For instance you could have an ERP application (an horizontal solution which sup
 
 It is a very easy to understand schema and you can build extremely complicated and modular applications this way.
 
+## Extending persistence units
+
+In order to extend persistence units Mateu MDD includes a maven plugin so you can create new persistence units from existing ones.
+
+You just need to include the following code in your pom.xml:
+
+```xml
+  <build>
+    <plugins>
+...
+      <plugin>
+        <groupId>io.mateu.jpa-utils</groupId>
+        <artifactId>pujoiner-plugin</artifactId>
+        <version>0.0.1</version>
+
+        <configuration>
+          <puname>yourapp</puname>
+          <extendspu>anotherpu</extendspu>
+        </configuration>
+
+        <executions>
+          <execution>
+            <phase>compile</phase>
+            <goals>
+              <goal>procesarpus</goal>
+            </goals>
+          </execution>
+        </executions>
+
+      </plugin>
+
+...
+
+    </plugins>
+  </build>
+
+
+
+```
+
+
+
+ 
+
+
+
