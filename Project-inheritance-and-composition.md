@@ -54,7 +54,7 @@ You just need to include the following code in your pom.xml:
 
 ```
 
-
+As a result you will have a new persistence.xml file including all entities from the dependant persistence units and your own persistence unit. 
 
  
 
