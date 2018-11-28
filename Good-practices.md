@@ -10,4 +10,6 @@
 - estructuras ordenadas
 - lanzar java.lang.Error en lugar de Exception desde prepersist, ...
 - cloneAsConverted cuando se usa @Convert
+- public HotelContractDueDate createFaresInstance() {...}
+- @FieldsFilter
 - ...
