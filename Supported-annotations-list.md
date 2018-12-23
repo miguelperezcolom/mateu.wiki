@@ -9,10 +9,16 @@ METHOD
 ### Parameters
 |Name|Description|
 |---|---|
-|name|Label for the button|
+|value|Label for the button|
+|icon|Icon for the button. Use VaadinIcons to choose one icon|
 |callOnEnterKeyPressed|If true then it is called when the user presses the enter key while the form is focused|
 |addAsAButton|If true it will be added as a button inside the form instead of being added at the form's toolbar|
 |confirmationMessage|If not empty then a confirm dialog with this message will be shown to the user before performing the action|
+|keepOpened|When set to true and shown in an editor, the editor will not be closed after action execution. By default we go back to the CRUD list|
+|order|Order for showing in the action bar. Java reflection does not guarantee the order of methods when we ask for them|
+|style|Set an style for this button. Use ValoTheme.BUTTON_xx values|
+|saveBefore|when shown in an editor, save will be performed before action execution|
+|saveAfter|when shown in an editor, save will be performed after action execution|
 
 ### Example
 
@@ -22,36 +28,9 @@ METHOD
         System.out.println("test 2!!!");
     }
 ```
- 
 
 
-## @Badges
-### Description
-Use this annotation to state that a method is returning a list of badges to be shown at the top of the page.
-### Scope
-METHOD
-### Parameters
-None
-### Example
-```java
-    @Badges
-    public List<Data> getBadges() {
-        List<Data> l = new ArrayList<>();
-        l.add(new Data("_css", "brown", "_value", "" + getTotalNetValue()));
-        String s = "";
-        ProcessingStatus v = getProcessingStatus();
-        if (v != null) switch (v) {
-            case INITIAL:
-            case DATA_OK: s = "azul"; break;
-            case PURCHASEORDERS_SENT:
-            case PURCHASEORDERS_READY: s = "naranja"; break;
-            case PURCHASEORDERS_CONFIRMED: s = "verde"; break;
-            case PURCHASEORDERS_REJECTED: s = "rojo"; break;
-        }
-        l.add(new Data("_css", s, "_value", "" + getProcessingStatus()));
-        return l;
-    }
-```
+
 
 ## @Caption
 
@@ -79,6 +58,9 @@ FIELD, PARAMETER
     }
 ```
 
+
+
+
 ## @CellStyleGenerator
 
 ### Description
@@ -102,6 +84,71 @@ FIELD
     @CellStyleGenerator(IconCellStyleGenerator.class)
     private String icon;
 ```
+
+
+
+
+
+## @Code
+
+### Description
+
+Use it to tell Mateu MDD that it must use the AceEditor to edit this field
+
+### Scope
+
+FIELD
+
+### Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|mode|String|The language. E.g. javascript, java, scala, ...|
+|theme|String|The editor style. E.g. eclipse, github, terminal, textmate, ...|
+
+### Example
+
+```java
+    @Code
+    private String myCode;
+```
+
+
+
+
+
+
+## @ColumnWidth
+
+### Description
+
+Use it for setting a column width
+
+### Scope
+
+FIELD
+
+### Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|value|double|The desired column with|
+
+### Example
+
+```java
+    @ColumnWidth(150)
+    @NotEmpty
+    private String invoiceNumber;
+```
+
+
+
+
+
+
+
+
 
 ## @DoNotIncludeSeparator
 
