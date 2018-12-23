@@ -152,7 +152,7 @@ FIELD
 
 ### Description
 
-Use it to set the possible values for a field
+Use it to set the possible values for a field. Tipically used for nested comboboxes, or fields visible or not depending on other fields values
 
 ### Scope
 
@@ -211,35 +211,6 @@ METHOD
 
 
 
-
-
-
-
-## @DoNotIncludeSeparator
-
-### Description
-
-Use it when you want to override the default behaviour of Mateu-MDD, which adds a separator to embedded object fields. 
-
-### Scope
-
-FIELD, PARAMETER
-
-### Parameters
-
-None
-
-### Example
-```java
-
-    @Tab("Terms")
-    @DoNotIncludeSeparator
-    @Column(name = "terms_hotel")
-    @Convert(converter = HotelContractPhotoConverter.class)
-    private HotelContractPhoto terms;
-
-```
-
 ## @EndTabs
 
 ### Description
@@ -263,6 +234,48 @@ None
 
 ```
 
+
+
+
+
+
+
+
+
+## @FieldsFilter
+
+### Description
+
+Use it when you want to show only some fields on a child (Collection field) entity.
+
+### Scope
+
+FIELD
+
+### Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|value|String|Comma separated list of fields to show|
+
+### Example
+
+```java
+
+    @OneToMany(cascade = CascadeType.ALL, mappedBy = "hotelContract")
+    @FieldsFilter("date,amount,paid")
+    private List<HotelContractDueDate> dueDates = new ArrayList<>();
+
+
+```
+
+
+
+
+
+
+
+
 ## @FullWidth
 
 ### Description
@@ -285,7 +298,10 @@ None
 
 ```
 
-## @Help (no implementado!)
+
+
+
+## @Help
 
 ### Description
 
@@ -312,6 +328,95 @@ FIELD, PARAMETER
 
 ```
 
+
+
+
+
+
+## @Html
+
+### Description
+
+Use it to tell Mateu MDD that it must use a RichTextArea to edit this field
+
+### Scope
+
+FIELD
+
+### Parameters
+
+None
+
+### Example
+
+```java
+    @Html
+    private String someHtmlValue;
+```
+
+
+
+
+
+
+## @HtmlCol
+
+### Description
+
+Use it to tell Mateu MDD that this field must be read as Html when shown in a grid
+
+### Scope
+
+FIELD
+
+### Parameters
+
+None
+
+### Example
+
+```java
+    @HtmlCol
+    @ColumnWidth(100)
+    private String icons;
+```
+
+
+
+
+
+
+
+
+
+
+## @IFrame
+
+### Description
+
+Use it to tell Mateu MDD that this field holds an URL and must be shown as an Iframe inside the app
+
+### Scope
+
+FIELD, METHOD
+
+### Parameters
+
+None
+
+### Example
+
+```java
+    @IFrame
+    public static URL returnURLInIframe() throws MalformedURLException {
+        return new URL("http://elpais.es");
+    }
+```
+
+
+
+
+
 ## @Ignored
 ### Description
 
@@ -333,6 +438,13 @@ None
     private String password;
 
 ```
+
+
+
+
+
+
+
 
 ## @Indelible
 
@@ -367,72 +479,18 @@ public abstract class AbstractTask {
 
 ```
 
-## @KeyClass
 
+
+
+
+## @Keep
 ### Description
 
-Use it to state which class should be used to create a combo for choosing the key value. 
+Use it to state that a field value should remain when you choose to "save and create" a new object by using the Ctrl + Alt + S shortcut in an editor.
 
 ### Scope
 
 FIELD
-
-### Parameters
-
-|Name|Type|Description|
-|---|---|---|
-|value|Class|Entities used to fill the combo. Value will be taken from the @Id field|
-
-### Example
-
-```java
-
-    @ElementCollection
-    @MapLabels(labelForKey = "Moneda", labelForValue = "Usuario")
-    @KeyClass(Currency.class)
-    @ValueClass(User.class)
-    private Map<String, String> currencyUser = new HashMap<>();
-
-```
-
-## @KeyQL
-
-### Description
-
-Use it when you want to show a combo for choosing the key value inside a map entry.
-
-### Scope
-
-FIELD
-
-### Parameters
-
-|Name|Type|Description|
-|---|---|---|
-|value|String|JPQL sentence used to fill the combo. Value will be taken from the first column|
-
-
-### Example
-
-```java
-
-    @ElementCollection
-    @MapLabels(labelForKey = "Moneda", labelForValue = "Usuario")
-    @KeyQL("select x.isoCode, x.name from Currency x order by x.name")
-    @ValueClass(User.class)
-    private Map<String, String> currencyUser = new HashMap<>();
-
-```
-
-## @Links
-
-### Description
-
-Use it annotate a method which is returning a list of links which must be shown under the editor header.
-
-### Scope
-
-METHOD
 
 ### Parameters
 
@@ -441,16 +499,75 @@ None
 ### Example
 
 ```java
-
-    @Links
-    public List<MDDLink> getLinks() {
-        List<MDDLink> l = new ArrayList<>();
-        l.add(new MDDLink("Purchase Orders", PurchaseOrder.class, 
-                   ActionType.OPENLIST, new Data("sendingTasks.id", getId())));
-        return l;
-    }
+    @ManyToOne
+    @NotNull
+    @Keep
+    private User owner;
 
 ```
+
+
+
+
+
+## @KPI
+### Description
+
+Use it to state that a field should be shown as a KPI in the list view or in the editor view
+
+### Scope
+
+FIELD
+
+### Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|reversed|boolean|Set it when it is a boolean value and false means positive and true means negative|
+
+### Example
+
+```java
+    @KPI
+    private LocalDateTime lastLogin;
+
+    @KPI
+    private int failedLogins;
+```
+
+
+
+
+
+
+## @KPIInline
+### Description
+
+Use it to state that a field should be shown as a big KPI, typically inside a dashboard
+
+### Scope
+
+FIELD
+
+### Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|reversed|boolean|Set it when it is a boolean value and false means positive and true means negative|
+|style|String|For changing the style of this KPI|
+
+### Example
+
+```java
+    @KPIInline(style = CSS.SUPERKPI)
+    private int bookingsToday = 53;
+```
+
+
+
+
+
+
 
 ## @ListColumn
 
