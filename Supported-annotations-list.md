@@ -148,6 +148,71 @@ FIELD
 
 
 
+## @DataProvider
+
+### Description
+
+Use it to set the possible values for a field
+
+### Scope
+
+FIELD, PARAMETER
+
+### Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|dataProvider|Class<? extends AbstractDataProvider>|The DataProvider class|
+|itemCaptionGenerator|Class<? extends ItemCaptionGenerator>|The ItemCaptionGenerator class|
+
+### Example
+
+```java
+    @DataProvider(dataProvider = MyDataProvider.class)
+    private String stringField;
+```
+
+
+
+
+
+
+
+
+## @DependsOn
+
+### Description
+
+Use it to tell Mateu MDD to call this method each time one of the listed fields change
+
+### Scope
+
+METHOD
+
+### Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|value|String|Comma separated list of fields to watch at|
+
+### Example
+
+```java
+    @DependsOn("state")
+    public DataProvider getCityDataProvider() throws Throwable {
+        return new JPQLListDataProvider("select x from " + City.class.getName() + " x " 
+                 + ((getState() != null)?" where x.state.id = " + getState().getId():""));
+    }
+```
+
+
+
+
+
+
+
+
+
 
 
 ## @DoNotIncludeSeparator
