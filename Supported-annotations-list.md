@@ -1,4 +1,4 @@
-# Propietary annotations list (Under review)
+# Propietary annotations list
 
 
 ## @Action
