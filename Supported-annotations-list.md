@@ -565,15 +565,18 @@ FIELD
 
 
 
-### Updated till here!!!
-
-
 
 ## @ListColumn
 
 ### Description
 
 Use it when you want to state that the annotated field should be used to create a column at the list view.
+
+By default all simple fields will appear in the list view of a CRUD. You can use the @ListColumn annotation to state which fields must appear as columns in the list view.
+
+If there is any field annotated with @ListColumn then only fields annotated with @ListColumn will appear as columns in the list vew.
+
+Remember you ca use multiple @ListColumn annotations on the same field. You can do it when you want to show several nested fields as columns, by using the `field` parameter of the annotation.
 
 ### Scope
 
@@ -584,85 +587,55 @@ FIELD
 |Name|Type|Description|
 |---|---|---|
 |value|String|The column caption|
-|ql|String|Use it to override the default generated jpql for this column|
 |field|String|Use it when you want to show a nested field|
-|order|boolean|Use it if you want this field to be included in the order part of the JPQL statement|
-|width|int|With of the column, in pixels|
-
 
 ### Example
 
 ```java
 
-    @ListColumn("Name")
+    @ListColumn
     private String name;
 
-```
-
-## @ListColumns
-
-### Description
-
-Holder for a list of @ListColumn, as @ListColumn can happen several times for the same field.
-
-### Scope
-
-FIELD
-
-### Parameters
-
-|Name|Type|Description|
-|---|---|---|
-|value|ListColumn[]|The list of @ListColumn annotations|
-
-
-### Example
-
-```java
-
-    @Tab("General")
-    @FullWidth
     @ManyToOne
-    @NotNull
-    @SearchFilter(value="Booking Id", field = "id")
-    @SearchFilter(field = "agencyReference")
-    @SearchFilter(field = "agency")
-    @ListColumn(value="Boking", field = "id")
-    @ListColumn(field = "agencyReference", width = 150)
-    @ListColumn(field = "agency", width = 150)
-    @SearchFilter(field = "leadName")
-    @ListColumn(field = "leadName")
+    @ListColumn(field = "leadname")
+    @ListColumn(field = "created")
     private Booking booking;
 
 ```
 
-## @MapLabels
+
+## @MainSearchFilter
 
 ### Description
 
-Captions (or labels) for a map field.
+Use it to state that a field must appear as main search filter in the list vew of CRUDs.
+
+Main search filters are the ones which appear in the list view. Other filters appear when you click on the "filters" button of the list view.
+
+By default only the first 3 fields appear as main search filters. When you use the @MainSearchFilter annotation only these fields will appear as main search filters.
+
+You can use several @MainSearchFilter annotations on the same field. You can do it when you want to show several nested fields as search filters, by using the `field` parameter of the annotation.
 
 ### Scope
 
-FIELD
+TYPE
 
 ### Parameters
 
 |Name|Type|Description|
 |---|---|---|
-|labelForKey|String|Label for the key|
-|labelForValue|String|Label for the value|
+|field|String|Use it for nested fields|
 
 
 ### Example
 
 ```java
 
-    @ElementCollection
-    @MapLabels(labelForKey = "Moneda", labelForValue = "Usuario")
-    @KeyClass(Currency.class)
-    @ValueClass(User.class)
-    private Map<String, String> currencyUser = new HashMap<>();
+    @ManyToOne(cascade = CascadeType.MERGE)
+    @MainSearchFilter(field = "searchableContent")
+    @NotNull
+    @ListColumn
+    private BankAccount account;
 
 ```
 
@@ -694,6 +667,36 @@ public class AuthToken {
 
 ```
 
+
+
+## @NoChart
+
+### Description
+
+Use it to avoid showing a chart in the list view.
+
+By default Mateu MDD will create a chart for @ManytoOne and enumeration fields.
+
+### Scope
+
+FIELD
+
+### Parameters
+
+None
+
+### Example
+
+```java
+
+    @NoChart
+    private BookingStatus status;
+
+```
+
+
+
+
 ## @NotInEditor
 
 ### Description
@@ -719,6 +722,39 @@ None
 
 ```
 
+
+
+
+## @NotInlineEditable
+
+### Description
+
+Mateu MDD will create an editable grid for collection fields when it can (when all nested fields are basic or @ManyToOne fields).
+
+Use this annotation when you want to edit collection elements in a separate window.
+
+### Scope
+
+FIELD
+
+### Parameters
+
+None
+
+### Example
+
+```java
+
+    @Tab("Fares")
+    @NotInlineEditable
+    private List<LinearFare> fares = new ArrayList<>();
+
+```
+
+
+
+
+
 ## @NotInList
 
 ### Description
@@ -743,58 +779,65 @@ None
 
 ```
 
-## @OptionsClass
+
+
+
+## @NotWhenCreating
 
 ### Description
 
-Use this annotation when you want the user to choose from a list of entities. The field annotated with @Id will be used.
+Use it when you a want a field or an @Action not to be shown in an editor for new objects, so it is only shown when editing an existing object.
+ 
 
 ### Scope
 
-FIELD
+FIELD, METHOD
 
 ### Parameters
 
-|Name|Type|Description|
-|---|---|---|
-|value|Class|Entity class to fill the combo|
-
+None
 
 ### Example
 
 ```java
 
-    @OptionsClass(RoomType.class)
-    private String room;
-
+    @Action(order = 5, confirmationMessage = "Are you sure you want to confirm this booking?"
+        , style = ValoTheme.BUTTON_FRIENDLY, icon = VaadinIcons.CHECK)
+    @NotWhenCreating
+    public void confirm(EntityManager em) {
+        setActive(true);
+    }
+    
 ```
 
 
-## @OptionsQL
+
+
+## @NotWhenEditing
 
 ### Description
 
-Use this annotation when you want the user to choose from the result of JPQL query. The first column will be used.
+Use it when you a want a field or an @Action not to be shown in an editor for existing objects, so it is only shown when editing a new (unsaved) object.
+ 
 
 ### Scope
 
-FIELD
+FIELD, METHOD
 
 ### Parameters
 
-|Name|Type|Description|
-|---|---|---|
-|value|String|The JPQL sentence used to fill the combo|
-
+None
 
 ### Example
 
 ```java
 
-    @OptionsQL("select x.code, x.name from RoomType x order by x.name")
-    private String room;
-
+    @NotWhenEditing
+    private boolean confirmed = true;
+    
 ```
+
+
 
 ## @Order
 
@@ -847,11 +890,11 @@ None
 
 ```
 
-## @Owned
+## @Password
 
 ### Description
 
-Use it to state that the referenced object is edited inside this editor form.
+Use it to state a field holds a password value, so characters must be shown as `*`.
 
 ### Scope
 
@@ -859,103 +902,90 @@ FIELD
 
 ### Parameters
 
-|Name|Type|Description|
-|---|---|---|
-|fields|String|Comma separated list of fields|
-|label|String|Comma separated list of labels for fields|
+None
 
 ### Example
 
 ```java
 
-    @ManyToOne(cascade = CascadeType.ALL)
-    @Owned
-    private Propiedad hijo;
+    @Password
+    private String password;
 
 ```
 
-## @OwnedList
+## @Pdf
 
 ### Description
 
-Use it to state that the referenced objects are edited inside this editor form, as a table.
+Use it to state that the annotated method result (which must be a collection of objects) must be serialized in a Pdf.
 
 ### Scope
 
-FIELD
+FIELD, METHOD
 
 ### Parameters
 
-|Name|Type|Description|
-|---|---|---|
-|fields|String|Comma separated list of columns|
-|label|String|Comma separated list of labels for columns|
-|totalize|String|Comma separated list of columns which must be totalized|
+None
 
 ### Example
 
 ```java
 
-    @OneToMany
-    @OwnedList
-    private List<InvoiceLine> lines = new ArrayList<>();
-
-```
-
-## @Parameter
-
-### Description
-
-Use it to state a parameter's caption
-
-### Scope
-
-PARAMETER
-
-### Parameters
-
-|Name|Type|Description|
-|---|---|---|
-|name|String|The parameter caption/label|
-
-### Example
-
-
-```java
-
-    @Action(name = "Create token")
-    public void createToken(EntityManager em, @NotNull @Parameter(name = "Agency") Actor a
-            , @Parameter(name = "Hotel") Hotel h) throws IOException {
-        AuthToken t = new AuthToken();
-        em.persist(t);
-        t.setActor(a);
-        t.setHotel(h);
-        t.setUser(this);
-        t.setMaturity(null);
-        t.setActive(true);
-
-        t.setId(t.createId(this));
+    @Pdf
+    public static List<Person> returnsListAsReport(EntityManager em) {
+        return em.createQuery("select x from " + Person.class.getName() + " x").getResultList();
     }
+    
+```
+
+## @Position
+
+### Description
+
+Use it to state field's position inside an editor
+
+### Scope
+
+FIELD
+
+### Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|value|int|This field's position inside the editor form|
+
+### Example
+
+
+```java
+
+    @Position(2)
+    private Integer age;
 
 ```
 
-## @Private
+
+
+## @QLFilter
 ### Description
-Use it when you want a view to be private 
+
+By default Mateu MDD will offer all instances of a class for @ManyToOne fields.
+
+Use this annotation if you want to include any filter on the jpql used to list all options.
+
+Please note that the referenced type will be aliased as `x``
+
 ### Scope
-TYPE
+FIELD
 ### Parameters
 None
 ### Example
 
 ```java
 
-@Entity
-@Private
-@Table(name = "_USER")
-@Getter@Setter
-public class User {
-
+    @ManyToOne
+    @QLFilter("x.provider = true")
+    private Partner preferredProvider;
 
 ```
 
@@ -972,16 +1002,35 @@ TYPE
 ### Example
 ```java
 
-@Entity
-@Getter
-@Setter
-@QLForCombo(ql = "select x.code, x.name.es from HotelCategory x order by x.name.es")
-public class HotelCategory {
+    @Entity
+    @Getter
+    @Setter
+    @QLForCombo(ql = "select x.code, x.name.es from HotelCategory x order by x.name.es")
+    public class HotelCategory {
 
-    @Id
-    private String code;
+      @Id
+      private String code;
 
 ```
+
+
+
+## @RightAlignedCol
+### Description
+Use it when you want a field column to be right aligned when shown in a list view.
+### Scope
+FIELD
+### Parameters
+None
+### Example
+
+```java
+    
+    @RightAlignedCol
+    private String owner;
+
+```
+
 
 ## @SameLine
 ### Description
@@ -1015,159 +1064,53 @@ FIELD
 ### Parameters
 |Name|Type|Description|
 |---|---|---|
-|value|String|Caption/label|
-|ql|String|The JPQL sentence|
 |field|String|Used to state a nested field when it is an entity reference|
-|exactMatch|String|By default all string matches are ilike '%xxx%' (contains and case insensitive). If true then the match must be exact|
 ### Example
 
 ```java
 
-    @ListColumn("Name")
     @NotNull
     @SearchFilter
     private String name;
 
 ```
-## @SearchFilterIsNull
+
+
+## @Section
 ### Description
-Same as @SearchFilter, but it shows a checkbox and, when marked, a "is null" filter is added to the JPQL sentence.
+Used to state a new section starts with this field.
+
+Sections are an editor's form main components.
+
+
 ### Scope
 FIELD
-### Parameters
-|Name|Type|Description|
-|---|---|---|
-|value|String|Caption/label|
-|ql|String|The JPQL sentence|
-|field|String|Used to state a nested field when it is an entity reference|
-
-### Example
-
-```java
-
-    @ManyToOne
-    @SearchFilter
-    @SearchFilterIsNull(value = "Unmapped")
-    private TransferPoint point;
-
-```
-
-
-## @SearchFilters
-### Description
-Used to contain several @SearchFilter annotations.
-### Scope
-FIELD
-### Parameters
-|Name|Type|Description|
-|---|---|---|
-|value|SearchFilter[]|A list of @SearchFilter annotations|
-
-### Example
-
-```java
-
-    @Tab("General")
-    @FullWidth
-    @ManyToOne
-    @NotNull
-    @SearchFilter(value="Booking Id", field = "id")
-    @SearchFilter(field = "agencyReference")
-    @SearchFilter(field = "agency")
-    @ListColumn(value="Boking", field = "id")
-    @ListColumn(field = "agencyReference", width = 150)
-    @ListColumn(field = "agency", width = 150)
-    @SearchFilter(field = "leadName")
-    @ListColumn(field = "leadName")
-    private Booking booking;
-
-```
-
-## @Selection
-### Description
-Used to state that a List<Data> with the selected items at the list view must be injected at the annotated parameter.
-### Scope
-PARAMETER
 ### Parameters
 None
 ### Example
 ```java
 
-    @Action(name = "Price")
-    public static void price(EntityManager em, @Selection List<Data> selection) {
-        for (Data d : selection) {
-            PurchaseOrder po = em.find(PurchaseOrder.class, d.get("_id"));
-            try {
-                po.price(em);
-            } catch (Throwable e) {
-                e.printStackTrace();
-            }
-        }
-    }
+    @Section("Access")
+    @OneToMany
+    private List<Permission> permissions = new ArrayList<Permission>();
 
 ```
 
-## Separator
+## Signature
 ### Description
-Used to add a separator before this field.
+Use it when you want this field to be edited by using a signature editor.
 ### Scope
-FIELD, PARAMETER
+FIELD
 ### Parameters
-|Name|Type|Description|
-|---|---|---|
-|value|String|Caption/label|
+
+None
 
 ### Example
 
 ```java
 
-    @Separator("More data")
-    private String email;
-
-```
-
-
-## @Show
-### Description
-Used to include the result of calling a method as an output field.
-### Scope
-METHOD
-### Parameters
-|Name|Type|Description|
-|---|---|---|
-|value|String|Caption/label for this pseudo field|
-
-### Example
-
-```java
-
-    @Show("Texto")
-    public String test2() {
-        return "Hola!!!";
-    }
-
-
-```
-
-
-## @ShowAsHtml
-### Description
-Same as @Show, but the resulting text is parsed as html.
-### Scope
-METHOD
-### Parameters
-|Name|Type|Description|
-|---|---|---|
-|value|String|Caption/label for this pseudo field|
-
-### Example
-
-```java
-
-    @ShowAsHtml("Método")
-    public String metodo() {
-        return "<h1>Hola!!!</h1>";
-    }
+    @Signature
+    private String signature;
 
 ```
 
@@ -1190,82 +1133,85 @@ None
 
 ```
 
-## @Stereotype
+
+
+
+
+
+
+## @Stylist
 ### Description
-Use it to show this field wtih a different behaviour
+
+Use it whe you want to extract style related methods to another class, so you can keep you entity class clean.
+
+The target class must extend `AbstractStylist<T>` where `T` is our model class.
+
+### Scope
+TYPE
+### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|Class|The stylist class|
+
+### Example
+
+```java
+
+    @Entity
+    @Getter@Setter
+    @Stylist(MyStylist.class)
+    public class StyledDemoEntity {
+    ...
+    }
+
+```
+
+
+
+
+## @SubApp
+### Description
+Use it to annotate a method of your app which must be presented as a submenu.
+### Scope
+METHOD
+### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|String|The submenu caption/label|
+|icon|VaadinIcon|The submenu icon|
+|order|int|The submenu position inside the menu|
+
+### Example
+
+```java
+
+    @SubApp(order = 3)
+    public SubMenu aSubMenu() {
+        return new SubMenu();
+    }
+    
+```
+
+
+## @Sum
+### Description
+Use it to annotate a field which must be shown in the list view as a total sum value.
 ### Scope
 FIELD
 ### Parameters
 |Name|Type|Description|
 |---|---|---|
-|value|Class|A converter class|
+|caption|String|The tab caption/label|
 
 ### Example
 
 ```java
 
-    @Stereotype(Converter1.class)
-    private String a;
+    @Sum
+    private double balance;
 
 ```
 
-```java
-
-public class Converter1 implements Converter<String, Integer> {
-
-
-    @Override
-    public Integer load(String from) {
-        return (from != null)?Integer.parseInt(from):null;
-    }
-
-    @Override
-    public String save(Integer from) {
-        return (from != null)?"" + from:null;
-    }
-}
-
-```
-
-## @Subtitle
-### Description
-The annotated method will be called to guess the editor view subtitle.
-### Scope
-METHOD
-### Parameters
-None
-### Example
-
-```java
-
-    @Subtitle
-    public String getSubitle() {
-        String s = super.toString();
-        TransferService r = null;
-        for (Service sv : getBooking().getServices()) {
-            if (sv.getId() != getId() && sv instanceof TransferService) {
-                r = (TransferService) sv;
-                break;
-            }
-        }
-        s += ". ";
-        if (r != null) {
-            if (TransferDirection.OUTBOUND.equals(r.getDirection())) s += "Returns " 
-              + r.getFlightTime().format(
-                     DateTimeFormatter.ofPattern("yyyy-MM-dd hh:mm")) 
-              + ". ";
-            else  s += "Arrives " + 
-              r.getFlightTime().format(
-                     DateTimeFormatter.ofPattern("yyyy-MM-dd hh:mm")) 
-              + ". ";
-        } else s += "This is the only service in this booking. ";
-        if (isArrivalNoShow()) {
-            s += "Arrival was no show. ";
-        }
-        return s;
-    }
-
-```
 
 ## @Tab
 ### Description
@@ -1288,21 +1234,6 @@ FIELD
 
 ```
 
-## @Table
-### Description
-Use it to show a table containing the list elements instead of showing a grid (with a scrollbar).
-### Scope
-FIELD
-### Parameters
-|Name|Type|Description|
-|---|---|---|
-|fields|String|Comma separated list of columns|
-|label|String|Comma separated list of labels for columns|
-|totalize|String|Comma separated list of columns which must be totalized|
-
-### Example
-
-NO IMPLEMENTADO TODAVÍA
 
 ## @TextArea
 ### Description
@@ -1337,86 +1268,41 @@ None
 ```
 
 
-## @UseAutocompleteToSelect (COMPROBAR QUE FUNCIONA)
+## @UseCheckboxes
 ### Description
-For a ManyToOne relation, use autocomplete instead of a combo to select the referenced entity. It will search inside the "name" field, if present.
-### Scope
-TYPE
-### Parameters
-|Name|Type|Description|
-|---|---|---|
-|ql|String|JPQL sentence to use, replacing xxxx by the text field content|
-
-### Example
-
-```java
-
-/**
- * Created by miguel on 25/2/17.
- */
-@Entity
-@Getter
-@Setter
-@UseAutocompleteToSelect
-public class TransferPoint {
-
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private long id;
-
-```
-## @UseGridToSelect
-### Description
-In a ManyToOne relation field, use a grid to select the referenced entity instead of using a combo.
+Use it to tell Mateu MDD to use checkboxes to let the user choose which instances he wants inside a collection field.
 ### Scope
 FIELD
 ### Parameters
 |Name|Type|Description|
 |---|---|---|
-|ql|String|JPQL sentence to use to fill the grid|
-|data|String|Model attribute to gather the list from|
+|editableInline|boolean|Set to true if you want it, when edited inside a grid, to show the possible values as grid columns|
 
 ### Example
 
 ```java
 
-    @UseGridToSelect(data = "opciones")
-    @NotNull
-    private Option option;
+    @OneToMany
+    @UseCheckboxes
+    private Set<TemplateUseCase> useCases = new HashSet<>();
 
-    @Override
-    public String getTitle() {
-        return "Paso 3";
-    }
+```
 
-    @Override
-    public Data getData(UserData user, EntityManager em, Data in) throws Throwable {
-        Data out = new Data();
 
-        List<Data> l = new ArrayList<>();
-        for (Option o : getOptions()) {
-            Data d;
-            l.add(d = new Data());
-            ERPServiceImpl.fillData(user, em, d, o);
-        }
-        out.set("option_data", l);
+## @UseChips
+### Description
+Use it to tell Mateu MDD to use for editing this collection.
+### Scope
+FIELD
+### Parameters
+None
+### Example
 
-        return out;
-    }
+```java
 
-    private List<Option> getOptions() {
-        List<Option> l = new ArrayList<>();
-        l.add(new Option("Palma", "Hotel Don Juan", "***", 
-              "2 pax in 1 Double room", "Bed & breakfast", 342.10, "EUR", 
-              "iwuedw98y23e237e2b3e23e7iy2dg39ew7293e2397et23igd2g3ed2g3et23798eg23=="));
-        l.add(new Option("Palma", "Hotel Don Juan", "***", 
-              "2 pax in 1 Double room", "Half board", 510, "EUR", 
-              "iwuedw98y23e237e2b3e23e7iy2dg39ew7293e2397et23igd2g3ed2g3et23798eg23=="));
-        l.add(new Option("Palma", "Hotel Don Juan", "***", 
-              "2 pax in 1 Double room", "Full board", 615.30, "EUR", 
-              "iwuedw98y23e237e2b3e23e7iy2dg39ew7293e2397et23igd2g3ed2g3et23798eg23=="));
-        return l;
-    }
+    @OneToMany
+    @UseChips
+    private List<PartnerGroup> partnerGroups = new ArrayList<>();
 
 ```
 
@@ -1460,6 +1346,72 @@ public class Booking implements WithTriggers {
 
 
 ```
+
+
+
+
+## @UseLinkToListView
+### Description
+Use it to tell Mateu MDD to use a separated list view to let the user choose which instances he wants inside a collection field.
+### Scope
+FIELD
+### Parameters
+|Name|Type|Description|
+|---|---|---|
+|listViewClass|Class|Use it if you want to use a specific list view class|
+|addEnabled|boolean|Set to true if the user can create new instances from the list view|
+|deleteEnabled|boolean|Set to true if the user can delete instances from the list view|
+|fields|String|Comma separated list of target class fields to be shown as columns of the list view|
+### Example
+
+```java
+
+    @OneToMany(mappedBy = "bank")
+    @UseLinkToListView(addEnabled = true, fields = "name,balance")
+    private List<BankAccount> accounts = new ArrayList<>();
+
+```
+
+
+
+
+
+## @UseRadioButtons
+### Description
+Use it to tell Mateu MDD to use radio buttons to let the user choose which instance he wants inside a field.
+### Scope
+FIELD
+### Parameters
+None
+### Example
+
+```java
+
+    @UseRadioButtons
+    @ManyToOne
+    private CarModel model;
+
+```
+
+
+
+## @UseTwinCols
+### Description
+Use it to tell Mateu MDD to use twin cols to let the user choose which instances he wants inside a collection field.
+### Scope
+FIELD
+### Parameters
+None
+### Example
+
+```java
+
+    @OneToMany
+    @UseTwinCols
+    private Set<Child> chidren = new HashSet<>();
+
+```
+
 
 
 ## @ValueClass
@@ -1516,6 +1468,31 @@ None
     private boolean[] weekDays = {false, false, false, false, false, false, false};
 
 ```
+
+
+
+
+## @Width
+### Description
+Use it to set the width of a field
+### Scope
+FIELD
+### Parameters
+|Name|Type|Description|
+|---|---|---|
+|value|String|The width of the field|
+
+### Example
+
+```java
+
+    @Width("200px")
+    private String icons;
+
+```
+
+
+
 
 ## @Wizard
 ### Description
