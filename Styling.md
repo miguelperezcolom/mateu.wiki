@@ -229,3 +229,9 @@ public class GridDecoratorDemoEntity implements GridDecorator {
 
 Please note that with this option you have **full control** on the Vaadin Grid component of your list view.
 
+
+
+
+***
+
+Continue with the manual at [custom Vaadin components](Custom-Vaadin-components).
