@@ -54,3 +54,8 @@ I use them for example to let the users confirm a booking, so
 
  
 
+
+
+***
+
+Continue with the manual at [parameter injection](Parameter-injection).
