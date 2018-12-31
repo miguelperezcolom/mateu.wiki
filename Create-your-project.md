@@ -59,4 +59,8 @@ In next chapters we will go deeper to know what can Mateu-MDD do for us.
 
 
 
+***
+
+Continue with the manual at [configure the database](Configure-the-database).
+
  
