@@ -260,3 +260,8 @@ Here you have an example:
 ```
 
 
+
+
+***
+
+Continue with the manual at [views](Views).
