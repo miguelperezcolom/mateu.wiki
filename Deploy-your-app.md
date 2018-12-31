@@ -31,3 +31,8 @@ To see it in action visit this [sample app](https://artefacto.herokuapp.com/).
 
 Here you have a [video (in Spanish)](https://youtu.be/Z482QqB4jYI) which explains the process. 
 
+
+
+***
+
+Continue with the manual at [monitor your app](Monitor-your-app).
