@@ -15,3 +15,12 @@ And for the bakery app: [The bakery app at SonarCloud](https://sonarcloud.io/das
 Thanks, Sonar!
 
 
+
+
+
+***
+
+Continue with the manual at [roadmap](Roadmap).
+
+
+
