@@ -54,6 +54,10 @@ Here comes an equivalence table:
 
 
 
+***
+
+Continue with the manual at [good practices](Good-practices).
+
 
 
 
