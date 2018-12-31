@@ -18,4 +18,7 @@ It is the default project that you get when you create a project using the Mateu
 
 It is deployed at Heroku with a free account, so **it can take a while to start up**. Please be patient ;)
 
+
+***
+
 Continue with the manual at [videos](Videos).
