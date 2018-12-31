@@ -34,3 +34,10 @@ The resultant class can quickly become quite dirty, but for simple cases it can 
 If a referenced field is subclassed then a combobox is shown to select the subclass.
 
 The UI changes accordingly to show the subclass fields. 
+
+
+
+
+***
+
+Continue with the manual at [styling](Styling).
