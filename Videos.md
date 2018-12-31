@@ -6,3 +6,10 @@ Just a few videos, to make it clearer:
 - More to come ;)
 
 And here I will also add a training course videos. As soon as I can ;)
+
+
+
+
+***
+
+Continue with the manual at [user manual start](User-manual).
