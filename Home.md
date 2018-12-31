@@ -46,4 +46,4 @@ Even for developing all of your applications, when a UI is needed.
 I hope you like it ;)
 
 
-Continue at [see it in action](see-it-in-action)
+Continue with the manual at [see it in action](See-it-in-action).
