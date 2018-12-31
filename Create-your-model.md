@@ -308,3 +308,7 @@ And remember you can see the whole possibilities at [http://mdddemo.mateu.io/](h
 
 
 
+
+***
+
+Continue with the manual at [organize your app](Organize-your-app).
