@@ -34,6 +34,10 @@ Please read [this wiki article](https://wiki.eclipse.org/EclipseLink/Examples/JP
 And finally you could be interested on database replication and sharding but, as people say, this is another history ;)
 
 
- 
+
+
+***
+
+Continue with the manual at [supported annotations list](Supported-annotations-list).
 
 
