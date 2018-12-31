@@ -96,3 +96,10 @@ public class SimpleApp extends SimpleMDDApplication {
 }
 
 ```
+
+
+
+
+***
+
+Continue with the manual at [project inheritance and composition](Project-inheritance-and-composition).
