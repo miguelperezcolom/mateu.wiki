@@ -245,3 +245,10 @@ Some sample return values are:
 - a JPQL query: a list view with the result will be shown
 - an RPC query: a list view with the result will be shown
 - an Action: the action will be executed and any view opened from the action will be shown
+
+
+
+
+***
+
+Continue with the manual at [create your model](Create-your-model).
