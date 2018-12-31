@@ -36,3 +36,8 @@ Obviously you just need to provide a different set of properties if you want to 
 
 While both databases are supported by your JPA provider everything should work.
 
+
+
+***
+
+Continue with the manual at [MDD](MDD).
