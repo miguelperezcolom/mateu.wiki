@@ -38,3 +38,8 @@ Here you see how to do use Mateu MDD with DataNucleus:
 
 ```
 
+
+
+***
+
+Continue with the manual at [deploy your app](Deploy-your-app).
