@@ -14,3 +14,9 @@ I usually mix linux monitoring tools and my own tools to monitor my apps, where 
 
 SSH access to servers completes my picture.
  
+
+
+
+***
+
+Continue with the manual at [scale your app](Scale-your-app).
