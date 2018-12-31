@@ -6,4 +6,7 @@ By annotating your classes and something else you will be able to create a whole
 
 So, don't loose more time and let's start by going to the next chapter: [Create your project](Create-your-project)
 
- 
+
+***
+
+Continue with the manual at [Create your project](Create-your-project).
