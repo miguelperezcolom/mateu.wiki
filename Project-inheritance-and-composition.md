@@ -60,3 +60,7 @@ As a result you will have a new persistence.xml file including all entities from
 
 
 
+***
+
+Continue with the manual at [change the JPA provider](Change-the-JPA-provider).
+
