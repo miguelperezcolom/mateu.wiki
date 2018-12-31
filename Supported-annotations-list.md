@@ -1537,3 +1537,10 @@ The `@NotNull` and `@NotEmpty` annotations are specially treated by Mateu MDD as
 `@OneToMany` fields are shown as a grid.
 
 `@ManyToMany` fields are shown as a grid.
+
+
+
+
+***
+
+Continue with the manual at [supported properties list](Supported-properties-list).
