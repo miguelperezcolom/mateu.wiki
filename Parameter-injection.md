@@ -64,3 +64,7 @@ And here you have an example of CRUD list view selection injection:
 
 
 
+
+***
+
+Continue with the manual at [dynamic UI](Dynamic-UI).
