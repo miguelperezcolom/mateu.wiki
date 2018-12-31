@@ -148,3 +148,54 @@ E.g.:
     private List<HotelContractDueDate> dueDates = new ArrayList<>();
 
 ````
+
+
+## How to implement triggers in OOP / JPA
+
+I think the most important thing to note is that you can not update other objects from inside @PrePersist/Update methods, and that you can not update anything from @PostPersist/Update/Remove methods. this is due to the way change sets are handled by EclipseLink.
+
+Once it is clear for you, you can deal with the problem.
+
+My current approach is to use put code inside setters to update other objects, so these changes become part of the transaction and guarantees that these changes will be persisted.
+
+E.g.:
+
+````java
+
+    public void setAmount(double amount) {
+        System.out.println("setAmount(" + amount + ")");
+        double previousAmount = this.amount;
+        this.amount = amount;
+        System.out.println("updating account balance as we have " +
+                                                  "changed the amount");
+        if (previousAmount != amount) 
+            getAccount().setBalance(getAccount().getBalance() 
+                                          + amount - previousAmount);
+    }
+
+````
+
+For cases when I want to launch a process after one object has been updated, I issue a new transaction from the @PostPersist/Update method.
+
+E.g.:
+
+````java
+
+    @PostPersist@PostUpdate@PostRemove
+    public void post() {
+        WorkflowEngine.add(new Runnable() {
+            @Override
+            public void run() {
+                try {
+                    Helper.transact(em -> em.find(Inventory.class, getInventory().getId()).setBuildPending(true));
+                } catch (Throwable throwable) {
+                    throwable.printStackTrace();
+                }
+            }
+        });
+    }
+
+
+````
+
+
