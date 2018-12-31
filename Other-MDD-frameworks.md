@@ -79,3 +79,8 @@ I hope it helps.
 
 
 
+
+
+***
+
+Continue with the manual at [OOP and JPA](OOP-and-JPA).
