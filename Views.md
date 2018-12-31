@@ -113,3 +113,10 @@ public class SampleJPQLLIstView
 }
 
 ```
+
+
+
+
+***
+
+Continue with the manual at [wizards](Wizards).
