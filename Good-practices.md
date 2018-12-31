@@ -10,7 +10,7 @@ Some of them are just JPA related good practices, but I think it worths includin
 
 Mateu MDD uses the toString() method to set the title of editors and in other places, so it is a good idea to fill it.
 
-If the `toString` method is not overrided then Mateu MDD will infer a title like 'Customer <id>'.
+If the `toString` method is not overrided then Mateu MDD will infer a title like 'Customer 425'.
 
 ## hashCode
 
