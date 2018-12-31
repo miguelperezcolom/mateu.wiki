@@ -51,3 +51,9 @@ eclipselink.jpa.uppercase-column-names=true
 ```
 
  
+
+
+
+***
+
+Continue with the manual at [other MDD frameworks](Other-MDD-frameworks).
