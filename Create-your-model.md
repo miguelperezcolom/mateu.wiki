@@ -303,6 +303,8 @@ And there are some return values which are treated in an special way:
 - **Any Object** return type will open an editor for that object
 
 
+You can also check [the "expose your methods" chapter at MDD](https://github.com/miguelperezcolom/mateu-mdd/wiki/MDD#expose-your-methods)
+
 ## Limiting possible values for a field
 
 By default Mateu MDD will fill combo boxes for us with all the possible values.
