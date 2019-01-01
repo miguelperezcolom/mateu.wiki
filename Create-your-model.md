@@ -400,6 +400,36 @@ This becomes the typical nested combo boxes:
 
 Whenever we change the state value, the city combo is updated.
 
+Please note that for calculated fields we do not need to annotate them. We just need to override setters as below:
+
+````java
+
+    private double vatPercent;
+
+    @Output
+    private BigDecimal total;
+
+
+    public void setVatPercent(double vatPercent) {
+        this.vatPercent = vatPercent;
+        updateTotals();
+    }
+
+
+    public void updateTotals() {
+        double t = 0;
+        for (InvoiceLine l :lines) t += l.getAmount();
+
+        setVat(new BigDecimal("" + Helper.roundEuros(t * vatPercent / 100d)));
+
+        setTotal(new BigDecimal("" + Helper.roundEuros(t + vat.doubleValue())));
+    }
+
+
+````
+
+With the code above, each time we modify the **vatPercent** value the **total** will be updated and its new value will be shown to the user.
+
 
 ## Changing the default component for a field
 
