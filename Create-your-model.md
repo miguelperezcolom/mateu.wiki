@@ -206,7 +206,7 @@ Please note that reverse map fields (those marked with the map parameter of the 
 
 Collection fields will also not be shown as columns of our grids.
  
-We can also limit which columns are shown by using the @FieldsFilter annotation.
+We can also limit which columns are shown by using the [@FieldsFilter](Supported-annotations-list#fieldsfilter) annotation.
 
 
 
@@ -216,18 +216,20 @@ For map containers Mateu-MDD infers a table with the map key as the first column
 
 ## Ignore fields
 
-If you want Mateu-MDD to ignore a field you just need to annotate it with the @Ignored annotation.
+If you want Mateu-MDD to ignore a field you just need to annotate it with the [@Ignored](Supported-annotations-list#ignored) annotation.
 
-If you only want to remove the field from the list view of the CRUD you can use the @NotInList annotation and, if you do not want the field to appear inside the editor form you can annotate it with the @NotInEditor annotation.
+If you only want to remove the field from the list view of the CRUD you can use the [@NotInList](Supported-annotations-list#notinlist) annotation and, if you do not want the field to appear inside the editor form you can annotate it with the [@NotinEditor](Supported-annotations-list#notineditor) annotation.
 
-So, @Ignore is the same as using both @NotInList and @NotInEditor annotations.
+So, [@Ignored](Supported-annotations-list#ignored) is the same as using both [@NotInList](Supported-annotations-list#notinlist) and [@NotInEditor](Supported-annotations-list#notineditor) annotations.
+
+Please note that you can also make a field not editable by annotating it with [@Output](Supported-annotations-list#output) or by annotating it with [@KPI](Supported-annotations-list#kpi) if you want it to be present at the KPIs section of the editor (enhanced at the top of the editor).
 
 
 ## Exposing methods
 
 Another special and interesting use case is when you want to publish a method so the user can call it.
 
-By annotating a method with the @Action annotation Mateu-MDD will infer a button in the view.
+By annotating a method with the [@Action](Supported-annotations-list#action) annotation Mateu-MDD will infer a button in the view.
 
 If the method is an static method inside a JPA entity Mateu-MDD will show the button at the list view of the CRUD, while if it is a non-static method Mateu-MDD will shoe the button at the editor view of the CRUD.
 
@@ -280,15 +282,14 @@ Will result in:
 
 There are some special parameters that Mateu-MDD treats in an special way:
 
-entitymanager
-userdata
-List<selection>
-Data en estático -> parámetros
-Data en no estático -> datos
+- by declaring a parameter of type **EntityManager** Mateu MDD encloses the method call inside a JPA transaction and the current EntityManager is passed indise this parameter  
+- any parameter of type **UserData** will be injected with the current user session data
+- any parameter of type **Set&lt;T>** inside an static method of any class will be filled with the selected entities from the list view of a CRUD 
 
 And there are some return values which are treated in an special way:
 
-Data
+- **URL** return type will open the result in a new navigator tab
+- **Any Object** return type will open an editor for that object
 
 
 ## Limiting possible values for a field
@@ -339,7 +340,7 @@ And here you have another sample code, this time limiting the values we get from
 
 Please note that in the code above we are telling Mateu MDD to filter the city field possible values depending on the state field value.
 
-The @DependsOn annotation tells Mateu MDD that he must look at state field value changes and update the city field combo accordingly.
+The [@DependsOn](Supported-annotations-list#dependson) annotation tells Mateu MDD that he must look at state field value changes and update the city field combo accordingly.
 
 This way our city field combo will always only show the cities which belong to the selected state.
 
@@ -367,12 +368,12 @@ Here comes an example:
 
 In the example above the button for the "Confirm" action will be visible only when the active field is false.
 
-Please note the @DependsOn annotation which tells Mateu MDD that the "Confirm" action visibility must be checked whenever the active field value changes.
+Please note the [@DependsOn](Supported-annotations-list#dependson) annotation which tells Mateu MDD that the "Confirm" action visibility must be checked whenever the active field value changes.
 
 
 ## Nested (dependant on other) values
 
-So far we have already seen the @DependsOn anotation, which we can use to annotate any method which we want to be called when a field or set of fields change.
+So far we have already seen the [@DependsOn](Supported-annotations-list#dependson) anotation, which we can use to annotate any method which we want to be called when a field or set of fields change.
 
 Please let me repeat a previous example:
 
@@ -404,7 +405,7 @@ Whenever we change the state value, the city combo is updated.
 
 We could think that radio buttons would be a better choice for a @ManyToOne field (e.g. if we know that the number of possible values is limited).
 
-This is easily accomplished by using the @useRadioButtons annotation:
+This is easily accomplished by using the [@UseRadioButtons](Supported-annotations-list#useradiobuttons) annotation:
 
 ````java
 
@@ -420,7 +421,7 @@ The result for the code above is this:
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd12.png?raw=true)
 
 
-We could also think that a list of checkboxes is better for a @OneToMany field and we must just use the @UseCheckboxes annotation to achive it:
+We could also think that a list of checkboxes is better for a @OneToMany field and we must just use the [@UseCheckboxes](Supported-annotations-list#usecheckboxes) annotation to achive it:
 
 ````java
 
@@ -437,9 +438,9 @@ The code above will be inferred as:
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd13.png?raw=true)
 
 
-Another options that are available for collection fields are using twin cols component (by using the @UseTwinCols annotation), or showing only a little text (e.g. something like "2 items") plus an "edit" button by using the @UseLinkToListView annotation.
+Another options that are available for collection fields are using twin cols component (by using the [@UseTwinCols](Supported-annotations-list#usetwincols) annotation), or showing only a little text (e.g. something like "2 items") plus an "edit" button by using the [@UseLinkToListView](Supported-annotations-list#uselinktolistview) annotation.
 
-Here follows a @TwinCols annotated @OneToMany collection:
+Here follows a [@UseLinkToListView](Supported-annotations-list#uselinktolistview) annotated @OneToMany collection:
 
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd14.png?raw=true)
 
@@ -459,7 +460,7 @@ And this is the result for the code above:
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd15.png?raw=true)
 
 
-The @UseLinkToListView will by default show a list view based on the target entity definition (fields and annotations) but we can show a different list view it by using the listView parameter of the @UseLinkToListView annotation.
+The [@UseLinkToListView](Supported-annotations-list#uselinktolistview) will by default show a list view based on the target entity definition (fields and annotations) but we can show a different list view it by using the listView parameter of the [@UseLinkToListView](Supported-annotations-list#uselinktolistview) annotation.
 
 ````java
 
@@ -469,7 +470,7 @@ The @UseLinkToListView will by default show a list view based on the target enti
 
 ````
 
-We can also hide the "edit" button if we also use the @Output annotation for our collection field:
+We can also hide the "edit" button if we also use the [@Output](Supported-annotations-list#output) annotation for our collection field:
 
 ````java
 
@@ -506,7 +507,7 @@ We can even change the default "1 items" message by creating a getXXXHtml method
 
 ````
 
-If we want to use less space for our collection editor we could use chips by annotating our collection with @UseChips:
+If we want to use less space for our collection editor we could use chips by annotating our collection with [@UseChips](Supported-annotations-list#usechips):
 
 ````java
 
@@ -527,13 +528,13 @@ This is the result for the code above:
 
 Mateu MDD will by default show all of our editor form fields in a vertical layour.
 
-We can group our fields in sections by using the @Section annotation in any of our fields. All fields from that point will be included in a separate section, until a new @Section annotation is foud or until there are not more fields.
+We can group our fields in sections by using the [@Section](Supported-annotations-list#section) annotation in any of our fields. All fields from that point will be included in a separate section, until a new [@Section](Supported-annotations-list#section) annotation is found or until there are not more fields.
 
 Sections are displayed in a flex layout, while fields inside sections are displayed in a vertical layout.
 
-We can also use tabs for grouping our fields. We only need to add the @Tab annotation on the first field of each tab.
+We can also use tabs for grouping our fields. We only need to add the [@Tab](Supported-annotations-list#tab) annotation on the first field of each tab.
 
-If we want to change the order for fields we just need to use the @Position annotation.
+If we want to change the order for fields we just need to use the [@Position](Supported-annotations-list#position) annotation.
 
 
 ## Change the default field editor component
