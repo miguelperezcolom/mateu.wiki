@@ -43,7 +43,6 @@ public class Person {
     @Id@GeneratedValue
     private long id;
 
-    @MainSearchFilter
     private String name;
 
     private Gender gender;
@@ -58,7 +57,7 @@ JPA will create the database table for us. We do not need to do anything else.
 
 ## Add the menu option
 
-The only thing left for us is to show a menu option so the user can create, modify or delete currencies.
+The only thing left for us is to show a menu option so the user can create, modify or delete people.
 
 To do it we must just add the option in our application menu:
 
