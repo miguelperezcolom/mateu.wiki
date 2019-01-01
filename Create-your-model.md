@@ -420,18 +420,29 @@ The result for the code above is this:
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd12.png?raw=true)
 
 
-We could also think that a list of checkboxes is better for a @OneToMany field
+We could also think that a list of checkboxes is better for a @OneToMany field and we must just use the @UseCheckboxes annotation to achive it.
 
+Another options that are available for collection fields are using twin cols component (by using the @UseTwinCols annotation), or showing only a little text (e.g. something like "2 items") plus an "edit" button by using the @UseLinkToListView annotation.
+
+The @UseLinkToListView will by default show a list view based on the target entity definition (fields and annotations) but we can show a different list view it by using the listView parameter of the @UseLinkToListView annotation.
+
+We can also hide the "edit" button if we also use the @Output annotation for our collection field.
+
+We can even change the default "1 items" message by creating a getXXXHtml method inside our class.
 
     
 
-## Refining the presentation
+## Change our form fields disposition
 
-Besides looking at JPA annotations and at field types, Mateu-MDD provides additional annotations so we can modify the default behavior.
+Mateu MDD will by default show all of our editor form fields in a vertical layour.
 
-With these annotations we can group fields inside a tab panel, we can say which fields are required, and more things.
+We can group our fields in sections by using the @Section annotation in any of our fields. All fields from that point will be included in a separate section, until a new @Section annotation is foud or until there are not more fields.
 
-There is a complete list of the supported annotations at the end of this manual.
+Sections are displayed in a flex layout, while fields inside sections are displayed in a vertical layout.
+
+We can also use tabs for grouping our fields. We only need to add the @Tab annotation on the first field of each tab.
+
+If we want to change the order for fields we just need to use the @Position annotation.
 
   
 ## End
