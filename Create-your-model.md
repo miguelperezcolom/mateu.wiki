@@ -196,7 +196,7 @@ Will result in:
 
 If our collection holds values other than primitive ones Mateu MDD will behave depending on several factors.
 
-For collections annotated with @ElementCollection and for owned collections (e.g. with Cascade.ALL) Mateu MDD will infer an editable grid if he can (e.g. if all of the target collection type fields are primitive, enumeration or annotated with @ManyToOne).
+For collections annotated with @ElementCollection and for owned collections (e.g. collection of POJOS or @OnetoMany and @ManyToMany annotated entity collections with Cascade.ALL) Mateu MDD will infer an editable grid if he can (e.g. if all of the target collection type fields are primitive, enumeration or annotated with @ManyToOne).
 
 If the collection target type is a more complex one (e.g. it has collection fields) Mateu MDD will infer a non editable grid with add and remove buttons, so when we choose to add a new item, or when we edit an item by double clicking it on the grid, a new screen will be shown where we can edit our items and navigate the collection.
 
