@@ -449,9 +449,31 @@ If we want to change the order for fields we just need to use the @Position anno
 
 We can change the default field editor component (e.g. a text field for strings, or a combo box for @ManyToOne fields) for the whole application or for a particular field of a particular class.
 
-This is shown at [Supported annotations list](Supported-annotations-list).
+````java
 
-Remember that we can also show or open our custom Vaadin components as shown at [Supported annotations list](Supported-annotations-list).
+
+@Caption("My simple app")
+public class MyApp extends SimpleMDDApplication {
+
+    ...
+
+    @Override
+    public AbstractFieldBuilder getFieldBuilder(FieldInterfaced field) {
+        
+        /*
+        here we return our custom field builder depending on the
+        field type, field name, annotations present
+        or if it is field X of class Y
+        */
+        
+        return ...;
+    }
+    
+}
+
+````
+
+Remember that we can also show or open our custom Vaadin components as shown at [custom vaadin components](Custom-Vaadin-components).
 
 ## When we do not want to pollute our entities
 
@@ -459,7 +481,7 @@ Perhaps we do not want to pollute our model entities with so many annotations, o
 
 For such cases we can create our persistent pojos adapted to our presentation and code by hand the way they modify our model classes.
 
-This is explained at [Supported annotations list](Supported-annotations-list).
+This is explained at [MDD](MDD).
 
   
 ## End
