@@ -170,11 +170,15 @@ Everything in Mateu-MDD works in this way. It looks at our java classes using ja
 
 ## Collection fields
 
-Besides single value fields we can have collection fields. E.g. a List or a Map.
+Besides single value fields we can have collection fields. E.g. a List, Set or Map.
 
 When this happens Mateu-MDD will perform in different ways according to the context.
 
-If a list is annotated with the @ElementCollection annotation Mateu-MDD will infer a textarea and will translate each line inside the text to values inside our list.
+For primitive collections (or primitive arrays like int[] or String []) Mateu MDD will infer a text field and he will expect comma separated values for the collection.
+
+If we annotate our primitive collection with @TextArea then Mateu MDD will infer a textarea where each line will match a collection value.
+
+If a list of primitive values is annotated with the @ElementCollection annotation Mateu-MDD will infer a textarea and will translate each line inside the text to values inside our list.
 
 E.g.
 
@@ -190,32 +194,19 @@ Will result in:
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd06.png?raw=true)
 
 
-If it is a list annotated with the @OneToMany or with the @ManyToMany annotations Mateu-MDD will infer a list builder to let the user choose which element to include in the list.
+If our collection holds values other than primitive ones Mateu MDD will behave depending on several factors.
 
-With this code:
+For collections annotated with @ElementCollection and for owned collections (e.g. with Cascade.ALL) Mateu MDD will infer an editable grid if he can (e.g. if all of the target collection type fields are primitive, enumeration or annotated with @ManyToOne).
 
-```java
+If the collection target type is a more complex one (e.g. it has collection fields) Mateu MDD will infer a non editable grid with add and remove buttons, so when we choose to add a new item, or when we edit an item by double clicking it on the grid, a new screen will be shown where we can edit our items and navigate the collection.
 
-    @OneToMany
-    private List<Actor> targets = new ArrayList<>();
+If the collection target type holds entities (e.g. we are talking about a @OneToMany or @ManyToMany annotated collection field) then a non editable will also be inferred, but the add button will offer a CRUD list view so we can search and select which entities we want to add to our collection (or even create them if we need to). If our parent entity owns the child entity (the @OneToMany or @ManyToMany annotation cascade parameter is set to ALL) then an editable grid will be inferred if possible (if all child fields are primitive, enumeration or @ManyToOne) or a non editable grid which takes us to a navigable editor.
 
+Please note that reverse map fields (those marked with the map parameter of the @OneToMany and @ManyToMany annotations) are not shown as we aleady know who is that value.
 
-```
-
-We will see:
-
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd07.png?raw=true)
-
-
-If we annotate the list with the @Output annotation Mateu-MDD will infer a table to show the list contents.
-
-
-
-If we annotate our list with the @Owned annotation Mateu-MDD will create a table with the options to add, edit or remove the records.
-
-
-
-In both cases (@Table and @Owned) we can filter which columns must be shown and we can state which columns must be totalized.  
+Collection fields will also not be shown as columns of our grids.
+ 
+We can also limit which columns are shown by using the @FieldsFilter annotation.
 
 
 
@@ -227,6 +218,9 @@ For map containers Mateu-MDD infers a table with the map key as the first column
 
 If you want Mateu-MDD to ignore a field you just need to annotate it with the @Ignored annotation.
 
+If you only want to remove the field from the list view of the CRUD you can use the @NotInList annotation and, if you do not want the field to appear inside the editor form you can annotate it with the @NotInEditor annotation.
+
+So, @Ignore is the same as using both @NotInList and @NotInEditor annotations.
 
 
 ## Exposing methods
