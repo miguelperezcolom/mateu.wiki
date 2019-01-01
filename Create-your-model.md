@@ -159,7 +159,127 @@ Note how Mateu-MDD has also inferred a combo box for the PurchaseOrderSendingMet
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd05.png?raw=true)
 
 
+If we annotate the currency field with the @NotNull annotation then Mateu MDD will add a required indicator to the combo box and will check if it has some value before saving.
+
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd05.png?raw=true)
+
+
 Everything in Mateu-MDD works in this way. It looks at our java classes using java reflection and infers the right component for each field.
+
+
+## Limiting possible values for a field
+
+By default Mateu MDD will fill combo boxes for us with all the possible values.
+
+If our field is an enumeration field then all values of the enumeration will be used to fill the combo box and, if it is a @ManyToOne field a JQPL query will be used to get all of the target entities and fill the combo.
+
+Even if our field is an int, double or String field we could also be interested on limiting the possible values that the user can enter in our field.
+
+With Mateu MDD it is easy to achive this just by adding a method to our class:
+
+````java
+    
+    private String stringField;
+    
+    public DataProvider getStringFieldDataProvider() {
+        return new ListDataProvider(
+                Lists.newArrayList("Rojo", "Verde", "Azul", "Amarillo")
+                );
+    }
+
+    
+````
+
+This will limit the possible values as shown in this screenshot:
+
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd10.png?raw=true)
+
+And here you have another sample code, this time limiting the values we get from a database table by using JPQL:
+
+````java
+
+    @ManyToOne
+    private State state;
+
+    @ManyToOne
+    private City city;
+    
+    @DependsOn("state")
+    public DataProvider getCityDataProvider() throws Throwable {
+        return new JPQLListDataProvider("select x from " + 
+          City.class.getName() + " x " + 
+          ((getState() != null)?" where x.state.id = " + getState().getId():""));
+    }
+
+````
+
+Please note that in the code above we are telling Mateu MDD to filter the city field possible values depending on the state field value.
+
+The @DependsOn annotation tells Mateu MDD that he must look at state field value changes and update the city field combo accordingly.
+
+This way our city field combo will always only show the cities which belong to the selected state.
+
+## Decide if a field (or action) is visible or not
+
+In our model we usually have fields (or actions) which must be shown to the user or not depending on some values.
+
+With Mateu MDD we would usually achive this by adding a new method to our model class, which will tell Mateu MDD if the field (or action) must be visile or not.
+
+Here comes an example:
+
+````java
+
+    @Action
+    public void confirm(EntityManager em) {
+        setActive(true);
+    }
+
+    @DependsOn("active")
+    public boolean isConfirmVisible() {
+        return !isActive();
+    }
+
+````
+
+In the example above the button for the "Confirm" action will be visible only when the active field is false.
+
+Please note the @DependsOn annotation which tells Mateu MDD that the "Confirm" action visibility must be checked whenever the active field value changes.
+
+
+## Nested (dependant on other) values
+
+So far we have already seen the @DependsOn anotation, which we can use to annotate any method which we want to be called when a field or set of fields change.
+
+Please let me repeat a previous example:
+
+````java
+
+    @ManyToOne
+    private State state;
+
+    @ManyToOne
+    private City city;
+    
+    @DependsOn("state")
+    public DataProvider getCityDataProvider() throws Throwable {
+        return new JPQLListDataProvider("select x from " + 
+          City.class.getName() + " x " + 
+          ((getState() != null)?" where x.state.id = " + getState().getId():""));
+    }
+
+````
+
+This becomes the typical nested combo boxes:
+
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd11.png?raw=true)
+
+Whenever we change the state value, the city combo is updated.
+
+
+## Changing the default component of a field
+
+
+
 
 ## Refining the presentation
 
@@ -167,7 +287,9 @@ Besides looking at JPA annotations and at field types, Mateu-MDD provides additi
 
 With these annotations we can group fields inside a tab panel, we can say which fields are required, and more things.
 
-There is a complete list at the end of this manual.  
+There is a complete list of the supported annotations at the end of this manual.
+
+  
 
 ## Collection fields
 
@@ -208,7 +330,7 @@ We will see:
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd07.png?raw=true)
 
 
-I we annotate the list with the @Table annotation Mateu-MDD will infer a table to show the list contents.
+If we annotate the list with the @Output annotation Mateu-MDD will infer a table to show the list contents.
 
 
 
