@@ -36,25 +36,18 @@ import lombok.Setter;
 import javax.persistence.Entity;
 import javax.persistence.Id;
 
-/**
- * holder for currencies
- *
- * Created by miguel on 13/9/16.
- */
 @Entity
 @Getter@Setter
-public class Currency {
+public class Person {
 
-    @Id
-    @NotNull
-    private String isoCode;
+    @Id@GeneratedValue
+    private long id;
 
-    private String iso4217Code;
-
-    @NotNull
+    @MainSearchFilter
     private String name;
 
-    private int decimals;
+    private Gender gender;
+
 }
 
 ```
@@ -76,8 +69,8 @@ public class MyApp extends SimpleMDDApplication {
 
 
     @Action
-    public AbstractAction mascotas() {
-        return new MDDOpenCRUDAction("Mis mascotas", Mascota.class);
+    public AbstractAction people() {
+        return new MDDOpenCRUDAction(Person.class);
     }
 
 
@@ -92,13 +85,13 @@ Now we can run our app by issuing
 
     mvn jetty:run
 
-And now we show the result when we run Mateu-MDD against our model. First, the list view which is accesible by a link `Currencies` shown in the `Admin` menu:
+And now we show the result when we run Mateu-MDD against our model. First, the list view which is accesible by a link `People` shown in the menu:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd02.png?raw=true)
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd17.png?raw=true)
 
 And now the editor view, which is shown when we click on the link to edit a record:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd03.png?raw=true)
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd18.png?raw=true)
 
 
 Quite easy and straightforward, isn't it?
