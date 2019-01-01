@@ -440,7 +440,7 @@ The code above will be inferred as:
 
 Another options that are available for collection fields are using twin cols component (by using the [@UseTwinCols](Supported-annotations-list#usetwincols) annotation), or showing only a little text (e.g. something like "2 items") plus an "edit" button by using the [@UseLinkToListView](Supported-annotations-list#uselinktolistview) annotation.
 
-Here follows a [@UseLinkToListView](Supported-annotations-list#uselinktolistview) annotated @OneToMany collection:
+Here follows a [@UseTwinCols](Supported-annotations-list#usetwincols) annotated @OneToMany collection:
 
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd14.png?raw=true)
 
