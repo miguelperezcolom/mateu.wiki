@@ -210,9 +210,20 @@ We can also limit which columns are shown by using the [@FieldsFilter](Supported
 
 
 
-## Map
+## Maps
 
 For map containers Mateu-MDD infers a table with the map key as the first column and the map value fields inside the rest of columns.
+
+We can populate the grid with all possible key values by using the [@PrePopulate](Supported-annotations-list#prepopulate) annotation as shown below:
+
+````java
+
+````
+
+Which would result in :
+
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd08.png?raw=true)
+
 
 ## Ignore fields
 
