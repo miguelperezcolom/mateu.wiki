@@ -444,6 +444,23 @@ We can also use tabs for grouping our fields. We only need to add the @Tab annot
 
 If we want to change the order for fields we just need to use the @Position annotation.
 
+
+## Change the default field editor component
+
+We can change the default field editor component (e.g. a text field for strings, or a combo box for @ManyToOne fields) for the whole application or for a particular field of a particular class.
+
+This is shown at [Supported annotations list](Supported-annotations-list).
+
+Remember that we can also show or open our custom Vaadin components as shown at [Supported annotations list](Supported-annotations-list).
+
+## When we do not want to pollute our entities
+
+Perhaps we do not want to pollute our model entities with so many annotations, or we can not modify our entities because they come from a different project, or perhaps we think that our model classes do not have to hold presentation related annotations, or perhaps what we want to show to our users is so much different from our model than if becomes too much complicated to achieve the desired presentation just by annotating our model class.
+
+For such cases we can create our persistent pojos adapted to our presentation and code by hand the way they modify our model classes.
+
+This is explained at [Supported annotations list](Supported-annotations-list).
+
   
 ## End
 
