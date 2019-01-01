@@ -176,7 +176,7 @@ When this happens Mateu-MDD will perform in different ways according to the cont
 
 For primitive collections (or primitive arrays like int[] or String []) Mateu MDD will infer a text field and he will expect comma separated values for the collection.
 
-If we annotate our primitive collection with @TextArea then Mateu MDD will infer a textarea where each line will match a collection value.
+If we annotate our primitive collection with [@TextArea](Supported-annotations-list#textarea) then Mateu MDD will infer a textarea where each line will match a collection value.
 
 If a list of primitive values is annotated with the @ElementCollection annotation Mateu-MDD will infer a textarea and will translate each line inside the text to values inside our list.
 
