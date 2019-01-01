@@ -27,15 +27,6 @@ So, you must first create your entities. For instance:
 
 ```java
 
-package com.example.model;
-
-import javax.validation.constraints.NotNull;
-import lombok.Getter;
-import lombok.Setter;
-
-import javax.persistence.Entity;
-import javax.persistence.Id;
-
 @Entity
 @Getter@Setter
 public class Person {
