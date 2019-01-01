@@ -420,108 +420,17 @@ The result for the code above is this:
 ![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd12.png?raw=true)
 
 
-We could also think that a list of checkboxes is better for a @OneToMany field and we must just use the @UseCheckboxes annotation to achive it:
-
-````java
-
-    // crea un checkbox para cada elemento posible
-    @OneToMany
-    @UseCheckboxes
-    @JoinTable(name = "onetomanywithcheckboxes")
-    private Set<OneToManyChildEntity> withCheckboxes = new HashSet<>();
-
-````
-
-The code above will be inferred as:
-
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd13.png?raw=true)
-
+We could also think that a list of checkboxes is better for a @OneToMany field and we must just use the @UseCheckboxes annotation to achive it.
 
 Another options that are available for collection fields are using twin cols component (by using the @UseTwinCols annotation), or showing only a little text (e.g. something like "2 items") plus an "edit" button by using the @UseLinkToListView annotation.
 
-Here follows a @TwinCols annotated @OneToMany collection:
-
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd14.png?raw=true)
-
-And this would be the code for a lazy collection:
-
-````java
-
-    // enseña un link que abre un buscador con el listado, desde el que podemos abrir otro buscador para añadir elementos
-    @OneToMany
-    @UseLinkToListView(addEnabled = true, deleteEnabled = true)
-    private List<OneToManyChildEntity> lazyChildren = new ArrayList<>();
-
-````
-
-And this is the result for the code above:
-
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd15.png?raw=true)
-
-
 The @UseLinkToListView will by default show a list view based on the target entity definition (fields and annotations) but we can show a different list view it by using the listView parameter of the @UseLinkToListView annotation.
 
-````java
-
-    @UseLinkToListView(listViewClass = CustomListView.class)
-    @ManyToOne
-    private ManyToOneFieldDemoDestinationEntity usingCustomListView;
-
-````
-
-We can also hide the "edit" button if we also use the @Output annotation for our collection field:
-
-````java
-
-    // enseña un link que abre un buscador con el listado, desde el que podemos abrir otro buscador para añadir elementos
-    @OneToMany
-    @UseLinkToListView
-    @Output
-    private List<OneToManyChildEntity> lazyChildren = new ArrayList<>();
-
-````
+We can also hide the "edit" button if we also use the @Output annotation for our collection field.
 
 We can even change the default "1 items" message by creating a getXXXHtml method inside our class.
 
-````java
-
-    @OneToMany(cascade = CascadeType.ALL, mappedBy = "booking")
-    @Position(9)
-    private List<HotelBookingLine> lines = new ArrayList<>();
-
-    public String getLinesHtml() {
-
-        String h = "<div class='lines'>";
-        for (HotelBookingLine l : lines) {
-            h += "<div class='line" + (l.isActive() ? "" : " cancelled") + "'>";
-            h += l.toString();
-            h += "</div>";
-        }
-        h += "</div>";
-
-        return h;
-    }
-
-
-
-````
-
-If we want to use less space for our collection editor we could use chips by annotating our collection with @UseChips:
-
-````java
-
-    // crea un chip para cada elemento seleccionado
-    @OneToMany
-    @UseChips
-    @JoinTable(name = "onetomanywithchips")
-    private Set<OneToManyChildEntity> withChips= new HashSet<>();
-
-````
-
-This is the result for the code above:
-
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd16.png?raw=true)
-
+    
 
 ## Change our form fields disposition
 
