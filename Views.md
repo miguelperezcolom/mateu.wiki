@@ -114,6 +114,53 @@ public class SampleJPQLLIstView
 
 ```
 
+## Let's make it interactive
+
+At this point we know how to search and list things using list views.
+
+Now we want to open things when we double click on our list view rows.
+
+To achive this we only need to override the **isEditHandled** and **onEdit** methods of our list view:
+
+
+````java
+
+@Getter@Setter
+public class RoomingListView extends AbstractJPQLListView<RoomingListView.Row> {
+
+    private LocalDate from;
+    private LocalDate to;
+
+
+    @Getter@Setter
+    public class Row {
+        @NotInList
+        private long partnerId;
+        private String name;
+        private long bookings;
+    }
+
+
+
+    @Override
+    public Query buildQuery(EntityManager em, boolean forCount) throws Throwable {
+        ...
+    }
+
+    @Override
+    public boolean isEditHandled() {
+        return true;
+    }
+
+    @Override
+    public Object onEdit(Row row) {
+        return new RoomingForm(row);
+    }
+}
+
+````
+
+When we double click on one of our rooming list view rows a **RoomingForm** (a POJO) editor will be presented to our user.
 
 
 
