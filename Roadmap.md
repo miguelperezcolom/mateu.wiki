@@ -4,6 +4,7 @@ This is my roadmap (revisited):
 - add unit tests as posiible
 - _migrate to Vaadin 10_ (STARTED)
 - ~~publish, do some marketing and try to join collaborators~~ (DONE)
+- develop a better Vaadin Add-on
 
 I know, there are not dates, but please be patient.
 
