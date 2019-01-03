@@ -248,6 +248,39 @@ None
 
 
 
+## @FieldBuilder
+
+### Description
+
+Use it when you want to override the default field builder.
+
+### Scope
+
+FIELD
+
+### Parameters
+
+|Name|Type|Description|
+|---|---|---|
+|value|Class<? extends AbstractFieldBuilder>|Your field builder class. Must extend the AbstractFieldBuilder class|
+
+### Example
+
+```java
+
+    @FieldBuilder(MyFieldBuilder.class)
+    private String anyValue;
+
+
+```
+
+
+
+
+
+
+
+
 
 ## @FieldsFilter
 
