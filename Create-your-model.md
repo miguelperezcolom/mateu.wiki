@@ -590,12 +590,46 @@ This is explained at the ["Create POJOs" chapter of MDD](https://github.com/migu
 
 ## POJOS
 
+E.g.:
+
+````java
+
+@Getter@Setter
+public class Calculator {
+
+    @TextArea
+    private String operations;
+
+    public void setOperations(String operations) {
+        this.operations = operations;
+        result = Helper.eval(operations); // javascript eval
+    }
+
+    @Output
+    private String result;
+
+}
+
+````
+
+And for opening our POJO in our app:
+
+````java
+
+    l.add(new MDDOpenEditorAction("Calculator", Calculator.class));
+
+````
+
+Our POJO will be shown as:
+
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd24.png?raw=true)
 
 
-For such cases we can create our [persistent pojos](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/io/mateu/mdd/core/interfaces/PersistentPOJO.html) adapted to our presentation and code by hand the way they modify our model classes.
+This is a very much simple example but, instead of running our text as javascript, we can call a web service, run a system command at the server, or whatever.
 
-This is explained at the ["Create POJOs" chapter of MDD](https://github.com/miguelperezcolom/mateu-mdd/wiki/MDD#create-pojos).
+Please note that our POJO's methods can be exposed as buttons if we annotate them with [@Action](Supported-annotations-list#action).
 
+For further reading go back at This is explained to the ["Create POJOs" chapter of MDD](https://github.com/miguelperezcolom/mateu-mdd/wiki/MDD#create-pojos).
   
 ## End
 
