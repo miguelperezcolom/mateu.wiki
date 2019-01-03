@@ -7,7 +7,7 @@ This is my roadmap (revisited):
 
 I know, there are not dates, but please be patient.
 
-Mateu MDD is already in production in some projects and I think it will be complete by the end of 2018.
+Mateu MDD is already in production in some projects. I think it will be migrated to Vaadin 10 by the 2019 February.
 
 If the force is with me ;)
 
