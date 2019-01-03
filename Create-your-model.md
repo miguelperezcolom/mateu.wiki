@@ -234,7 +234,7 @@ For instance
 
 Will generate:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd21.png?raw=true)
+![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd22.png?raw=true)
 
 
 Note that if the method throws an exception an error message will be shown to the user.
