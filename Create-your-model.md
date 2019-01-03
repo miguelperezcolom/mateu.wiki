@@ -583,7 +583,7 @@ Remember that we can also show or open our custom Vaadin components as shown at 
 
 Perhaps we do not want to pollute our model entities with so many annotations, or we can not modify our entities because they come from a different project, or perhaps we think that our model classes do not have to hold presentation related annotations, or perhaps what we want to show to our users is so much different from our model than if becomes too much complicated to achieve the desired presentation just by annotating our model class.
 
-For such cases we can create our persistent pojos adapted to our presentation and code by hand the way they modify our model classes.
+For such cases we can create our [persistent pojos](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/io/mateu/mdd/core/interfaces/PersistentPOJO.html) adapted to our presentation and code by hand the way they modify our model classes.
 
 This is explained at the ["Create POJOs" chapter of MDD](https://github.com/miguelperezcolom/mateu-mdd/wiki/MDD#create-pojos).
 
