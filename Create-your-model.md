@@ -7,7 +7,7 @@ This chapter focuses on the first point.
 
 You can create the model using JPA or POJOS.
 
-## JPA
+# JPA
 
 In short, JPA is a java specification which states how to persist your java objects (entities) to a database and how to later recover them.
 
@@ -587,8 +587,17 @@ For such cases we can create our [persistent pojos](https://miguelperezcolom.git
 
 This is explained at the ["Create POJOs" chapter of MDD](https://github.com/miguelperezcolom/mateu-mdd/wiki/MDD#create-pojos).
 
+
+# POJOS
+
+
+
+For such cases we can create our [persistent pojos](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/io/mateu/mdd/core/interfaces/PersistentPOJO.html) adapted to our presentation and code by hand the way they modify our model classes.
+
+This is explained at the ["Create POJOs" chapter of MDD](https://github.com/miguelperezcolom/mateu-mdd/wiki/MDD#create-pojos).
+
   
-## End
+# End
 
 So far we have seen how to expose our data model to a UI, we have seen what Mateu-MDD infers in some usual use cases and we have also seen how to publish methods so the user can call our server side logic.
 
