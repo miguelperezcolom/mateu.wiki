@@ -2,7 +2,7 @@ This is my roadmap (revisited):
 
 - ~~complete and document the framework~~ (DONE)
 - add unit tests as posiible
-- migrate to Vaadin 10 (STARTED)
+- _migrate to Vaadin 10_ (STARTED)
 - ~~publish, do some marketing and try to join collaborators~~ (DONE)
 
 I know, there are not dates, but please be patient.
