@@ -590,7 +590,7 @@ This is explained at the ["Create POJOs" chapter of MDD](https://github.com/migu
 
 ## POJOS
 
-As said MDD is not only about creating CRUDs for our JPA entities, but we can generate a user interface for any POJO.
+Mateu MDD is not only about creating CRUDs for our JPA entities, but we can also generate a user interface for any POJO.
 
 E.g.:
 
