@@ -25,6 +25,7 @@
 - [OOP and JPA](OOP-and-JPA)
 - [Good practices](Good-practices)
 - [Mateu MDD at SonarQube](Sonar)
+- [Use from Vaadin](Use-from-Vaadin)
 - [Roadmap](Roadmap)
 - [Javadoc](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/)
 - [Thanks](Thanks)
