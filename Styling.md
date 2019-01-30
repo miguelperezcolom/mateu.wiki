@@ -236,7 +236,7 @@ In order to use you own css, you can add links to your own css files.
 If you want to add your own css files you must follow the following steps:
 
 - add your css files under the `src/main/webapp` directory
-- override the main servlet and ui as below
+- override the main servlet and UI class as below
 
 ```java
 
