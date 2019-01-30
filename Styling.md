@@ -229,8 +229,22 @@ public class GridDecoratorDemoEntity implements GridDecorator {
 
 Please note that with this option you have **full control** on the Vaadin Grid component of your list view.
 
+## Use your own CSS
+
+In order to use you own css, you can add links to your own css files.
+
+If you want to add your own css files you must follow the following steps:
+
+- add your css files under the `src/main/webapp` directory
+- override the main servlet and ui as below
+
+```java
 
 
+
+```
+
+Please note that you can also add images and other contents under the `src/main/webapp` directory.
 
 ***
 
