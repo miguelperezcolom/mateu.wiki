@@ -246,6 +246,11 @@ If you want to add your own css files you must follow the following steps:
 public class CustomServlet extends MDDVaadinServlet {
 }
 
+```
+
+and 
+
+```java
 
 @Theme("mytheme")
 @StyleSheet("/css/all.css")
