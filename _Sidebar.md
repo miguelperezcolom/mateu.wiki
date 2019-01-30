@@ -14,6 +14,7 @@
   - [Styling](Styling)
   - [Custom Vaadin components](Custom-Vaadin-components)
   - [Authentication](Authentication)
+  - [I18n](I18n)
   - [Project inheritance and composition](Project-inheritance-and-composition)
   - [Change the JPA provider](Change-the-JPA-provider)
   - [Deploy your app](Deploy-your-app)
