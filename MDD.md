@@ -69,15 +69,13 @@ And remember the target entity of our cruds can be a plain POJO instead of a JPA
 
 If you do now want to pollute your JPA entities with UI related stuff, you could create plain pojos to expose your JPA entities.
 
-More or less the same idea of the PMOs inside the great [linkki framework](http://linkki-framework.org/).
-
 You create your plain java class and use it as the target of a CRUD view, like below:
 
 ```java
 
 @Getter@Setter
-public class SampleJPQLToPMOCrudView extends 
-                  AbstractJPQLCrudView<SampleJPQLToPMOCrudView.Row
+public class SampleJPQLToPPOJOCrudView extends 
+                  AbstractJPQLCrudView<SampleJPQLToPPOJOCrudView.Row
                                                 , SamplePersistentPOJO> {
 
     private String filter;
@@ -148,7 +146,7 @@ public class SampleJPQLToPMOCrudView extends
 
 ```
 
-And the PMO would be something like this:
+And the persistent POJO would be something like this:
 
 ```java
 
@@ -245,6 +243,7 @@ Some sample return values are:
 - a JPQL query: a list view with the result will be shown
 - an RPC query: a list view with the result will be shown
 - an Action: the action will be executed and any view opened from the action will be shown
+- a class: a CRUD will be opened to create, read, update and delete your entities
 
 
 
