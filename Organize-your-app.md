@@ -33,8 +33,8 @@ If you want to let you users maintain any of your JPA entities you can tell Mate
 ```java
 
     @Action("Customers")
-    public AbstractAction openCrud() {
-        return new MDDOpenCRUDAction(Customer.class);
+    public Class openCrud() {
+        return Customer.class;
     }
 
 ```
