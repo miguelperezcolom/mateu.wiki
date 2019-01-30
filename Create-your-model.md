@@ -59,8 +59,8 @@ public class MyApp extends SimpleMDDApplication {
 
 
     @Action
-    public AbstractAction people() {
-        return new MDDOpenCRUDAction(Person.class);
+    public Class people() {
+        return Person.class;
     }
 
 
