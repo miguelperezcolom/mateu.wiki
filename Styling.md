@@ -240,7 +240,8 @@ If you want to add your own css files you must follow the following steps:
 
 ```java
 
-@WebServlet(urlPatterns = {"/app", "/app/*", "/VAADIN", "/VAADIN/*"}, name = "MyCustomServlet", asyncSupported = true, loadOnStartup = 100)
+@WebServlet(urlPatterns = {"/app", "/app/*", "/VAADIN", "/VAADIN/*"}, 
+   name = "MyCustomServlet", asyncSupported = true, loadOnStartup = 100)
 @VaadinServletConfiguration(ui = CustomUI.class, productionMode = false)
 public class CustomServlet extends MDDVaadinServlet {
 }
