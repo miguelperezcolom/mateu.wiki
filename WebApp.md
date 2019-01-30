@@ -4,5 +4,7 @@ This means that you can add your own static content, as images, css files, html 
 
 E.g. this is needed if you want to add Google validation html files to your app.
 
-To add static content to your web app you only need to create a `webapp` directory under `src/main`.
+To add static content to your web app you only need to create a `webapp` directory under `src/main`. Everything under the `webapp` directory will be added to the final war.
+
+ 
 
