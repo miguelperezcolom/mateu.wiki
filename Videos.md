@@ -8,7 +8,7 @@ Just a few videos, to make it clearer:
 And here I will also add a training course videos. As soon as I can ;)
 
 
-Planned training videos (they will become links as done):
+Planned training videos (they will become links as they are published):
 
 - project setup
 - use case 1: simple app
