@@ -8,6 +8,38 @@ Just a few videos, to make it clearer:
 And here I will also add a training course videos. As soon as I can ;)
 
 
+Planned training videos (they will become links as done):
+
+- project setup
+- use case 1: simple app
+- JPA
+  - introduction
+  - relations
+  - queries
+  - triggers
+  - transactions
+  - persistence units composition
+  - states
+- fields
+- javax.validation
+- classes
+- menus and app structure
+- views
+- wizards
+- parameter injection
+- dynamic UI
+- styling
+- custom vaadin components
+- authentication
+- i18n
+- webapp
+- complex projects (project inheritance and composition)
+- change the jpa provider
+- deploy your app
+- monitor your app
+- scale your app
+ 
+
 
 
 ***
