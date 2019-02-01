@@ -30,7 +30,7 @@ Planned training videos (they will become links as they are published):
 - dynamic UI
 - styling
 - custom vaadin components
-- authentication
+- authentication and authorization
 - i18n
 - webapp
 - complex projects (project inheritance and composition)
