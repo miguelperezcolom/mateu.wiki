@@ -114,6 +114,13 @@ public class CustomFieldsPOJO {
 
 ```
 
+## Remember
+
+You can build client side components with Vaadin.
+
+This is explained at the [Vaadin web page](https://vaadin.com/docs/v8/framework/gwt/gwt-overview.html).
+
+
 You can view the result at [the demo website](http://mdddemo.mateu.io/public/showcasearea/mainmodule/fields/morefields/vaadincomponentfields).
 
 
