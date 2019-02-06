@@ -20,6 +20,7 @@ Planned training videos (they will become links as they are published):
   - transactions
   - persistence units composition
   - states
+  - performance
 - fields
 - javax.validation
 - classes
