@@ -29,7 +29,7 @@ Planned training videos (they will become links as they are published):
 - wizards
 - parameter injection
 - dynamic UI
-- styling
+- styling / themes
 - custom vaadin components
 - authentication and authorization
 - i18n
