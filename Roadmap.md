@@ -5,7 +5,7 @@ This is my roadmap (revisited):
 - _migrate to Vaadin 10_ (STARTED)
 - ~~publish, do some marketing and try to join collaborators~~ (DONE)
 - develop a better Vaadin Add-on
-- turn Mateu MDD to a Quarkus / Spring project
+- turn Mateu MDD to a Quarkus / Spring / j2ee project
 
 I know, there are not dates, but please be patient.
 
