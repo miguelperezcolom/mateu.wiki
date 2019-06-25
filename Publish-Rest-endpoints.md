@@ -41,9 +41,7 @@ import javax.ws.rs.*;
 import javax.ws.rs.core.MediaType;
 import java.util.Map;
 
-/**
- * Root resource (exposed at "myresource" path)
- */
+
 @Path("recurso")
 public class Recurso {
 
