@@ -8,6 +8,8 @@ They include:
 - Jersey for Rest services
 - Cxf for SOAP services
 
+## Future approach
+
 
 Mateu MDD has been built in a best of breed manner (adding good frameworks or libraries to Mateu MDD as I need them) but today I think this must change.
 
