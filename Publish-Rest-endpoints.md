@@ -79,3 +79,6 @@ public class Recurso {
 
 
 ```
+
+
+Also check [https://jersey.github.io/documentation/latest/jaxrs-resources.html](https://jersey.github.io/documentation/latest/jaxrs-resources.html).
