@@ -1,6 +1,6 @@
 Mateu MDD is not only about Model Driven Development, but it is also a best of breed approach platform for building your apps.
 
-Mateu MDD includes a selection of libraries / frameworks for the ussual things I do so you only need to worry about coding.
+Mateu MDD includes a selection of libraries / frameworks for the usual things I do so you only need to worry about coding.
 
 They include:
 
