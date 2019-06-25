@@ -1,4 +1,6 @@
 
+In order to publish Rest endpoints just add as many application classes as the one below:
+
 ```java
 
 package io.mateu.rest;
@@ -21,6 +23,9 @@ public class MiApp extends ResourceConfig {
 
 
 ```
+
+And create as many resources as needed like the one below:
+
 
 ```java
 
