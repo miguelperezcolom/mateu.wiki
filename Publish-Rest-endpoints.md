@@ -1,5 +1,5 @@
 
-In order to publish Rest endpoints just add as many application classes as the one below:
+In order to publish Rest endpoints just add as many application classes as needed like the one below:
 
 ```java
 
