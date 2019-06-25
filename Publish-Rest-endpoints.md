@@ -13,8 +13,11 @@ import javax.ws.rs.ApplicationPath;
 @ApplicationPath("rest")
 public class MiApp extends ResourceConfig {
     public MiApp() {
+
+        // list of packages to scan looking for resource classes
         packages("org.foo.rest;io.mateu.mdd.rest;io.mateu.rest");
 
+        // if you need to make calls from a different url
         register(new CORSFilter());
 
     }
@@ -24,7 +27,7 @@ public class MiApp extends ResourceConfig {
 
 ```
 
-And create as many resources as needed like the one below:
+And create as many resource classes (in the packages to be scanned) as needed like the one below:
 
 
 ```java
