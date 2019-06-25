@@ -1,10 +1,6 @@
-## Maven and JDK >= 8 needed
+## Maven and JDK >= 11 needed
 
-Mateu MDD needs maven and java 8+.
-
-I have successfully run it with java 9.
-
-I have also successfully deployed it on Heroku.
+Mateu MDD needs maven and java 11+.
 
 ## Create you project
 
@@ -14,7 +10,7 @@ To create your mateu mdd project you just have to use the provided archetype:
 ```
 mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes \
 -DarchetypeArtifactId=mdd-archetype \
--DarchetypeVersion=0.0.35
+-DarchetypeVersion=0.0.36
 ```
 
 
