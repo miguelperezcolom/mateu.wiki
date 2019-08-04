@@ -39,7 +39,7 @@ Here follows my usual `equals` method for my entities:
     @Override
     public boolean equals(Object obj) {
         return this == obj || 
-           (obj != null && obj instanceof  AbstractContract 
+           (obj != null && id > 0 && obj instanceof  AbstractContract 
                && id == ((AbstractContract)obj).id);
     }
 
