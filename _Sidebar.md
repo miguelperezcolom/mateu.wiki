@@ -28,6 +28,7 @@
 - [Best of breed](Best-of-breed)
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [OOP and JPA](OOP-and-JPA)
+- [Easy database queries with Jinq](Easy-database-queries-with-Jinq)
 - [Good practices](Good-practices)
 - [Mateu MDD at SonarQube](Sonar)
 - [Use from Vaadin](Use-from-Vaadin)
