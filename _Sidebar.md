@@ -14,6 +14,7 @@
   - [Styling](Styling)
   - [Custom Vaadin components](Custom-Vaadin-components)
   - [Publish Rest endpoints](Publish-Rest-endpoints)
+  - [Enable GraphQL](Enable-GraphQL)
   - [Authentication](Authentication)
   - [I18n](I18n)
   - [WebApp](WebApp)
