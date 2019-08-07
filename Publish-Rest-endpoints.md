@@ -3,26 +3,34 @@ In order to publish Rest endpoints just add as many application classes as neede
 
 ```java
 
-package io.mateu.rest;
+package io.mateu.mdd.tester.servicios;
 
-import io.mateu.util.CORSFilter;
-import org.glassfish.jersey.server.ResourceConfig;
+import io.mateu.mdd.core.rest.MateuRestApiResourceConfig;
+import io.swagger.annotations.Contact;
+import io.swagger.annotations.Info;
+import io.swagger.annotations.SwaggerDefinition;
 
 import javax.ws.rs.ApplicationPath;
 
 @ApplicationPath("rest")
-public class MiApp extends ResourceConfig {
-    public MiApp() {
+@SwaggerDefinition(info = @Info(
+        title = "Example Service",
+        description = "A simple example of apiee",
+        version = "1.0.0",
+        contact = @Contact(
+                name = "Miguel Pérez Colom",
+                email = "miguelperezcolom@gmail.com",
+                url = "http://mateu.io"
+        )
+)
+)
+public class MiApp extends MateuRestApiResourceConfig {
 
-        // list of packages to scan looking for resource classes
-        packages("org.foo.rest;io.mateu.mdd.rest;io.mateu.rest");
-
-        // if you need to make calls from a different url
-        register(new CORSFilter());
-
+    public String getPackagesToBeScanned() {
+        return "io.mateu.mdd.tester.servicios";
     }
+    
 }
-
 
 
 ```
@@ -32,48 +40,24 @@ And create as many resource classes (in the packages to be scanned) as needed li
 
 ```java
 
-package io.mateu.rest;
+package io.mateu.mdd.tester.servicios;
 
 
-import io.mateu.mdd.core.util.Helper;
+import io.swagger.annotations.Api;
 
-import javax.ws.rs.*;
+import javax.ws.rs.GET;
+import javax.ws.rs.Path;
+import javax.ws.rs.Produces;
 import javax.ws.rs.core.MediaType;
-import java.util.Map;
-
 
 @Path("recurso")
+@Api
 public class Recurso {
 
-
     @GET
-    @Path("ping")
     @Produces(MediaType.TEXT_PLAIN)
     public String ping() {
         return "pong";
-    }
-
-
-    @POST
-    @Path("check/{idUsuario}")
-    @Produces(MediaType.APPLICATION_JSON)
-    public Map check(Map data) {
-        System.out.println("password = " + data.get("password"));
-        return Helper.hashmap("nombre", "Miguel", "edad", 50);
-    }
-
-    @GET
-    @Path("datos/{idUsuario}")
-    @Produces(MediaType.APPLICATION_JSON)
-    public Map datos(String idusuario) {
-        return Helper.hashmap("nombre", "Miguel", "edad", 50);
-    }
-
-    @GET
-    @Path("clases/{idUsuario}")
-    @Produces(MediaType.APPLICATION_JSON)
-    public Map[] clases(String idusuario) {
-        return new Map[] {Helper.hashmap("nombre", "Miguel", "edad", 50)};
     }
 
 }
@@ -81,5 +65,6 @@ public class Recurso {
 
 ```
 
+By publishing rest endpoints in this way CORS is enabled by default and you can check http://localhost:8080/apis to see the list of published endpoints and links to view them with swagger-ui and generate server side and client side code using swagger codegen.
 
 Also check [https://jersey.github.io/documentation/latest/jaxrs-resources.html](https://jersey.github.io/documentation/latest/jaxrs-resources.html).
