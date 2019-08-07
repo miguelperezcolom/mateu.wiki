@@ -1,7 +1,7 @@
 **Mateu MDD** is a framework to create awesome and reliable responsive web applications from our java classes at speed of light.
 
 
-The main idea is to achive it with **the least effort**.
+The main idea is to achieve it with **the least effort**.
 
 
 In Mateu MDD you **only** need to know java, and this is more important that it seems.
