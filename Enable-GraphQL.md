@@ -10,3 +10,4 @@ You will then be able to explore and query your entity model at http://localhost
 
 You can also play with it at http://localhost:8080/playground
 
+![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/playground.png?raw=true)
