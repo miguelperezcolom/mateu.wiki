@@ -1,4 +1,4 @@
-Mateu MDD also includes JinQ dependencies.
+Mateu MDD also includes Jinq dependencies.
 
 Jinq makes it easy to query our entities using a streams approach.
 
