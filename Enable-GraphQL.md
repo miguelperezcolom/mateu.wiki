@@ -1,10 +1,19 @@
-So you want to expose your entity model with GraphQL. 
+So you want to expose your entity model with GraphQL.
 
-You just need to add the following property:
+I'm not a big fan of graphql, but I have added it to Mateu MDD.
+
+In order to enable it you just need to add the following property to your appconf.properties:
 
 ```
 graphql=true
 ```
+or add it to your java command like this:
+
+```
+java ... -Dgraphql=true ...
+```
+
+
 
 You will then be able to explore and query your entity model at http://localhost:8080/graphql
 
