@@ -1,3 +1,4 @@
+At some moment you will perhaps need to expose your aaplication by using a rest api, so you can use those endpoints from a website of from another system. 
 
 In order to publish Rest endpoints just add as many application classes as needed like the one below:
 
