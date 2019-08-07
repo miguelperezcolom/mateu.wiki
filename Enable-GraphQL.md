@@ -5,7 +5,9 @@ I'm not a big fan of graphql, but I have added it to Mateu MDD.
 In order to enable it you just need to add the following property to your appconf.properties file:
 
 ```
+...
 graphql=true
+...
 ```
 or add it to your java command like this:
 
