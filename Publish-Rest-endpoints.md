@@ -15,7 +15,7 @@ import javax.ws.rs.ApplicationPath;
 @ApplicationPath("rest")
 @SwaggerDefinition(info = @Info(
         title = "Example Service",
-        description = "A simple example of apiee",
+        description = "A simple example of rest application",
         version = "1.0.0",
         contact = @Contact(
                 name = "Miguel Pérez Colom",
