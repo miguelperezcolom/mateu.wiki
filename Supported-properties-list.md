@@ -48,6 +48,9 @@ eclipselink.ddl-generation.output-mode=database
 eclipselink.jdbc.uppercase-columns=true
 eclipselink.jpa.uppercase-column-names=true
 
+
+graphql=false
+
 ```
 
  
