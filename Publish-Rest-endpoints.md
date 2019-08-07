@@ -72,5 +72,6 @@ By publishing rest endpoints in this way CORS is enabled by default. You can che
 
 ![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/swagger-ui.png?raw=true)
 
+Mateu MDD uses Jersey under the hood.
 
 Also check [https://jersey.github.io/documentation/latest/jaxrs-resources.html](https://jersey.github.io/documentation/latest/jaxrs-resources.html).
