@@ -67,4 +67,9 @@ public class Recurso {
 
 By publishing rest endpoints in this way CORS is enabled by default and you can check http://localhost:8080/apis to see the list of published endpoints and links to view them with swagger-ui and generate server side and client side code using swagger codegen.
 
+![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/allapis.png?raw=true)
+
+![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/swagger-ui.png?raw=true)
+
+
 Also check [https://jersey.github.io/documentation/latest/jaxrs-resources.html](https://jersey.github.io/documentation/latest/jaxrs-resources.html).
