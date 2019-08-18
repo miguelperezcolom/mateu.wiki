@@ -10,6 +10,7 @@ DDD defines decoupled bounded contexts, modules and aggregates and says you must
 
 DDD components decoupling (even at infrastructure level) is also embraced supposing you are working in a big company where each bounded context is handled by its own team, so you would like them to be as independent as possible.
 
+DDD is programming language agnostic. It can be implemented in a java, php, scala or whatever project.
 
 ## About Mateu MDD
 
