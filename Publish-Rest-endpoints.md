@@ -70,6 +70,8 @@ By publishing rest endpoints in this way CORS is enabled by default. You can che
 
 ![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/allapis.png?raw=true)
 
+If you follow the links you get:
+
 ![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/swagger-ui.png?raw=true)
 
 Mateu MDD uses Jersey under the hood.
