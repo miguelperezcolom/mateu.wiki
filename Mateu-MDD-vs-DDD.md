@@ -45,7 +45,7 @@ I do not think DDD would be my first approach for facing an IT project.
 
 I must say I do not like patterns directing my development, so when I think about a pattern like DDD I am usually quite sceptical.
 
-What usually happens to me is that, after facing a problem, my solution matches whatever pattern. I have applied microservices patterns for a long time before anyone talked about microservces, and I have used CQRS also a long time before anyone talked about CQRS, without any pain.
+What usually happens to me is that, after facing a problem, my solution matches whatever pattern.
 
 Also I think (or it is my experience) that problems use to be too much complex to be solved by applying just one pattern.
 
