@@ -62,3 +62,7 @@ Intellij Lombok plugin actually rewrites lombok, so it does not recognise the `@
 
 In order to make it work, if you want to use the `@MateuMDDEntity` entity, you should install the [Mateu MDD plugin for Intellij](https://plugins.jetbrains.com/plugin/13135-mateu-mdd-plugin), which is just a fork of the awesome [Michail Plushnikov's Lombok Plugin](https://plugins.jetbrains.com/plugin/6317-lombok/).
 
+
+
+
+
