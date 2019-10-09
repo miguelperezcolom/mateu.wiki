@@ -74,3 +74,26 @@ Anyway, java annotation processing is only for generating new classes. You can n
 So, I actually need to extend lombok :(
 
 
+## That's all?
+
+No. I am currently thinking about creating my own DSl, so you can write something like
+
+```java
+public class MateuMDDEntity {
+
+    @Id@GeneratedValue
+    private long id;
+
+    private String name = "Tarea creada " + LocalDateTime.now();
+
+}
+```
+
+and avoid lombok and custom intellij plugins.
+
+If the force is with me ;)
+
+
+
+
+
