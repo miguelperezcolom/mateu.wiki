@@ -25,6 +25,7 @@
   - [Scale your app](Scale-your-app)
 - [Supported annotations list](Supported-annotations-list)
 - [Supported properties list](Supported-properties-list)
+- [Lombok extension](Lombok-extension)
 - [Best of breed](Best-of-breed)
 - [OOP and JPA](OOP-and-JPA)
 - [Mateu MDD vs DDD](Mateu-MDD-vs-DDD)
