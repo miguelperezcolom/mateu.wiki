@@ -76,7 +76,7 @@ So, I actually need to extend lombok :(
 
 ## That's all?
 
-No. I am currently thinking about creating my own DSl, so you can write something like
+No. I am currently thinking about creating my own DSL, so you can write something like
 
 ```java
 public entity Tarea {
