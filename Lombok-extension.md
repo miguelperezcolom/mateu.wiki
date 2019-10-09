@@ -43,9 +43,6 @@ becomes
 @MateuMDDEntity
 public class Tarea {
 
-    @Id@GeneratedValue
-    private long id;
-
     private String name = "Tarea creada " + LocalDateTime.now();
 
 }
