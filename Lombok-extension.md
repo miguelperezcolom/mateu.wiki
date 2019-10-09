@@ -63,6 +63,14 @@ Intellij Lombok plugin actually rewrites lombok, so it does not recognise the `@
 In order to make it work, if you want to use the `@MateuMDDEntity` entity, you should install the [Mateu MDD plugin for Intellij](https://plugins.jetbrains.com/plugin/13135-mateu-mdd-plugin), which is just a fork of the awesome [Michail Plushnikov's Lombok Plugin](https://plugins.jetbrains.com/plugin/6317-lombok/).
 
 
+## Why not just JSR 269?
 
+Good question ;)
+
+The truth is that extending Lombok with your own annotations is a hard work. And also you need to create a Intellj plugin if you want Intellij to recognise your own annotations.
+
+Anyway, java annotation processing is only for generating new classes. You can not modify existing ones.
+
+So, I actually need to extend lombok :(
 
 
