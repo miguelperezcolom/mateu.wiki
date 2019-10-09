@@ -81,8 +81,6 @@ No. I am currently thinking about creating my own DSL, so you can write somethin
 ```java
 public entity Tarea {
 
-    private autoId id;
-
     private String name = "Tarea creada " + LocalDateTime.now();
 
 }
