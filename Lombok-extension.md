@@ -79,7 +79,7 @@ So, I actually need to extend lombok :(
 No. I am currently thinking about creating my own DSl, so you can write something like
 
 ```java
-public class MateuMDDEntity {
+public entity Tarea {
 
     @Id@GeneratedValue
     private long id;
