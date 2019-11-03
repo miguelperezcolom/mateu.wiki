@@ -53,7 +53,7 @@ As usual with lombok annotations, you can still use the verbose way. Your method
 
 ## Intellij plugin
 
-Unfortunately forking and customizing the Lombok plugin was not enough. 
+Unfortunately forking and customizing the Lombok maven plugin was not enough. 
 
 Intellij Lombok plugin actually rewrites lombok, so it does not recognise the `@MateuMDDEntity` annotation.
 
