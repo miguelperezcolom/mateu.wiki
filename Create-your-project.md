@@ -44,7 +44,7 @@ After some seconds, your mateu mdd app will be available at http://localhost:808
 And that's all!
 
 
-Now you have your own project and can start creating your own entities, actions and menus.
+Now you have your own project and can start creating your own entities, actions, menus and views.
 
 
 For deploying your app and make it publicly visible please take a look at [this chapter of the manual](Deploy-your-app).
