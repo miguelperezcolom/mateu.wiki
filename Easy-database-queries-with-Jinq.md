@@ -8,7 +8,7 @@ Mateu MDD includes Jinq dependencies, so you only need to use it. E.g.:
 
     Helper.notransact(em -> {
 
-        Helper.getSstreams().streamAll(em, Country.class)
+        Helper.getStreams().streamAll(em, Country.class)
                         .forEach(c -> System.out.println(c.getName()));
 
     });
