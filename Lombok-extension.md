@@ -66,7 +66,7 @@ Good question ;)
 
 The truth is that extending Lombok with your own annotations is a hard work. And also you need to create a Intellj plugin if you want Intellij to recognise your own annotations.
 
-Anyway, java annotation processing is only for generating new classes. You can not modify existing ones.
+Java annotation processing is only for generating new classes, though. You can not modify existing ones.
 
 So, I actually need to extend lombok :(
 
