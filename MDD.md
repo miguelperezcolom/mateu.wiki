@@ -20,7 +20,19 @@ These are the common choices for exposing you model entities, from the easiest o
 
 This is the simplest and most common action.
 
-You just need to add a menu option to open a complete CRUD for your JPA entities.
+You just need to add a menu option to open a complete CRUD for your JPA entities, tipically by returning a class from any `@Action` annotated application method: 
+
+```java
+
+@Action
+public Class customers() {
+   return Customer.class
+}
+
+```
+
+
+Or create an action when building any menu:
 
 ```java
 
