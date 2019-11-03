@@ -618,7 +618,10 @@ And for opening our POJO in our app:
 
 ````java
 
-    l.add(new MDDOpenEditorAction("Calculator", Calculator.class));
+    @Action
+    public Object calculator() {
+        return new Calculator();
+    }
 
 ````
 
