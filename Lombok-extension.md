@@ -48,7 +48,7 @@ public class Tarea {
 }
 ```
 
-As usual with lombok annotations, you can use the verbose way. Your methods and annotations will be respected.
+As usual with lombok annotations, you can still use the verbose way. Your methods and annotations will be respected.
 
 
 ## Intellij plugin
