@@ -2,7 +2,7 @@ As you know Mateu MDD main target is to **write less lines of code**.
 
 Tired of writing the same code and annotations, I extended lombok to recognise a new `@MateuMDDEntity` annotation.
 
-`@MateuMDDEntity` injects valid `equals`, `hashCode` and `toString` methods, and annotates your class with `@Entity`, `@Getter` and `@Setter` annotations.
+`@MateuMDDEntity` injects valid `equals`, `hashCode` and `toString` methods, and annotates your class with `@Entity`, `@Getter` and `@Setter` annotations. It also injects id and version fields when they are not present.
 
 So
 
