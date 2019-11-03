@@ -6,7 +6,7 @@ This is my roadmap (revisited):
 - ~~publish, do some marketing and try to join collaborators~~ (DONE)
 - develop a better Vaadin Add-on
 - turn Mateu MDD to a Quarkus / Spring / j2ee project
-- migrate to .Net?
+- migrate to .Net (huge but attractive task)
   - write a port of Vaadin
   - wrte a port of Mateu MDD
 
