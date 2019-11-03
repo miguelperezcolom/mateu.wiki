@@ -6,7 +6,7 @@ It's not about Mateu MDD as an application framework but about intrinsec Mateu M
 
 Domain Driven Development (aka DDD) basically tells you how to develop your project in order to make it easily migrable to a microservices architecture, thinking your app will need to be highly scalable.
 
-DDD defines decoupled bounded contexts, modules and aggregates and says you must communicate between them by using event buses, so it is later easily deployed to a microservices architecture.
+DDD defines decoupled bounded contexts, modules and aggregates and says you must communicate between them by using events, so it is later easily deployed to a microservices architecture.
 
 DDD components decoupling (even at infrastructure level) is also embraced supposing you are working in a big company where each bounded context is handled by its own team, so you would like them to be as independent as possible.
 
