@@ -1,4 +1,4 @@
-As you know Mateu MDD main target is to write less lines of code.
+As you know Mateu MDD main target is to **write less lines of code**.
 
 Tired of writing the same code and annotations, I extended lombok to recognise a new `@MateuMDDEntity` annotation.
 
