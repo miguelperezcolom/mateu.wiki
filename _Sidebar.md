@@ -17,7 +17,7 @@
   - [Enable GraphQL](Enable-GraphQL)
   - [Authentication](Authentication)
   - [I18n](I18n)
-  - [WebApp](WebApp)
+  - [Static content](Static-content)
   - [Project inheritance and composition](Project-inheritance-and-composition)
   - [Change the JPA provider](Change-the-JPA-provider)
   - [Deploy your app](Deploy-your-app)
