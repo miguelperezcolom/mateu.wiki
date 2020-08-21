@@ -26,9 +26,7 @@ With Mateu MDD you are in fact building Vaadin web applications, and it is not h
 
 Mateu MDD was born as the result of a particular view of the development process.
 
-This view says that I do not want to develop as others say, but I want to develop as I want.
-
-And I want to develop writing **the least lines of code**. Not only because I am lazy, but mainly because it is the best way to avoid bugs and problems.
+This view says that I want to develop writing **the least lines of code**. Not only because I am lazy, but mainly because it is the best way to avoid bugs and problems.
 
 As I did not find any framework neither technology offering this, I created my own framework.
 
