@@ -215,16 +215,6 @@ In order to open you Vaadin component you can return it from any method annotate
 
 ```
 
-Or create an action when building any menu:
-
-```java
-
-  // when building a menu
-
-  l.add(new MDDOpenCustomComponentAction("Custom component", 
-                                           CustomComponent.class));
-
-```
 
 
 
