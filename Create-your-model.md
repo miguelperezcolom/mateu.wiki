@@ -55,6 +55,7 @@ To do it we must just add the option in our application menu:
 
 ```java
 
+@MateuMDDApp(path = "")
 public class MyApp extends SimpleMDDApplication {
 
 
