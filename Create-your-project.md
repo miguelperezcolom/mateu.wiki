@@ -41,6 +41,8 @@ mvn jetty:run
 After some seconds, your mateu mdd app will be available at http://localhost:8080
 
 
+![Your first run](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/localhost_01.png?raw=true)
+
 And that's all!
 
 
