@@ -228,8 +228,16 @@ If you want to expose any method in the application menu, you would simply add a
 
 ```java
 
-m.add(new MDDCallMethodAction("Send email to all customers"
-                                  , Customer.class, "sendEmailToAll"));
+@MateuMDDApp(path = "")
+public class MyApp extends SimpleMDDApplication {
+
+    @Action(value = "Say hello", order = 1)
+    public String hello(String name) {
+        return "Hello " + name + "!";
+    }
+
+
+}
 
 ```
 This line of code will add a menu option to your menu.
