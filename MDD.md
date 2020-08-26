@@ -24,21 +24,22 @@ You just need to add a menu option to open a complete CRUD for your JPA entities
 
 ```java
 
-@Action
-public Class customers() {
-   return Customer.class
+...
+
+@MateuMDDApp(path = "")
+public class MyApp extends SimpleMDDApplication {
+
+    @Action
+    public Class customers() {
+       return Customer.class
+    }
+
 }
 
-```
-
-
-Or create an action when building any menu:
-
-```java
-
-m.add(new MDDOpenCRUDAction("Customers", Customer.class));
 
 ```
+
+
 This line of code will add a menu option to your menu so the user can open a CRUD for:
 
 - listing your customers
