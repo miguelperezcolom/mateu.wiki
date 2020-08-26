@@ -16,6 +16,7 @@ This is an example:
 
 ```java
 
+@MateuMDDApp(path = "")
 public class MySimpleApp extends SimpleMDDApplication {
 
     @Action
