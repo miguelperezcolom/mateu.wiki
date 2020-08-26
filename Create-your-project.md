@@ -10,7 +10,7 @@ To create your mateu mdd project you just have to use the provided archetype:
 ```
 mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes \
 -DarchetypeArtifactId=mdd-archetype-se \
--DarchetypeVersion=0.1.0
+-DarchetypeVersion=0.1.3
 ```
 
 
