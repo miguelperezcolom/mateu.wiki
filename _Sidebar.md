@@ -27,6 +27,8 @@
 - [Supported properties list](Supported-properties-list)
 - [Lombok extension](Lombok-extension)
 - [Best of breed](Best-of-breed)
+- [Use inside Spring Boot projects](Use-inside-Spring-Boot-projects)
+- [Use inside J2ee projects](Use-inside-J2ee-projects)
 - [OOP and JPA](OOP-and-JPA)
 - [Mateu MDD vs DDD](Mateu-MDD-vs-DDD)
 - [Easy database queries with Jinq](Easy-database-queries-with-Jinq)
