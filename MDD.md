@@ -40,7 +40,7 @@ public class MyApp extends SimpleMDDApplication {
 ```
 
 
-This line of code will add a menu option to your menu so the user can open a CRUD for:
+The method `customers`above will add a menu option to your menu so the user can open a CRUD for:
 
 - listing your customers
 - add new customers
