@@ -59,13 +59,6 @@ For deploying your app and make it publicly visible please take a look at [this 
 In next chapters we will go deeper to know what can Mateu-MDD do for us.
 
 
-## Create you project (J2EE option)
-
-Completar
-
-## Create you project (SpringBoot option)
-
-Completar
 
 ***
 
