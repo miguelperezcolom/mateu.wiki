@@ -397,7 +397,9 @@ Please let me repeat a previous example:
 
 This becomes the typical nested combo boxes:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd11.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd11.png?raw=true" width="600" title="Your first run">
+</p>
 
 Whenever we change the state value, the city combo is updated.
 
@@ -449,7 +451,9 @@ This is easily accomplished by using the [@UseRadioButtons](Supported-annotation
 
 The result for the code above is this:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd12.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd12.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 We could also think that a list of checkboxes is better for a @OneToMany field and we must just use the [@UseCheckboxes](Supported-annotations-list#usecheckboxes) annotation to achive it:
@@ -466,14 +470,18 @@ We could also think that a list of checkboxes is better for a @OneToMany field a
 
 The code above will be inferred as:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd13.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd13.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 Another options that are available for collection fields are using twin cols component (by using the [@UseTwinCols](Supported-annotations-list#usetwincols) annotation), or showing only a little text (e.g. something like "2 items") plus an "edit" button by using the [@UseLinkToListView](Supported-annotations-list#uselinktolistview) annotation.
 
 Here follows a [@UseTwinCols](Supported-annotations-list#usetwincols) annotated @OneToMany collection:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd14.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd14.png?raw=true" width="600" title="Your first run">
+</p>
 
 And this would be the code for a lazy collection:
 
@@ -488,7 +496,9 @@ And this would be the code for a lazy collection:
 
 And this is the result for the code above:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd15.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd15.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 The [@UseLinkToListView](Supported-annotations-list#uselinktolistview) will by default show a list view based on the target entity definition (fields and annotations) but we can show a different list view it by using the listView parameter of the [@UseLinkToListView](Supported-annotations-list#uselinktolistview) annotation.
@@ -552,7 +562,9 @@ If we want to use less space for our collection editor we could use chips by ann
 
 This is the result for the code above:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd16.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd16.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 ### Change our form fields disposition
@@ -648,7 +660,9 @@ And for opening our POJO in our app:
 
 Our POJO will be shown as:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd24.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd24.png?raw=true" width="600" title="Your first run">
+</p>
 
 As we write text inside the **operations** field it will be javacript evaluated and the result will be shown.
 
