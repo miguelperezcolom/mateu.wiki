@@ -2,10 +2,13 @@
 
 Mateu MDD needs maven and java 11+.
 
-## Create you project
+## SE, J2EE or Springboot
+
+Completar!
+
+## Create you project (Java SE option)
 
 To create your mateu mdd project you just have to use the provided archetype:
-
 
 ```
 mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes \
@@ -56,7 +59,13 @@ For deploying your app and make it publicly visible please take a look at [this 
 In next chapters we will go deeper to know what can Mateu-MDD do for us.
 
 
+## Create you project (J2EE option)
 
+Completar
+
+## Create you project (SpringBoot option)
+
+Completar
 
 ***
 
