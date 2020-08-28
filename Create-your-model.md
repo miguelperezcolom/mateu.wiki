@@ -78,11 +78,15 @@ Now we can run our app by issuing
 
 And now we show the result when we run Mateu-MDD against our model. First, the list view which is accesible by a link `People` shown in the menu:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd17.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd17.png?raw=true" width="600" title="Your first run">
+</p>
 
 And now the editor view, which is shown when we double click on one of the rows to edit a record:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd18.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd18.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 Quite easy and straightforward, isn't it?
@@ -115,7 +119,9 @@ public class BankAccount {
 
 The result is quite convenient:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd19.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd19.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 Mateu-MDD has been clever enough to detect that we are referencing a **Bank** entity and is showing a combo box to let us choose which **Bank** is the right one.
@@ -124,12 +130,16 @@ Perfect. This is exactly what I expect to see.
 
 Note how Mateu-MDD has also inferred a combo box for an enumeration:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd20.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd20.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 If we annotate any field with the @NotNull annotation then Mateu MDD will add a required indicator to the combo box and will check if it has some value before saving.
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd10b.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd10b.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 Everything in Mateu-MDD works in this way. It looks at our java classes using java reflection and infers the right component for each field.
@@ -159,7 +169,9 @@ E.g.
 
 Will result in:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd06.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd06.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 If our collection holds values other than primitive ones Mateu MDD will behave depending on several factors.
@@ -200,7 +212,9 @@ E.g.:
 
 Which would result in :
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd21.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd21.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 ### Ignore fields
@@ -235,7 +249,9 @@ For instance
 
 Will generate:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd22.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd22.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 Note that if the method throws an exception an error message will be shown to the user.
@@ -256,7 +272,9 @@ For instance:
 
 Will result in:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd23.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd23.png?raw=true" width="600" title="Your first run">
+</p>
 
 
 There are some special parameters that Mateu-MDD treats in an special way:
@@ -298,7 +316,9 @@ With Mateu MDD it is easy to achive this just by adding a method to our class:
 
 This will limit the possible values as shown in this screenshot:
 
-![](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd10c.png?raw=true)
+<p align="center">
+  <img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd10c.png?raw=true" width="600" title="Your first run">
+</p>
 
 And here you have another sample code, this time limiting the values we get from a database table by using JPQL:
 
