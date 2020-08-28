@@ -19,7 +19,7 @@ This is an example:
 @MateuMDDApp(path = "")
 public class MySimpleApp extends SimpleMDDApplication {
 
-    @Action
+    @Action(order = 10)
     public String sayHello(String name) {
         return "Hello " + name + "!";
     }
@@ -36,7 +36,7 @@ If you want to let you users maintain any of your JPA entities you can tell Mate
 @MateuMDDApp(path = "")
 public class MySimpleApp extends SimpleMDDApplication {
 
-    @Action("Customers")
+    @Action(name = "Customers", order = 10)
     public Class openCrud() {
         return Customer.class;
     }
@@ -68,13 +68,13 @@ You can add submenus easily by creating a class with @Action annotated methods:
 
 public class SubMenu {
 
-    @Action
+    @Action(order = 10)
     public String option1() {
         return "Returned from option 1";
     }
 
 
-    @Action
+    @Action(order = 20)
     public String option2() {
         return "Returned from option 2";
     }
