@@ -109,6 +109,10 @@ You can do a lot more things with Mateu MDD, but here we are just opening your a
 
 It your application structure is more complex and you need submenus and things like this, please keep reading...
 
+### TODO
+
+Pensar un modo "sencillo" de añadir áreas, módulos y composición de aplicaciones.
+
 ## App structure
 
 An application can be quite huge, with lots of menus and submenus.
