@@ -1,4 +1,4 @@
-Mateu MDD is a light Model Driven Development (aka MDD) framework.
+Mateu MDD is a light Java Model Driven Development (aka MDD) framework.
 
 So, you define your data model using annotated java classes (tipically JPA entities, **though not only**) and Mateu-MDD inspects them to create on the fly a responsive web application to maintain your data.
 
