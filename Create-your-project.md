@@ -2,7 +2,7 @@
 
 Mateu MDD needs maven and java 11+.
 
-## SE, J2EE or Springboot
+## Java SE, J2EE or Springboot
 
 Completar!
 
