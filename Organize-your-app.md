@@ -33,22 +33,30 @@ If you want to let you users maintain any of your JPA entities you can tell Mate
 
 ```java
 
+@MateuMDDApp(path = "")
+public class MySimpleApp extends SimpleMDDApplication {
+
     @Action("Customers")
     public Class openCrud() {
         return Customer.class;
     }
 
+}
 ```
 
 And, if you want to protect your app, just overwrite the `isAuthenticationNeeded` method:
 
 ```java
 
+@MateuMDDApp(path = "")
+public class MySimpleApp extends SimpleMDDApplication {
+
     @Override
     public boolean isAuthenticationNeeded() {
         return true;
     }
 
+}
 ```
 
 
