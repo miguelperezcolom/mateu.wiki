@@ -88,6 +88,7 @@ And then use it from your application class:
 
 ```java
 
+@MateuMDDApp(path = "")
 public class SimpleApp extends SimpleMDDApplication {
 
     ...
