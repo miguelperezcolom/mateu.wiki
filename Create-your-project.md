@@ -4,7 +4,9 @@ Mateu MDD needs maven and java 11+.
 
 ## Java SE, J2EE or Springboot
 
-Completar!
+Mateu MDD can run in a Java SE, J2EE or SpringBoot application context.
+
+In the following chapters we will be reviewing the Java SE use case.
 
 ## Create you project (Java SE option)
 
