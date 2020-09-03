@@ -16,6 +16,7 @@ mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes \
 -DarchetypeVersion=0.1.3
 ```
 
+You will have to provide your project coordinates: group id, artifact id and version.
 
 ## The database
 
