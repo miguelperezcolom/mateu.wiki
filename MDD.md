@@ -198,6 +198,11 @@ public class SamplePPOJO implements PersistentPOJO {
 
 ```
 
+
+#### Use repositories instead of persistent pojos
+
+TODO: completar
+
 ### Create custom Vaadin components
 
 If none of the previous options is enough, you can also integrate your own Vaadin components inside a Mateu MDD application.
