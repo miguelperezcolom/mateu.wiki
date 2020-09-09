@@ -10,6 +10,8 @@ Mateu MDD applications generate just a war file.
 
 You only need a servlet container (jetty, tomcat, undertow, ...) to deploy it.
 
+TODO: añadir ejemplo de como ejecutar utilizando jetty-runner, o desde tomcat
+
 ## Deploying to Heroku
 
 Heroku is a great cloud platform for deploying your java applications.
