@@ -5,17 +5,13 @@ Please note that, in Mateu MDD SE archetypes, the default JPA provider is [Eclip
 One way to change the database is by providing java properties when running your app
 
 ```
-mvn jetty:run \
--Djavax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/yourdatabase
-...
+mvn jetty:run -Djavax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/yourdatabase
 ```
 
 Remember you can specify a properties file by issuing:
 
 ```
-mvn jetty:run \
--Dappconf=your_properties_file_path
-...
+mvn jetty:run -Dappconf=your_properties_file_path
 ```
 
 
