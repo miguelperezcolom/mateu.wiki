@@ -19,10 +19,6 @@ This is an example:
 @MateuMDDApp(path = "")
 public class MySimpleApp extends SimpleMDDApplication {
 
-    @Action(order = 10)
-    public String sayHello(String name) {
-        return "Hello " + name + "!";
-    }
 
 
 }
