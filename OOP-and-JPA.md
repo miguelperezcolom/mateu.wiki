@@ -4,39 +4,17 @@ Here follow some words about Object Oriented Programming (OOP) which I think tha
 
 In a classic databse based development you would create a database schema to reflect your data model.
 
-You would create the primary and foreign keys, and other constraints as needed.
+You would create the primary and foreign keys, and other constraints as needed. You would also create triggers that react to data changes, and create stored procedures to hold your logic and to get data graphs out of the database. You would also shard your database when you need to horizontally scale. On top of all this, you would create a UI layer to access your database.
 
-You would also create triggers that react to data changes, and create stored procedures to hold your logic and to get data graphs out of the database.
-
-You would also shard your database when you need to horizontally scale.
-
-On top of all this, you would create a UI layer to access your database.
-
-This approach is a very much good one and I have used it for many years. It is rock solid and very much clear.
-
-Anyway, there is a quite better approach with java.
+This approach is an excellent one and I have used it for many years. It is rock solid and very much clear. Anyway, there is a quite better approach with java.
 
 ## OOP
 
-With JPA you can move the weight of your application from your database to the java layer.
+With JPA you can move the weight of your application from your database to the java layer. You basically work with objects which can be persisted.
 
-You basically work with objects which can be persisted.
+This approach has several benefits. With java you can use OOP so you can benefit from inheritance and polymorphism. Your logic can be spread among your classes in a natural distribution, so you (should) find the code where you think it should be. Java is also a better language than PLSQL, and the Java ecosystem is extremely richer. Also, the wonderful java IDEs and tools help.
 
-This approach has several benefits.
-
-With java you can use OOP so you can benefit from inheritance and polymorphism.
-
-Your logic can be spread among your classes in a natural distribution, so you (should) find the code where you think it should be. 
-
-Java is also a better language than PLSQL, and the Java ecosystem is extremely richer.  
-
-Also, the wonderful java IDEs and tools help.
-
-If you need to develop a complicated logic, you will absolutely prefer to do it with java than with PLSQL.
-
-So, developing in Java is very much more productive than programming in PLSQL.
-
-Also performance is superior in java and, when you need to scale your app, it is easier to achieve it with java than with the database.
+If you need to develop a complicated logic, you will absolutely prefer to do it with java than with PLSQL. So, developing in Java is very much more productive than programming in PLSQL. Also performance is superior in java and, when you need to scale your app, it is easier to achieve it with java than with the database.
 
 Here comes an equivalence table:
 
