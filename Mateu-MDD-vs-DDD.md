@@ -1,4 +1,4 @@
-Here I will try to compare Domain Driven Development (aka DDD) to Mateu MDD development pattern.
+Here I will try to compare Domain Driven Design(aka DDD) to Mateu MDD development pattern.
 
 It's not about Mateu MDD as an application framework but about intrinsec Mateu MDD development approach.
 
