@@ -51,6 +51,7 @@ Here comes an equivalence table:
 | Stored procedures | Class methods |
 
 
+Please notice that there are some limitations on JPA callbacks (you can not update other entities, and you basically end by firing events for that purpose), which embrace you to use eventual consistency in your model.
 
 
 
