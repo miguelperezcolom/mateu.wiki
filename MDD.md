@@ -16,6 +16,24 @@ On the other side, a real application is not just maintaining entities with CRUD
 
 These are the common choices for exposing you model entities, from the easiest one to the finest grained one. 
 
+### Create your app
+
+This is the first step. The only thing you have to do is to create a class which extends `SimpleMDDApplication` and annotate it wit the `@MateuMDDApplication` annotation.
+
+```java
+
+...
+
+@MateuMDDApp(path = "")
+public class MyApp extends SimpleMDDApplication {
+
+
+}
+
+
+```
+
+
 ### Expose your JPA entities with CRUDs
 
 This is the simplest and most common action.
