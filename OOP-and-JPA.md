@@ -24,12 +24,12 @@ Here comes an equivalence table:
 | Tables | Entities (you should change your chip, though) |
 | Relations  | Collections and references  |
 | Constraints  | Bean validation api and JPA annotations |
-| Triggers | Override setters, entity listeners and callbacks |
+| Triggers | Override setters, entity listeners and callbacks :one: |
 | SQL | JPQL and native SQL |
 | Stored procedures | Class methods |
 
 
-Please notice that there are some limitations on JPA callbacks (you can not update other entities, and you basically end by firing events for that purpose), which embrace you to use eventual consistency in your model. It's not bad, but it is something you must be aware of.
+:one: Please notice that there are some limitations on JPA callbacks (you can not update other entities, and you basically end by firing events for that purpose), which embrace you to use eventual consistency in your model. It's not bad, but it is something you must be aware of.
 
 
 
