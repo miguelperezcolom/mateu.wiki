@@ -6,7 +6,9 @@ It's not about Mateu MDD as an application framework but about intrinsec Mateu M
 
 Domain Driven Development (aka DDD) basically tells you how to develop your project in order to make it easily migrable to a microservices architecture, thinking your app will need to be highly scalable.
 
-DDD defines decoupled bounded contexts, modules and aggregates and says you must communicate between them by using events, so it is later easily deployed to a microservices architecture.
+DDD defines decoupled bounded contexts (somehow like modules) and says you must communicate between them by using events, so it is later easily deployed to a microservices architecture. The definition of an ubiquitous language (both understood by business people and developers) is also encouraged.
+
+At its tactical side DDD is also about aggregates, entities and value objects.
 
 DDD components decoupling (even at infrastructure level) is also embraced supposing you are working in a big company where each bounded context is handled by its own team, so you would like them to be as independent as possible.
 
@@ -19,7 +21,7 @@ On the other hand Mateu MDD basis are:
 - your customer has a business problem and asks you for a solution
 - you model your customer's business case by using java classes
 - you make your model persistent because you want it to survive restarts
-- your expose your model by a backoffice (here the magic MDD helps) and publish endpoints to feed websites or whatever
+- your expose your model by a backoffice (here the magic of MDD helps) and publish endpoints to feed websites or whatever
 
 If your customer grows, you just need to deploy your app as many times as needed (l2 cache coordination is just a configuration issue, no code needs to be touched). If your customer is huge enough, you can always split your project accordingly.
 
