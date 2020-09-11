@@ -1,6 +1,8 @@
 Mateu MDD is a light Java Model Driven Development (aka MDD) framework.
 
-So, you define your data model using annotated java classes (tipically JPA entities, **though not only**) and Mateu-MDD inspects them to create on the fly a responsive web application to maintain your data.
+Model Driven Development means that your model is the core of your application, and the user interface (UI) is just an expossure of parts of your model. Somehow, the UI emanates from the model.
+
+So, you define your model using annotated java classes (tipically JPA entities, **though not only**) and Mateu-MDD inspects them to create on the fly a responsive web application to maintain your data.
 
 
 ![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mdd01.png?raw=true)
