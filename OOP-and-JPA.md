@@ -36,7 +36,7 @@ If you need to develop a complicated logic, you will absolutely prefer to do it 
 
 So, developing in Java is very much more productive than programming in PLSQL.
 
-Also performance is superior in java and, when you need to scale your app, it is easier to achive it with java than with the database.
+Also performance is superior in java and, when you need to scale your app, it is easier to achieve it with java than with the database.
 
 Here comes an equivalence table:
 
