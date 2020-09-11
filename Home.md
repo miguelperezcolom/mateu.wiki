@@ -12,7 +12,7 @@ Mateu MDD also provides tools to allow you to expose your model to your users by
 
 - creating UIs from any POJO
 - creating CRUDs from your JPA entities
-- creating list views (and reports) from any rpc call or JPQL query
+- creating list views (and reports) from any method, rpc call or JPQL query
 - expose your classes methods as menu options, or as actions inside list views and editors
 
 ### On top of Vaadin
