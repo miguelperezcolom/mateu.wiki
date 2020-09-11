@@ -32,6 +32,8 @@ javax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/mateu-mdd
 ###tmpurl=http://tmp
 ###tmpdir=/Users/miguel/tmpnginx
 appname=Your Mateu-MDD app
+welcome.message=Welcome to your new app
+welcome.info=Please contact admin@example.com for a login account
 
 defaultpuname=yourapp
 
