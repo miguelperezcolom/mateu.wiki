@@ -19,8 +19,6 @@ This is an example:
 @MateuMDDApp(path = "")
 public class MySimpleApp extends SimpleMDDApplication {
 
-
-
 }
 
 ```
