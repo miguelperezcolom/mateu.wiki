@@ -4,11 +4,11 @@ They say it's better one image than 1000 words.
 
 
 
-### Showcase
+### Full enterprise app
 
-To see it in action just go to [http://mdddemo.mateu.io/](http://mdddemo.mateu.io/).
+To see it in action just go to [https://demo.quotravel.eu/](https://demo.quotravel.eu/).
 
-It is a showcase which shows the main Mateu MDD usages.
+It is a real case app which shows the main Mateu MDD usages.
 
 ### Simple app
 
