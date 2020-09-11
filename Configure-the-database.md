@@ -1,4 +1,4 @@
-Mateu MDD uses JPA under the hood, so Mateu MDD supports any database supported by your JPA provider.
+Your recently created Mateu MDD application uses JPA under the hood, so your application supports any database supported by your JPA provider.
 
 Please note that, in Mateu MDD SE archetypes, the default JPA provider is [Eclipselink](http://www.eclipse.org/eclipselink/).
 
