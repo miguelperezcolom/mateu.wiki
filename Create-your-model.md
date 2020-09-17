@@ -9,7 +9,7 @@ You can create the model using JPA or POJOS.
 
 ## The model
 
-The model is the abstraction of a real business use case. In the model we expect to see:
+The model is the abstraction of a real business use case. In the model we expect to find:
 
 - entities
 - constraints
@@ -23,17 +23,17 @@ Inside our entities we will create attributes, which will hold real or calculate
 
 We will typically create a class for every actor involved in our business, and for everything which we need to keep record of. Typical examples of entities would be Customer, Provider, Order, Invoice, or User. Usually our entities will be persisted somehow in order to survive application restarts. 
 
-When designing our classes we will usually leverage inheritance and interfaces. It's plenty of techniques to design our model but, to resume, the point is that choosing the right entities is something which should take its time. 
+When designing our classes we will usually leverage both inheritance and interfaces. It's plenty of techniques to design our model but, to resume, the point is that choosing the right entities is something which should take its time and requires a good business knowledge. 
 
-In our entities (classes) we will declare some attributes. Typical attributes could be "name", "age", "issueDate" or "invoiceNumber". They could also hold references to other entities, and could hold single values or collections of values.
+In each of our entities (classes) we will declare some attributes. Typical attributes could be "name", "age", "issueDate" or "invoiceNumber". They could also hold references to other entities, and could hold single values or collections of values.
 
-We should try not to hold the same information in different attributes (normalized model) though, sometimes, we will demormalize our model for efficiency and performance shake. A typical example of denormalization are calculated attributes, like the total of an invoice which should be equal to the sum of all of the invoice lines amounts. We could create a method to calculate the total for that invoice, or we can set a calculated attribute where we would save the total amount of that invoice without needing to go through all of the lines of the invoice.
+We should try not to hold the same information in different attributes (aka normalized model) though, sometimes, we will demormalize our model for efficiency and performance shake. A typical example of denormalization are calculated attributes, like the total of an invoice which should be equal to the sum of all of the invoice lines amounts. We could create a method to calculate the total for that invoice, or we can set a calculated attribute (hence the denormalization) where we would save the total amount of that invoice without needing to go through all of the lines of the invoice.
 
 ### Constraints
 
 To guarantee our model consistency we will usually set some constraints on our model. Typical examples of constraints could be "the name can not be empty", "age must be a positive number", "email address should be like xxxx@yyyy.zzz", "invoice total should be equal to the sum of all of the invoices lines".
 
-Please notice that constraints rules could be entity scoped or application (across multiple entities) scoped. While entity scope constraints are easily implemented (usually by adding some annotations to our class attributes), application scope constraints can be delegated to a kind of monitoring service which periodically checks those constraints and fire an alarm in case they are violated.  
+Please notice that constraints rules can be entity scoped or application (across multiple entities) scoped. While entity scope constraints are easily implemented (usually by adding some annotations to our class attributes), application scope constraints can be delegated to a kind of monitoring service which periodically checks those constraints and fire an alarm in case they are violated.  
 
 We should be aware that we could accept eventual consistency for our model. This means that we expect that, while it can happen that sometimes the model is not consistent, at some point the model will be. An example of eventual consistency could be the balance attribute of our Customer entities, which should hold the sum of all of the unpaid invoices of the customer. We could decide that, for performance shake, we will update the balance reacting to an event which is fired every time we create or update an invoice in such a way that, for some seconds or minutes, the customer balance could not be correct. Obviously while this eventual consistency could be acceptable for companies like a travel agency, it would surely be inadmissible for a bank.       
 
@@ -65,9 +65,36 @@ For big models we will usually split it vertically (in layers) and/or horizontal
 When splitting our logic in layers any layer can only see the layers below while it can not access the layers above. The most related to the server hardware are at the bottom while the nearest to the user interface at at the top. I think the most accepted layer structure today is the one stated by the hexagonal architecture, which adds to the traditional layer design  (with a domain layer at the bottom, an application logic layer on top of it, and an application layer on top of all) the concept of injection  dependency (the ports and adapters pattern) of infrastructure (like database access, messaging queue or servlet container) components.
 
  
-When splitting our model horizontally (the business scope is big enough) we would divide our business model in pieces, so each of them is easier to handle (remember the divide and conquer principle). So, after some analysis we would decide to create independent pieces of our model (boundaries). Typical example boundaries could be "financial", "delivery", or "customer relationship management". As they should be independent, we will usually create a common boundary that will be shared among all of them for the common parts of our model (like the public domain events which would allow for inter boundary communication). 
+When splitting our model horizontally (if the business scope is big enough) we would divide our business model in pieces, so each of them is easier to handle (remember the divide and conquer principle). So, after some analysis we would decide to create independent pieces of our model (boundaries). Typical example boundaries could be "financial", "delivery", or "customer relationship management". As they should be independent, we will usually create a common boundary that will be shared among all of them for the common parts of our model (like the public domain events which would allow for inter boundary communication). 
 
 ## Definition of our model using java
+
+Now that we have a clear idea of what our model is, it is time to materialize it. As we are java developers the most natural way for defining our model is by writing java code. 
+
+We can create UML diagrams to generate our java classes as much as we can easily create UML diagrams from our classes, but the point is that it is more straightforward to directly define our model writing java code.
+
+
+Once we have a clear picture of our entities, the first thing that we will do is write one java class for each of our model entities and annotate it as entity.
+
+> Ok. If you are practising TDD you will first write your tests, but at the moment we will leave test for later.
+
+One typical entity could be as follows:
+
+```java
+
+@MateuMDDEntity
+public class Person {
+
+    private String name;
+    
+    private int age;
+
+}
+
+```
+
+> The `@MateuMDDEntity` annotation allows us to remove some bolierplate code (getters, setters, adds a default id attribute and adds the JPA @Entity annotation).
+
 
 proteger nuestro modelo!
 
