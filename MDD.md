@@ -18,7 +18,7 @@ These are the common choices for exposing you model entities, from the easiest o
 
 ### Create your app
 
-This is the first step. The only thing you have to do is to create a class which extends `SimpleMDDApplication` and annotate it wit the `@MateuMDDApplication` annotation.
+This is the first step. The only thing you have to do is to create a class which extends `MateuUI` and annotate it wit the `@MateuMDDUI` annotation.
 
 ```java
 
