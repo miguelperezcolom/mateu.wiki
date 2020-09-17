@@ -7,6 +7,7 @@
   - [MDD](MDD)
   - [Create your model](Create-your-model)
   - [Create and UI](Create-an-UI)
+  - [Model-UI mapping](Model-UI-mapping)
   - [Views](Views)
   - [Wizards](Wizards)
   - [Parameter injection](Parameter-injection)
