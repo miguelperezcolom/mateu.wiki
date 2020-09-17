@@ -1,7 +1,7 @@
 As we pointed out in the previous chapter, for creating a mateu-mdd application you basically have 2 tasks:
 
 1. create a model
-1. define your app structure and menus
+1. define your UI
 
 This chapter focuses on the second point.
 
@@ -104,7 +104,9 @@ You can do a lot more things with Mateu MDD, but here we are just opening your a
 It your application structure is more complex and you need submenus and things like this, please keep reading...
 
 
+## Divide your UI in areas
 
+TODO: acabar
 
 
 ***
