@@ -6,7 +6,7 @@
   - [Configure the database](Configure-the-database)
   - [MDD](MDD)
   - [Create your model](Create-your-model)
-  - [Organize your app](Organize-your-app)
+  - [Create and UI](Create-an-UI)
   - [Views](Views)
   - [Wizards](Wizards)
   - [Parameter injection](Parameter-injection)
