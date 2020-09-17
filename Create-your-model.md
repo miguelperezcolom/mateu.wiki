@@ -69,9 +69,15 @@ When splitting our model horizontally (the business scope is big enough) we woul
 
 ## Definition of our model using java
 
+proteger nuestro modelo!
+
 ### JPA
 
+ojo: mientras que los casos más simples son sencillos de entender y de implementar, el dominio de la persistencia necesita una dedicación mínima y no es trivial ni inmediato
+
 ### DDD
+
+como lo hacemos para aprovechar las ventajas de JPA a la vez que beneficiarnos de las ventajas de DDD (protección, deasacoplamiento, estandarización).
 
 ### Tests
 
