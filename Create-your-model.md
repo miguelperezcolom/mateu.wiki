@@ -95,7 +95,22 @@ public class Person {
 
 > The `@MateuMDDEntity` annotation allows us to remove some bolierplate code (getters, setters, adds a default id attribute and adds the JPA @Entity annotation). For a full description see [Lombok extension](Lombok-extension)
 
-// ejemplo campo calculado: fecha de nacimiento y edad
+### Inheritance
+
+Now we will see an inheritance use case. Let's say we decide that we have a Teacher entity which extends our Person entity, so our Teacher entity inherits all of the attributes (and methods) of the Person entity ("name" and "birhDate"). In java code it would be something like this:
+
+```java
+
+@MateuMDDEntity
+public class Teacher extends Person {
+
+    int experience;
+
+}
+
+```
+
+### Calculated fields
 
 Now we wil see how a calculated field could look like. For demostration shake we will add an age property to our Person entity, so it should return how old is the person from it's birth date.
 
@@ -168,19 +183,6 @@ public class Person {
 }
 
 ```
-
-Now we will see an inheritance use case. Let's say we decide that we have a Teacher entity which extends our Person entity. In java code it would be something like this:
-
-```java
-
-@MateuMDDEntity
-public class Teacher extends Person {
-
-}
-
-```
-
-So our Teacher entity inherits all of the attributes (and methods) of the Person entity ("name" and "birhDate").
 
 
 // ejemplo evento: en la parte de lógica
