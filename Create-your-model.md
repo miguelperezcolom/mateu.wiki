@@ -184,6 +184,9 @@ public class Person {
 
 ```
 
+### Constraints
+
+
 
 // ejemplo evento: en la parte de lógica
 
