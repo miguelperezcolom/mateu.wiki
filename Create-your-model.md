@@ -55,11 +55,16 @@ Our model logic can be contained in an entity method when the logic is clearly r
 
 ### Tests
 
+Tests are a must have in any model. Tests perform some logic on a dataset and check the result is as expected. 
 
+They all should be run before each deployment, so we can be sure that we are not introducing regressions on our application code. If you are practicing Test Driven Development (TDD) or Behavior Driven Development (BDD) you would use them to drive your coding, so you will be supposed to have finished your work as soon as all tests pass.
+    
  
 ### Model structure
 
+en capas
 
+en perímetros
 
 ## Definition of our model using java
 
@@ -67,5 +72,7 @@ Our model logic can be contained in an entity method when the logic is clearly r
 
 ### DDD
 
+### Tests
 
+Unit tests y e2e tests
 
