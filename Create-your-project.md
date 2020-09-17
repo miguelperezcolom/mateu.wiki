@@ -13,9 +13,7 @@ In the following chapters we will be reviewing the Java SE use case.
 To create your mateu mdd project you just have to use the provided archetype:
 
 ```
-mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes \
--DarchetypeArtifactId=mdd-archetype-se \
--DarchetypeVersion=0.1.3
+mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes -DarchetypeArtifactId=mdd-archetype-se -DarchetypeVersion=0.1.3
 ```
 
 You will have to provide your project coordinates: group id, artifact id and version.
