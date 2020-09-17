@@ -12,6 +12,7 @@
   - [Wizards](Wizards)
   - [Parameter injection](Parameter-injection)
   - [Dynamic UI](Dynamic-UI)
+  - [UX and IA](UX-and-IA)
   - [Styling](Styling)
   - [Custom Vaadin components](Custom-Vaadin-components)
   - [Publish Rest endpoints](Publish-Rest-endpoints)
