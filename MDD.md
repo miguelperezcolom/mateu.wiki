@@ -230,10 +230,13 @@ In order to open you Vaadin component you can return it from any method annotate
 
 ```java
 
+@MateuMDDUI(path = "")
+public class MyUI extends MateuUI {
+
     @Action
-    public Component openCustomVaadinComponent() {
-        return new CustomComponent();
-    } 
+    public CustomComponent openCustomVaadinComponent;
+
+}
 
 ```
 
@@ -250,8 +253,8 @@ If you want to expose any method in the application menu, you would simply add a
 
 ```java
 
-@MateuMDDApp(path = "")
-public class MyApp extends SimpleMDDApplication {
+@MateuMDDUI(path = "")
+public class MyUI extends MateuUI {
 
     @Action(value = "Say hello", order = 1)
     public String hello(String name) {
