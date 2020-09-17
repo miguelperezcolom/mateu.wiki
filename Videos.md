@@ -18,6 +18,7 @@ Planned training videos (they will become links as they are published):
   - queries
   - triggers
   - transactions
+  - cross-entity logic
   - persistence units composition
   - states
   - performance
