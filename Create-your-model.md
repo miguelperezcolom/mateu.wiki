@@ -85,15 +85,105 @@ One typical entity could be as follows:
 @MateuMDDEntity
 public class Person {
 
-    private String name;
+    String name;
     
-    private int age;
+    LocalDate birthDate;
 
 }
 
 ```
 
-> The `@MateuMDDEntity` annotation allows us to remove some bolierplate code (getters, setters, adds a default id attribute and adds the JPA @Entity annotation).
+> The `@MateuMDDEntity` annotation allows us to remove some bolierplate code (getters, setters, adds a default id attribute and adds the JPA @Entity annotation). For a full description see [Lombok extension](Lombok-extension)
+
+// ejemplo campo calculado: fecha de nacimiento y edad
+
+Now we wil see how a calculated field could look like. For demostration shake we will add an age property to our Person entity, so it should return how old is the person from it's birth date.
+
+The normalized version (no repeated information) would be like this:
+
+```java
+
+@MateuMDDEntity
+public class Person {
+
+    String name;
+    
+    LocalDate birthDate;
+
+    // calculated field
+    public int getAge() {
+        return (int) birthDate, LocalDate.now());
+    }
+
+}
+
+```
+
+While the denormalized version would be like this:
+
+```java
+
+@MateuMDDEntity
+public class Person {
+
+    String name;
+    
+    LocalDate birthDate;
+
+    // calculated (and persistent) field
+    int age;
+
+    
+    public void setBirthDate(LocalDate birthDate) {
+        this.birthDate = birthDate;
+        // age is calculated and updated each time we update the birth date value
+        age = (int) birthDate, LocalDate.now());
+    }
+
+}
+
+```
+
+Or this:
+
+```java
+
+@MateuMDDEntity
+public class Person {
+
+    String name;
+    
+    LocalDate birthDate;
+
+    // calculated (and persistent) field
+    int age;
+
+    
+    @PrePersist@PreUpdate
+    public void pre() {
+        // age is calculated at the moment of saving the entity
+        age = (int) birthDate, LocalDate.now());
+    }
+
+}
+
+```
+
+Now we will see an inheritance use case. Let's say we decide that we have a Teacher entity which extends our Person entity. In java code it would be something like this:
+
+```java
+
+@MateuMDDEntity
+public class Teacher extends Person {
+
+}
+
+```
+
+So our Teacher entity inherits all of the attributes (and methods) of the Person entity ("name" and "birhDate").
+
+
+// ejemplo evento: en la parte de lógica
 
 
 proteger nuestro modelo!
