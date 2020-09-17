@@ -16,6 +16,7 @@ In the model we expect to see:
 - entities
 - constraints
 - logic
+- unit and e2e tests
 
 
 Inside our entities we will create attributes, which will hold real or calculated values. Our constraints will set the rules for our model consistency, and the logic of our model should reflect the business rules.
@@ -43,5 +44,16 @@ We should be aware that we could accept eventual consistency for our model. This
 
 ### Logic
 
+The logic of our model should reflect our real business rules. Typical examples of our model logic could be "each time an invoice is issued send an email to the customer with the invoice pdf attached", "the 1st day of each month issue invoices to customers for all pending orders" or "to create an invoice, look for all the pending orders of the customer and create an invoice line for each order line, and then change the state of the order to INVOICED". 
 
+The business logic can be fired by:
+
+- an user action
+- a timer according to some schedule
+- in response to a business event
+- in response to an application lifecycle event (whenever the application starts or stops)
+
+Our model logic can be contained in an entity method when the logic is clearly related to that entity, or we could create a class to hold the logic when it is not clearly owned by any entity or for code organization shake.
  
+### Model structure
+
