@@ -24,11 +24,11 @@ This is the first step. The only thing you have to do is to create a class which
 
 ...
 
-@MateuMDDApp(path = "")
-public class MyApp extends SimpleMDDApplication {
-
+@MateuMDDUI(path = "")
+public class MyUI extends MateuUI {
 
 }
+
 
 
 ```
@@ -44,15 +44,14 @@ You just need to add a menu option to open a complete CRUD for your JPA entities
 
 ...
 
-@MateuMDDApp(path = "")
-public class MyApp extends SimpleMDDApplication {
+@MateuMDDUI(path = "")
+public class MyUI extends MateuUI {
 
     @Action
-    public Class customers() {
-       return Customer.class
-    }
+    public Class customers = Customer.class;
 
 }
+
 
 
 ```
