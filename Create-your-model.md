@@ -27,7 +27,7 @@ When designing our classes we will usually leverage inheritance and interfaces. 
 
 In our entities (classes) we will declare some attributes. Typical attributes could be "name", "age", "issueDate" or "invoiceNumber". They could also hold references to other entities, and could hold single values or collections of values.
 
-We should try not no hold the same information in different attributes (normalized model) though, sometimes, we will demormalize our model for efficiency and performance shake. A typical example of denormalization are calculated attributes, like the total of an invoice which should be equal to the sum of all of the invoice lines amounts. We could create a method to calculate the total for that invoice, or we can set a calculated attribute where we would save the total amount of that invoice without needing to go through all of the lines of the invoice.
+We should try not to hold the same information in different attributes (normalized model) though, sometimes, we will demormalize our model for efficiency and performance shake. A typical example of denormalization are calculated attributes, like the total of an invoice which should be equal to the sum of all of the invoice lines amounts. We could create a method to calculate the total for that invoice, or we can set a calculated attribute where we would save the total amount of that invoice without needing to go through all of the lines of the invoice.
 
 ### Constraints
 
