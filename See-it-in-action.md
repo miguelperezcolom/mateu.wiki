@@ -1,6 +1,6 @@
 They say it's better one image than 1000 words.
 
-![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/arquetipo1.png?raw=true)
+![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateumdd.gif?raw=true)
 
 
 
