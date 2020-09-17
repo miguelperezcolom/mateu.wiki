@@ -60,9 +60,12 @@ They all should be run before each deployment, so we can be sure that we are not
  
 ### Model structure
 
-en capas
+For big models we will usually split it vertically (in layers) and/or horizontally (in boundaries). 
 
-en perímetros
+When splitting our logic in layers the layer can only see the layers below while it can not access the layers above. The most related to the server hardware are at the bottom while the nearest to the user interface at at the top. I think the most accepted layer structure today is the one stated by the hexagonal architecture, which adds to the traditional layer design  (with a domain layer at the bottom, an application logic layer on top of it, and an application layer on top of all) the concept of injection  dependency (the ports and adapters pattern) of infrastructure (like database access, messaging queue or servlet container) components.
+
+ 
+
 
 ## Definition of our model using java
 
