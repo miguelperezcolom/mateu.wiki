@@ -9,9 +9,7 @@ You can create the model using JPA or POJOS.
 
 ## The model
 
-The model is the abstraction of a real business use case. 
-
-In the model we expect to see:
+The model is the abstraction of a real business use case. In the model we expect to see:
 
 - entities
 - constraints
