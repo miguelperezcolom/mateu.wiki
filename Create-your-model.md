@@ -75,9 +75,15 @@ proteger nuestro modelo!
 
 ojo: mientras que los casos más simples son sencillos de entender y de implementar, el dominio de la persistencia necesita una dedicación mínima y no es trivial ni inmediato
 
+anotaciones validación, o comandos programados
+
 ### DDD
 
 como lo hacemos para aprovechar las ventajas de JPA a la vez que beneficiarnos de las ventajas de DDD (protección, deasacoplamiento, estandarización).
+
+### Events
+
+### Commands
 
 ### Tests
 
