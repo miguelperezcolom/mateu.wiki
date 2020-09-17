@@ -61,11 +61,11 @@ Our model logic can be contained in an entity method when the logic is clearly r
 
 
 
-### Definition of our model using java
+## Definition of our model using java
 
-#### JPA
+### JPA
 
-#### DDD
+### DDD
 
 
 
