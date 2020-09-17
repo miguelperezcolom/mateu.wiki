@@ -10,7 +10,7 @@ In the following chapters we will be reviewing the Java SE use case.
 
 ## Create you project (Java SE option)
 
-To create your mateu mdd project you just have to use the provided archetype, e.g. by issuing the following command:
+To create your mateu mdd project you just have to use the provided archetype, e.g. by issuing the following command (just copy and paste it in  your terminal o command shell):
 
 **mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes -DarchetypeArtifactId=mdd-archetype-se -DarchetypeVersion=0.1.3**
 
