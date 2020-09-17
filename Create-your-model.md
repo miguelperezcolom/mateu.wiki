@@ -52,6 +52,10 @@ The business logic can be fired by:
 - in response to an application lifecycle event (whenever the application starts or stops)
 
 Our model logic can be contained in an entity method when the logic is clearly related to that entity, or we could create a class to hold the logic when it is not clearly owned by any entity or for code organization shake.
+
+### Tests
+
+
  
 ### Model structure
 
