@@ -1,7 +1,7 @@
 As we pointed out in the previous chapter, for creating a mateu-mdd application you basically have 2 tasks:
 
 1. create a model
-1. define your UI
+1. create an UI
 
 This chapter focuses on the second point.
 
