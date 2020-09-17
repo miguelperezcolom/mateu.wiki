@@ -21,8 +21,6 @@ In the model we expect to see:
 
 Inside our entities we will create attributes, which will hold real or calculated values. Our constraints will set the rules for our model consistency, and the logic of our model should reflect the business rules.
 
-In the following we will check how all of this is translated to java.
-
 ### Entities
 
 We will typically create a class for every actor involved in our business, and for everything which we need to keep record of. Typical examples of entities would be Customer, Provider, Order, Invoice, or User. Usually our entities will be persisted somehow in order to survive application restarts. 
@@ -56,4 +54,14 @@ The business logic can be fired by:
 Our model logic can be contained in an entity method when the logic is clearly related to that entity, or we could create a class to hold the logic when it is not clearly owned by any entity or for code organization shake.
  
 ### Model structure
+
+
+
+### Definition of our model using java
+
+#### JPA
+
+#### DDD
+
+
 
