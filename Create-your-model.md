@@ -37,6 +37,7 @@ Please notice that constraints rules can be entity scoped or application (across
 
 We should be aware that we could accept eventual consistency for our model. This means that we expect that, while it can happen that sometimes the model is not consistent, at some point the model will be. An example of eventual consistency could be the balance attribute of our Customer entities, which should hold the sum of all of the unpaid invoices of the customer. We could decide that, for performance shake, we will update the balance reacting to an event which is fired every time we create or update an invoice in such a way that, for some seconds or minutes, the customer balance could not be correct. Obviously while this eventual consistency could be acceptable for companies like a travel agency, it would surely be inadmissible for a bank.
 
+Besides establishing constraints, one of the best ways to protect our model consistency is by practising a defensive coding. This means enforcing the use of immutables and constraint the creation, update and deletion of entities through builders. This way we can control our entities lifecycle and prevent model inconsistencies.  
 
 ### Logic
 
@@ -301,9 +302,34 @@ public class Person {
 
 For application scoped constraints you should put your validation logic somewhere and run it periodically. If something goes wrong then you could send an email, record a log entry, or whatever. Somewhere below we will see how to schedule tasks so they are automatically run at any pace. 
 
-### Protection
+Now we will focus on protecting our model consistency by practising defensive coding. In practise this means making our classes immutable and create builders to control our entities lifecycle, so our entities can only be created, updated or deleted through our builders. Among other things, we could use defensive coding to force that bidirectional references are updated at both sides. Let's see all this with an example:
 
-immutables, builders, removers, referencias bidireccionales
+```java
+
+@MateuMDDEntity
+public class Person {
+
+    @NotEmpty
+    private String name;
+
+    @OneToMany(mappedBy = "owner")
+    private Set<Pet> pets;
+
+}
+
+@MateuMDDEntity
+public class Pet {
+
+    @NotEmpty
+    private String name;
+
+    @ManyToOne
+    private Person owner;
+
+}
+
+
+```
 
 ### Logic
 
