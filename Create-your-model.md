@@ -298,7 +298,7 @@ public class Person {
 
 ```
 
-@PrePersist, @PreUpdate and @PreRemove annotated methods will be run at commit time, so we can validate that we are not sending invalid data to the database. In case the validation fails, a rollback will be run for the whole transaction.
+@PrePersist, @PreUpdate and @PreRemove annotated methods will be run at commit time, so we can validate that we are not sending invalid data to the database. In case the validation fails, a rollback will be run for the whole transaction. Please be aware that you could also use JPA's entity listeners if you want to put this logic out of the entity, for cleaner code shake.
 
 For application scoped constraints you should put your validation logic somewhere and run it periodically. If something goes wrong then you could send an email, record a log entry, or whatever. Somewhere below we will see how to schedule tasks so they are automatically run at any pace. 
 
@@ -351,6 +351,8 @@ anotaciones validación, o comandos programados
 como lo hacemos para aprovechar las ventajas de JPA a la vez que beneficiarnos de las ventajas de DDD (protección, deasacoplamiento, estandarización).
 
 ### Events
+
+entitylisteners
 
 ### Commands
 
