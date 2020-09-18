@@ -302,7 +302,7 @@ public class Person {
 
 For application scoped constraints you should put your validation logic somewhere and run it periodically. If something goes wrong then you could send an email, record a log entry, or whatever. Somewhere below we will see how to schedule tasks so they are automatically run at any pace. 
 
-Now we will focus on protecting our model consistency by practising defensive coding. In practise this means making our classes immutable and create builders to control our entities lifecycle, so our entities can only be created, updated or deleted through our builders. Among other things, we could use defensive coding to force that bidirectional references are updated at both sides. Let's see all this with an example:
+Now we will focus on protecting our model consistency by embracing immutables. In practise this means making our classes immutable and create builders to control our entities lifecycle, so our entities can only be created, updated or deleted through our builders. Among other things, we could use builders to force that bidirectional references are updated at both sides. Let's see all this with an example:
 
 ```java
 
