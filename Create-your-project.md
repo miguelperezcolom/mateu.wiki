@@ -46,7 +46,7 @@ For deploying your app and make it publicly visible please take a look at [this 
 
 Your recently created Mateu MDD application uses JPA under the hood, so your application supports any database supported by your JPA provider. Please note that, in Mateu MDD SE archetypes, the default JPA provider is [Eclipselink](http://www.eclipse.org/eclipselink/).
 
-The default SE archetype generates a project which uses a H2 file persisted database. It will create the files with the format of  `~/<you-group-id>-<your-artifact-id>.*`. Anyway, you can change the database as explained [here](Configure-the-database)
+The default SE archetype generates a project which uses a H2 file persisted database. It will create the files with the format of  `~/<you-group-id>-<your-artifact-id>.*`. Anyway, you can change the database to your preferred one.
 
 One way to change the database is by providing java properties when running your app
 
