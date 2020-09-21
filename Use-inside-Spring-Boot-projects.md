@@ -16,7 +16,7 @@ Obviously you need a valid spring boot project, with Web enabled. If not, you sh
 
 ## Step 3: Add io.mateu.mdd.springboot to your components scan
 
-Just add the `scanBasePackages`attribute for the `@SpringBootApplication` annotation, like below:
+Just add the `scanBasePackages`attribute for the `@SpringBootApplication` annotation, with your base package and `io.mateu.mdd.springboot`, like below:
 
 ```java
 package com.example.demo;
