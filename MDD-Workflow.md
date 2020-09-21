@@ -38,10 +38,7 @@ public class MyUI extends MateuUI {
 
 }
 
-
-
 ```
-
 
 The attribute `customers` above will add a menu option to your menu so the user can open a CRUD for:
 
@@ -49,6 +46,10 @@ The attribute `customers` above will add a menu option to your menu so the user 
 - add new customers
 - delete existing customers
 - and call any business logic inside any of your Customer class methods you expose simply by annotating them with the @Action annotation.  
+
+It will look something like this:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/customers.png?raw=true" width="600"/></p>
 
 
 ### Annotate your JPA entities
