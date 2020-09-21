@@ -6,7 +6,7 @@
   - [Use inside Spring Boot projects](Use-inside-Spring-Boot-projects)
   - [Use inside J2ee projects](Use-inside-J2ee-projects)
   - [Configure the database](Configure-the-database)
-  - [MDD](MDD)
+  - [MDD Workflow](MDD-Workflow)
   - [Create your model](Create-your-model)
   - [Create an UI](Create-an-UI)
   - [Model-UI mapping](Model-UI-mapping)
