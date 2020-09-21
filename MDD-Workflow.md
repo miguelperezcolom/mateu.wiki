@@ -204,9 +204,6 @@ public class SamplePPOJO implements PersistentPOJO {
 ```
 
 
-#### Use repositories instead of persistent pojos
-
-TODO: completar
 
 ### Create custom Vaadin components
 
