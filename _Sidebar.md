@@ -5,7 +5,7 @@
   - [Prerequisites](Prerequisites)
   - [Create your project](Create-your-project)
   - [Use in **Spring Boot**](Use-inside-Spring-Boot-projects)
-  - [Use in web and **J2EE**](Use-inside-J2EE-projects)
+  - [Use in **J2EE**](Use-inside-J2EE-projects)
   - [MDD Workflow](MDD-Workflow)
   - [Create your model](Create-your-model)
   - [Create an UI](Create-an-UI)
