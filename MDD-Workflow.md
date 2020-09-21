@@ -1,6 +1,6 @@
 ## Typical Mateu MDD workflow
 
-You would typically have chosen to follow whatever layers architecture for your project, but here I am not going to talk about layers. In this chapter we are going to look at the concrete things you can do with Mateu MDD, but it's up to you if you keep them in isolated layers or not (e.g. by directly exposing your JPA entities or by always creating a persistent POJO for any JPA entity you want to expose).
+You would typically have chosen to follow whatever layers architecture for your project, but here I am not going to talk about layers. In this chapter we are going to look at the concrete things you can do with Mateu MDD, but it's up to you if you keep them in isolated layers or not (e.g. by allowing direct expossure of your JPA entities, or by forcing the creation of a persistent POJO for any JPA entity you want to expose).
 
 These are the common choices for exposing you model entities, from the straightest one to most customized one. 
 
