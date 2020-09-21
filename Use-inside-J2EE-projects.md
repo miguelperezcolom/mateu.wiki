@@ -15,6 +15,16 @@ Obviously you need a valid java web project.
 
 ## Step 3: Ensure it uses the servlet 3+ specification
 
+In case you have a `web.xml` file:
+
+```xml
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+</web-app>
+```
 
 ## Step 4: Create your Mateu UIs like always
 
