@@ -31,7 +31,7 @@
 - [Use from Vaadin](Use-from-Vaadin)
 - [OOP and JPA](OOP-and-JPA)
 - [Mateu MDD vs DDD](Mateu-MDD-vs-DDD)
-- [Easy database queries with Jinq](Easy-database-queries-with-Jinq)
+- [Easy queries with Jinq](Easy-database-queries-with-Jinq)
 - [Good practices](Good-practices)
 - [Mateu MDD at SonarQube](Sonar)
 - [Other MDD frameworks](Other-MDD-frameworks)
