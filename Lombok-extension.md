@@ -76,8 +76,9 @@ So, I actually need to extend lombok :(
 No. I am currently thinking about creating my own DSL, so you can write something like
 
 ```java
-entity Tarea
-    name = "Tarea creada " + LocalDateTime.now();
+entity Person
+    name = "Mateu"
+    age int
 
 ```
 
