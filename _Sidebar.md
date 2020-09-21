@@ -5,7 +5,7 @@
   - [Prerequisites](Prerequisites)
   - [Create your project](Create-your-project)
   - [Use inside Spring Boot projects](Use-inside-Spring-Boot-projects)
-  - [Use inside J2ee projects](Use-inside-J2ee-projects)
+  - [Use inside J2EE projects](Use-inside-J2EE-projects)
   - [MDD Workflow](MDD-Workflow)
   - [Create your model](Create-your-model)
   - [Create an UI](Create-an-UI)
