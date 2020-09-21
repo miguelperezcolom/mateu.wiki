@@ -20,7 +20,7 @@
   - [Enable GraphQL](Enable-GraphQL)
   - [Authentication](Authentication)
   - [I18n](I18n)
-  - [Project inheritance and composition](Project-inheritance-and-composition)
+  - [Project composition](Project-inheritance-and-composition)
   - [Deploy your app](Deploy-your-app)
   - [Scale your app](Scale-your-app)
 - [Supported annotations list](Supported-annotations-list)
