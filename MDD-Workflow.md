@@ -230,7 +230,7 @@ public class MyUI extends MateuUI {
 
 ## Expose your methods
 
-Remember you can also expose your classes methods. 
+Remember you can also expose your java methods. 
 
 By default any of your entity methods which are annotated with `@Action` will be exposed as a button in the actions bar (inside the list view if it is a static method, or in the editor view if the method is not static).
 
