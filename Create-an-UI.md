@@ -16,8 +16,8 @@ This is an example:
 
 ```java
 
-@MateuMDDApp(path = "")
-public class MySimpleApp extends SimpleMDDApplication {
+@MateuMDDUI(path = "")
+public class MySimpleApp extends MateuUI {
 
 }
 
@@ -27,13 +27,11 @@ If you want to let you users maintain any of your JPA entities you can tell Mate
 
 ```java
 
-@MateuMDDApp(path = "")
-public class MySimpleApp extends SimpleMDDApplication {
+@MateuMDDUI(path = "")
+public class MySimpleApp extends MateuUI {
 
-    @Action(name = "Customers", order = 10)
-    public Class openCrud() {
-        return Customer.class;
-    }
+    @Action
+    Class customers = Customer.class;
 
 }
 ```
@@ -42,8 +40,8 @@ And, if you want to protect your app, just overwrite the `isAuthenticationNeeded
 
 ```java
 
-@MateuMDDApp(path = "")
-public class MySimpleApp extends SimpleMDDApplication {
+@MateuMDDUI(path = "")
+public class MySimpleApp extends MateuUI {
 
     @Override
     public boolean isAuthenticationNeeded() {
@@ -62,14 +60,12 @@ You can add submenus easily by creating a class with @Action annotated methods:
 
 public class SubMenu {
 
-    @Action(order = 10)
-    public String option1() {
-        return "Returned from option 1";
-    }
+    @Action
+    String option1 = "Returned from option 1";
 
 
-    @Action(order = 20)
-    public String option2() {
+    @Action
+    String option2() {
         return "Returned from option 2";
     }
 
@@ -82,15 +78,13 @@ And then use it from your application class:
 
 ```java
 
-@MateuMDDApp(path = "")
-public class SimpleApp extends SimpleMDDApplication {
+@MateuMDDUI(path = "")
+public class MySimpleApp extends MateuUI {
 
     ...
 
-    @SubApp(order = 3)
-    public SubMenu aSubMenu() {
-        return new SubMenu();
-    }
+    @SubApp
+    SubMenu aSubMenu = new SubMenu();
 
     ...
 
