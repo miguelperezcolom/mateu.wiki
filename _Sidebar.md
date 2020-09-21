@@ -26,7 +26,7 @@
 - [UX and IA](UX-and-IA)
 - [Lombok extension](Lombok-extension)
 - [OOP and JPA](OOP-and-JPA)
-- [Mateu MDD vs DDD](Mateu-MDD-vs-DDD)
+- [Mateu MDD and DDD](Mateu-MDD-vs-DDD)
 - [Easy queries with Jinq](Easy-database-queries-with-Jinq)
 - [Publish Rest endpoints](Publish-Rest-endpoints)
 - [Enable GraphQL](Enable-GraphQL)
