@@ -15,7 +15,7 @@
   - [Parameter injection](Parameter-injection)
   - [Dynamic UI](Dynamic-UI)
   - [Styling](Styling)
-  - [Custom Vaadin components](Custom-Vaadin-components)
+  - [Customize with **Vaadin**](Custom-Vaadin-components)
   - [Publish Rest endpoints](Publish-Rest-endpoints)
   - [Enable GraphQL](Enable-GraphQL)
   - [Authentication](Authentication)
