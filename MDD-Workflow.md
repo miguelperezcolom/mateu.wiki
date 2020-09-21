@@ -1,8 +1,10 @@
 ## Typical Mateu MDD workflow
 
-These are the common choices for exposing you model entities, from the easiest one to the finest grained one. 
+You would typically have chosen to follow whatever layers architecture for your project, but here I am not going to talk about layers. In this chapter we are going to look at the concrete things you can do with Mateu MDD, but it's up to you if you keep them in isolated layers or not.
 
-### Create your app
+These are the common choices for exposing you model entities, from the straightest one to most customized one. 
+
+### Create your UI
 
 This is the first step. The only thing you have to do is to create a class which extends `MateuUI` and annotate it wit the `@MateuMDDUI` annotation.
 
@@ -34,7 +36,7 @@ You just need to add a menu option to open a complete CRUD for your JPA entities
 public class MyUI extends MateuUI {
 
     @Action
-    public Class customers = Customer.class;
+    Class customers = Customer.class;
 
 }
 
@@ -43,7 +45,7 @@ public class MyUI extends MateuUI {
 ```
 
 
-The method `customers`above will add a menu option to your menu so the user can open a CRUD for:
+The attribute `customers` above will add a menu option to your menu so the user can open a CRUD for:
 
 - listing your customers
 - add new customers
@@ -53,7 +55,7 @@ The method `customers`above will add a menu option to your menu so the user can 
 
 ### Annotate your JPA entities
 
-This is the natural following step.
+This is the natural following step, if only slight customizations of the CRUD are needed.
 
 Just by annotating your JPA class you can:
 
@@ -81,7 +83,7 @@ If you do not want a CRUD, but just a list view, you can:
 
 And remember the target entity of our cruds can be a plain POJO instead of a JPA entity.
 
-### Create POJOs
+### Create persistent POJOs
 
 If you do now want to pollute your JPA entities with UI related stuff, you could create plain pojos to expose your JPA entities.
 
