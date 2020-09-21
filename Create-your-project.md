@@ -1,8 +1,4 @@
-## Maven and JDK >= 11 needed
-
-Mateu MDD needs maven and java 11+.
-
-## Java SE, J2EE or Springboot
+## Choose among Java SE, J2EE or Springboot
 
 Mateu MDD can run in a Java SE, J2EE or SpringBoot application context.
 
