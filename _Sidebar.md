@@ -27,8 +27,6 @@
 - [Supported properties list](Supported-properties-list)
 - [UX and IA](UX-and-IA)
 - [Lombok extension](Lombok-extension)
-- [Best of breed](Best-of-breed)
-- [Use from Vaadin](Use-from-Vaadin)
 - [OOP and JPA](OOP-and-JPA)
 - [Mateu MDD vs DDD](Mateu-MDD-vs-DDD)
 - [Easy queries with Jinq](Easy-database-queries-with-Jinq)
