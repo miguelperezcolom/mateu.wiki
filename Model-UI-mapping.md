@@ -19,10 +19,6 @@ In this chapter we will see all of the use cases for UI component inference from
   <tr><td><b>Integer | Long | Float | Double field</b>. E.g. <code language="java">Double value</code></td><td>___</td></tr>
   <tr><td><b>boolean | Boolean field</b>. E.g. <code language="java">boolean scholarshipped</code></td><td>___</td></tr>
 
-  <tr><td colspan="2"><h5>Limit possible values</h5>
-dedw wed wed wed  wed wed
-</td></tr>
-
 
   <tr><td colspan="2"><h3>02. Reference fields</h3></td></tr>
   <tr><td><b>One to one</b>. E.g. <code language="java"></code></td><td>___
@@ -64,6 +60,7 @@ dedw wed wed wed  wed wed
 
 </table>
 
+## Limit possible values
 
 ## Change default component
 
