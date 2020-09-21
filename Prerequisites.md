@@ -4,7 +4,7 @@ Mateu MDD needs maven and java 11+.
 
 ## Parameter names
 
-To enable parameter name discovering you should pass a parameter to the java compiler. Just add the following to your project's pom:
+To enable parameter name discovering you should pass a `-parameter` argument to the java compiler. Just add the following to your project's pom:
 
 ```xml
 
