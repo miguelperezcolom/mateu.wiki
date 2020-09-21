@@ -2,6 +2,7 @@
 - [See it in action](See-it-in-action)
 - [Videos *](Videos)
 - [User manual](User-manual)
+  - [Maven and JDK >= 11 needed](Prerequisites)
   - [Create your project](Create-your-project)
   - [Use inside Spring Boot projects](Use-inside-Spring-Boot-projects)
   - [Use inside J2ee projects](Use-inside-J2ee-projects)
