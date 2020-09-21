@@ -76,11 +76,9 @@ So, I actually need to extend lombok :(
 No. I am currently thinking about creating my own DSL, so you can write something like
 
 ```java
-public entity Tarea {
+entity Tarea
+    name = "Tarea creada " + LocalDateTime.now();
 
-    private String name = "Tarea creada " + LocalDateTime.now();
-
-}
 ```
 
 and avoid lombok and custom intellij plugins.
