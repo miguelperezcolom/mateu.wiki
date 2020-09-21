@@ -55,4 +55,4 @@ public class MyUI extends MateuUI {
 
 ```
 
-When you run you spring boot application, you will find your ui at http:localhost:8080/myui (for the code above) as expected.
+When you run you spring boot application, you will find your ui at [http:localhost:8080/myui](http:localhost:8080/myui) (for the code above) as expected.
