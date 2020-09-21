@@ -8,21 +8,13 @@ Mateu MDD can run in a Java SE, J2EE or SpringBoot application context.
 
 In the following chapters we will be reviewing the Java SE use case.
 
-## Create you project (Java SE option)
+# Create you project (Java SE option)
 
 To create your mateu mdd project you just have to use the provided archetype, e.g. by issuing the following command (just copy and paste it in  your terminal or windows command line):
 
 **mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes -DarchetypeArtifactId=mdd-archetype-se -DarchetypeVersion=0.1.3**
 
 You will have to provide your project coordinates: group id, artifact id and version.
-
-## The database
-
-This archetype generates a project which uses a H2 file persisted database.
-
-It will create the files with the format of  `~/<you-group-id>-<your-artifact-id>.*`
-
-Anyway, you can change the database as explained [here](Configure-the-database)
 
 
 ## Run your new app
@@ -56,9 +48,9 @@ For deploying your app and make it publicly visible please take a look at [this 
 
 # Configure the database
 
-Your recently created Mateu MDD application uses JPA under the hood, so your application supports any database supported by your JPA provider.
+Your recently created Mateu MDD application uses JPA under the hood, so your application supports any database supported by your JPA provider. Please note that, in Mateu MDD SE archetypes, the default JPA provider is [Eclipselink](http://www.eclipse.org/eclipselink/).
 
-Please note that, in Mateu MDD SE archetypes, the default JPA provider is [Eclipselink](http://www.eclipse.org/eclipselink/).
+The default SE archetype generates a project which uses a H2 file persisted database. It will create the files with the format of  `~/<you-group-id>-<your-artifact-id>.*`. Anyway, you can change the database as explained [here](Configure-the-database)
 
 One way to change the database is by providing java properties when running your app
 
