@@ -43,7 +43,7 @@ import io.mateu.mdd.core.annotations.Action;
 import io.mateu.mdd.core.annotations.MateuMDDUI;
 import io.mateu.mdd.core.app.MateuUI;
 
-@MateuMDDUI(path = "/ui")
+@MateuMDDUI(path = "/myui")
 public class MyUI extends MateuUI {
 
     @Action
@@ -54,3 +54,5 @@ public class MyUI extends MateuUI {
 }
 
 ```
+
+When you run you spring boot application, you will find your ui at http:localhost:8080/myui (for the code above) as expected.
