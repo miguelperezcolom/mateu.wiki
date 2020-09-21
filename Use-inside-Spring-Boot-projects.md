@@ -33,7 +33,7 @@ public class DemoApplication {
 
 ```
 
-## Step 4: Create your Mateu UIs
+## Step 4: Create your Mateu UIs like always
 
 ```java
 
