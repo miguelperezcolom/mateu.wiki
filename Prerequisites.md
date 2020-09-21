@@ -4,7 +4,7 @@ Mateu MDD needs maven and java 11+.
 
 ## Parameter names
 
-Mateu uses java reflection to infer the right components. Unfortunately parameter names appear as `arg0`, `arg1`, ..., `argn` by default. To enable parameter name discovering you should pass a `-parameter` argument to the java compiler. Just add the following to your project's pom:
+Mateu uses java reflection to infer the right components. Unfortunately parameter names appear as `arg0`, `arg1`, ..., `argn` by default. To enable parameter name discovering you should pass a `-parameter` argument to the java compiler just add the following xml to your project's pom:
 
 ```xml
 
