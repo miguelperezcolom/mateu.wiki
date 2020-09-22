@@ -14,7 +14,7 @@ public class MyUI extends MateuUI {
 
 You just need to take into account that your theem should extend the `mateumddtheme` theme, unless you want to view strange things ;)
 
-```sass
+```scss
 
 @import "../mateumddtheme /mateumddtheme.scss";
 
