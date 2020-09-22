@@ -52,6 +52,7 @@ public class MySimpleApp extends MateuUI {
 }
 ```
 
+More about authentication and authorization at [Authentication](https://github.com/miguelperezcolom/mateu-mdd/wiki/Authentication).
 
 ## Add submenus
 
