@@ -16,7 +16,7 @@ You just need to take into account that your theem should extend the `mateumddth
 
 ```scss
 
-@import "../mateumddtheme /mateumddtheme.scss";
+@import "../mateumddtheme/mateumddtheme.scss";
 
 @mixin myTheme {
   @include mateumddtheme;
