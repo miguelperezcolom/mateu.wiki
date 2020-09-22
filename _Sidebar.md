@@ -15,7 +15,7 @@
   - [Parameter injection](Parameter-injection)
   - [Dynamic UI](Dynamic-UI)
   - [Themes](Themes)
-  - [Custom components](Custom-Vaadin-components)
+  - [**Vaadin** components](Custom-Vaadin-components)
   - [Authentication](Authentication)
   - [I18n](I18n)
   - [Project composition](Project-inheritance-and-composition)
