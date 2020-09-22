@@ -1,4 +1,4 @@
-I have done my best with Mateu UIs to provide the best user experience (UX) possible. In order to explain the information architecture (IA) for Mateu UIs I will start by providing a navigation map of the resulting site.
+I have done my best with Mateu UIs to provide the best user experience (UX) possible. In order to explain the information architecture (IA) for Mateu UIs I will start by providing a navigation map of the resulting site:
 
 todo: aquí el mapa
 
