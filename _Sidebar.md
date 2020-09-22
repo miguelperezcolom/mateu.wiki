@@ -25,13 +25,13 @@
 - [Supported properties list](Supported-properties-list)
 - [UX and IA](UX-and-IA)
 - [Lombok extension](Lombok-extension)
-- [Mateu MDD at SonarQube](Sonar)
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [Roadmap](Roadmap)
 - [Javadoc](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/)
 - [Thanks](Thanks)
 
 <!--
+- [Mateu MDD at SonarQube](Sonar)
 - [OOP and JPA](OOP-and-JPA)
 - [Mateu MDD and Hexagonal](Mateu-MDD-and-Hexagonal)
 - [Mateu MDD and DDD](Mateu-MDD-and-DDD)
