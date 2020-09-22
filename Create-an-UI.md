@@ -76,7 +76,7 @@ public class MySubMenu {
 
 ```
 
-And then use it from your application class:
+And then use it from your UI class:
 
 ```java
 
