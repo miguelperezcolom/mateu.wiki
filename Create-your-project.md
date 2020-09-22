@@ -8,9 +8,7 @@ Along this chapter we will be reviewing the Java SE use case. For Spring Boot fa
 
 To create your mateu mdd project you just have to use the provided archetype, e.g. by issuing the following command (just copy and paste it in  your terminal or windows command line):
 
-```
-mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes -DarchetypeArtifactId=mdd-archetype-se -DarchetypeVersion=0.1.3
-```
+`mvn archetype:generate -DarchetypeGroupId=io.mateu.archetypes -DarchetypeArtifactId=mdd-archetype-se -DarchetypeVersion=0.1.3`
 
 You will have to provide your project coordinates: group id, artifact id and version.
 
