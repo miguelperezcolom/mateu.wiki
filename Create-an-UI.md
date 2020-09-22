@@ -19,6 +19,9 @@ This is an example:
 @MateuMDDUI(path = "")
 public class MySimpleApp extends MateuUI {
 
+    @Home
+    String msg = "Hello world!";
+
 }
 
 ```
