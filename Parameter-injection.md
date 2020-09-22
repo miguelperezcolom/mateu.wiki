@@ -17,9 +17,8 @@ Here you have an example of EntityManager injection:
     // and the method is run inside a JPA transtaction
 
     @Action
-    public static Person returnsEntity(EntityManager em) {
-        return (Person) em.createQuery("select x from " + 
-                          Person.class.getName() + " x").getResultList().get(0);
+    public static void returnsEntity(EntityManager em) {
+        em.find(Person.class, id).setName("New name. Just for demo purposes");
     }
 
 ```
