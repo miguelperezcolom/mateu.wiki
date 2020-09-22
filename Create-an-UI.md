@@ -10,7 +10,7 @@ This chapter focuses on the second point.
 
 Your application can be just a class with methods that you want to expose.
 
-If this is your case, you could simply extend the `SimpleMDDApplication` class and annotate the methods you want to publish.
+If this is your case, you could simply extend the `MateuUI` class and annotate the fields and methods you want to publish.
 
 This is an example:
 
@@ -39,17 +39,15 @@ public class MySimpleApp extends MateuUI {
 }
 ```
 
-And, if you want to protect your app, just overwrite the `isAuthenticationNeeded` method:
+And, if you want to protect your app, just annotate it with `@Private`:
 
 ```java
 
 @MateuMDDUI(path = "")
+@Private
 public class MySimpleApp extends MateuUI {
 
-    @Override
-    public boolean isAuthenticationNeeded() {
-        return true;
-    }
+    ....
 
 }
 ```
@@ -61,7 +59,7 @@ You can add submenus easily by creating a class with @Action annotated methods:
 
 ```java
 
-public class SubMenu {
+public class MySubMenu {
 
     @Action
     String option1 = "Returned from option 1";
@@ -87,7 +85,7 @@ public class MySimpleApp extends MateuUI {
     ...
 
     @SubApp
-    SubMenu aSubMenu = new SubMenu();
+    MySubMenu aSubMenu;
 
     ...
 
@@ -98,12 +96,37 @@ public class MySimpleApp extends MateuUI {
 
 You can do a lot more things with Mateu MDD, but here we are just opening your appetite ;)
 
-It your application structure is more complex and you need submenus and things like this, please keep reading...
+It your application structure is more complex with a lot of submenus and things like this, please keep reading...
 
 
 ## Divide your UI in areas
 
-TODO: acabar
+If your application is huge with a lot of menu options you would like to divide it in functional areas, each one with its own menu.
+
+The way to declare areas is like creating submenus. Just create a field in your UI and annotate it with the `@Area`annotation:
+
+```java
+
+@MateuMDDUI(path = "")
+public class MySimpleApp extends MateuUI {
+
+    ...
+
+    @Area
+    ConfigArea configuration;
+
+    @Area
+    SalesArea sales;
+
+    @Area
+    FinancialArea financials;
+
+    ...
+
+}
+
+```
+
 
 
 ***
