@@ -26,7 +26,6 @@
 - [UX and IA](UX-and-IA)
 - [Lombok extension](Lombok-extension)
 - [OOP and JPA](OOP-and-JPA)
-- [Mateu MDD and Hexagonal](Mateu-MDD-and-Hexagonal)
 - [Mateu MDD at SonarQube](Sonar)
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [Roadmap](Roadmap)
@@ -34,6 +33,7 @@
 - [Thanks](Thanks)
 
 <!--
+- [Mateu MDD and Hexagonal](Mateu-MDD-and-Hexagonal)
 - [Mateu MDD and DDD](Mateu-MDD-and-DDD)
 - [Easy queries with Jinq](Easy-database-queries-with-Jinq)
 - [Publish Rest endpoints](Publish-Rest-endpoints)
