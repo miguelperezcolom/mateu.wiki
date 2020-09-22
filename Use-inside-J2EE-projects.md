@@ -34,17 +34,15 @@ Nothing special is required.
 
 package com.example.demo.uis;
 
-import io.mateu.mdd.core.annotations.Action;
+import io.mateu.mdd.core.annotations.Home;
 import io.mateu.mdd.core.annotations.MateuMDDUI;
 import io.mateu.mdd.core.app.MateuUI;
 
 @MateuMDDUI(path = "/myui")
 public class MyUI extends MateuUI {
 
-    @Action
-    public String hello() {
-        return "Hello world";
-    }
+    @Home
+    String msg = "Hello world";
 
 }
 
