@@ -14,6 +14,17 @@ public class MyUI extends MateuUI {
 
 You just need to take into account that your theem should extend the `mateumddtheme` theme, unless you want to view strange things ;)
 
+```sass
 
+@import "../mateumddtheme /mateumddtheme.scss";
+
+@mixin myTheme {
+  @include mateumddtheme;
+
+  // Insert your own theme rules here
+
+}
+
+```
 
 You can find a complete explanation of Vaadin Themes [here](https://vaadin.com/docs/v8/framework/themes/themes-overview.html).
