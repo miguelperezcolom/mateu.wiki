@@ -84,8 +84,8 @@ public class MySimpleApp extends MateuUI {
 
     ...
 
-    @SubApp
-    MySubMenu aSubMenu;
+    @Submenu
+    MySubmenu aSubMenu;
 
     ...
 
@@ -127,7 +127,25 @@ public class MySimpleApp extends MateuUI {
 
 ```
 
+For each area, you would create a class with its own menu options:
 
+```java
+
+public class FinancialArea {
+
+    ...
+
+    @Submenu
+    InvoicesSubmenu payments;
+
+    @Submenu
+    PaymentsSubmenu payments;
+
+    ...
+
+}
+
+```
 
 ***
 
