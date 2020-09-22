@@ -6,7 +6,7 @@ As you can see, the first level is about authentication. This level is **optiona
 
 Below this authentication level you will first find the area level. This level is also **optional** and is only visible if you have declared areas in your UI, tipically because your UI covers different functional areas. Each area has its own menu.
 
-Below the area level you find the menu level, where you basically have a menu at the left side of the screen. The menu is a hierachic one, with the chance to create so many submenus as you need.
+Below the area level you find the menu level, where you basically have a menu at the left side of the screen. The menu is a hyerachic one, with the chance to create so many submenus as you need.
 
 Each of the menu options can do several things:
 
