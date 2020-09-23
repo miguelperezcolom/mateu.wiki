@@ -1,6 +1,6 @@
 ## Maven and JDK >= 11 needed
 
-Mateu MDD needs maven and java 11+.
+Mateu MDD needs maven and java 11. (para java11+ necesito resolver la dependencia a nashorn)
 
 ## Make parameter names visible
 
