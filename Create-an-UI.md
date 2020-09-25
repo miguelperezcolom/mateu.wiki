@@ -16,8 +16,8 @@ This is an example:
 
 ```java
 
-@MateuMDDUI(path = "")
-public class MySimpleApp extends MateuUI {
+@MateuUI(path = "")
+public class MySimpleApp {
 
     @Home
     String msg = "Hello world!";
@@ -30,10 +30,10 @@ If you want to let you users maintain any of your JPA entities you can tell Mate
 
 ```java
 
-@MateuMDDUI(path = "")
-public class MySimpleApp extends MateuUI {
+@MateuUI(path = "")
+public class MySimpleApp {
 
-    @Action
+    @MenuOption
     Class customers = Customer.class;
 
 }
@@ -43,9 +43,9 @@ And, if you want to protect your app, just annotate it with `@Private`:
 
 ```java
 
-@MateuMDDUI(path = "")
+@MateuUI(path = "")
 @Private
-public class MySimpleApp extends MateuUI {
+public class MySimpleApp {
 
     ....
 
@@ -56,17 +56,17 @@ More about authentication and authorization at [Authentication](https://github.c
 
 ## Add submenus
 
-You can add submenus easily by creating a class with @Action annotated methods:
+You can add submenus easily by creating a class with @MenuOption annotated methods:
 
 ```java
 
 public class MySubMenu {
 
-    @Action
+    @MenuOption
     String option1 = "Returned from option 1";
 
 
-    @Action
+    @MenuOption
     String option2() {
         return "Returned from option 2";
     }
@@ -80,8 +80,8 @@ And then use it from your UI class:
 
 ```java
 
-@MateuMDDUI(path = "")
-public class MySimpleApp extends MateuUI {
+@MateuUI(path = "")
+public class MySimpleApp {
 
     ...
 
@@ -108,8 +108,8 @@ The way to declare areas is like creating submenus. Just create a field in your 
 
 ```java
 
-@MateuMDDUI(path = "")
-public class MySimpleApp extends MateuUI {
+@MateuUI(path = "")
+public class MySimpleApp {
 
     ...
 
