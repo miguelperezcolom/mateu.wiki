@@ -39,3 +39,7 @@ Mateu uses java reflection to infer the right components. Unfortunately paramete
 
 
 ```
+
+## Enable annotation processing
+
+Mateu MDD uses annotation processors at some parts so, in your IDE, enable annotation processing.
