@@ -5,7 +5,7 @@ The main idea is to achieve it with **the least lines of code**. In Mateu MDD yo
 Mateu MDD also provides tools to allow you to expose your model to your users by:
 
 - creating UIs from any POJO
-- creating CRUDs from your JPA entities
+- creating CRUDs for your JPA entities
 - creating list views (and reports) from any method, rpc call or JPQL query
 - expose your methods as menu options, or as actions inside list views and editors
 
