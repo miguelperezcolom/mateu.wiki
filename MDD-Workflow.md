@@ -84,7 +84,7 @@ And remember the target entity of our cruds can be a plain POJO instead of a JPA
 
 ### Create persistent POJOs
 
-If you do now want to pollute your JPA entities with UI related stuff, you could create plain pojos to expose your JPA entities.
+If you do now want to pollute your JPA entities with UI related stuff, you could create plain pojos to expose your JPA entities (**remember you must create setters and getters for your fields**).
 
 You create your plain java class and use it as the target of a CRUD view, like below:
 
