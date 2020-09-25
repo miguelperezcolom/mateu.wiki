@@ -6,14 +6,14 @@ So, in a layer agnostic way, these are the common choices for exposing you model
 
 ### Create your UI
 
-This is the first step. The only thing you have to do is to create a class which extends `MateuUI` and annotate it wit the `@MateuMDDUI` annotation.
+This is the first step. The only thing you have to do is to create a class and annotate it wit the `@MateuUI` annotation.
 
 ```java
 
 ...
 
-@MateuMDDUI(path = "")
-public class MyUI extends MateuUI {
+@MateuUI(path = "")
+public class MyUI {
 
 }
 
@@ -30,10 +30,10 @@ You just need to add a menu option to open a complete CRUD for your JPA entities
 
 ...
 
-@MateuMDDUI(path = "")
-public class MyUI extends MateuUI {
+@MateuUI(path = "")
+public class MyUI{
 
-    @Action
+    @MenuOption
     Class customers = Customer.class;
 
 }
@@ -214,10 +214,10 @@ In order to open you Vaadin component you can return it from any method annotate
 
 ```java
 
-@MateuMDDUI(path = "")
-public class MyUI extends MateuUI {
+@MateuUI(path = "")
+public class MyUI {
 
-    @Action
+    @MenuOption
     public CustomComponent openCustomVaadinComponent;
 
 }
@@ -237,10 +237,10 @@ If you want to expose any method in the application menu, you would simply add a
 
 ```java
 
-@MateuMDDUI(path = "")
-public class MyUI extends MateuUI {
+@MateuUI(path = "")
+public class MyUI {
 
-    @Action(value = "Say hello", order = 1)
+    @MenuOption(value = "Say hello", order = 1)
     public String hello(String name) {
         return "Hello " + name + "!";
     }
