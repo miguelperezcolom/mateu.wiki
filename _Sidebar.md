@@ -13,7 +13,7 @@
   - [List views](Views)
   - [Forms](Forms)
   - [Wizards](Wizards)
-  - [Parameter injection](Parameter-injection)
+  - [Method calls](Parameter-injection)
   - [Dynamic UI](Dynamic-UI)
   - [Themes](Themes)
   - [**Vaadin** components](Custom-Vaadin-components)
