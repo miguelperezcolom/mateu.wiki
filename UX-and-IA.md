@@ -32,9 +32,27 @@ Depending on the field complexity specific field editors will be opened for such
 
 ## User experience 
 
+User experience (UX) is embraced as much as possible by taking advantage of everything I know:
+
+- clean user interface
+- font sizes and styles are used for semantics
+- mouseover effects for identifying clickable areas
+- information is positioned according to relevance
+- all browser facilities work as expected:
+  - significant page titles
+  - history
+  - back and forward navigation
+  - bookmarks
+- minimum steps for every task
+- social login
+- menu search
+- keyboard shortcuts for common tasks (`Ctrl+S` for save, `Enter` for search, ...) 
+- responsive website  
+
 
 ## Conclusion
 
-todo: terminar...
+I think the final user experience is quite good and smooth. The user finds a user interface which works as he expects, which is clean and where information is well hierarchized and where important things are calling your attention. Also, it is a responsive web application and it is made evident: it feels like a web application and all of the browser facilities (history, significant urls, ...) work as expected.
+
 
 
