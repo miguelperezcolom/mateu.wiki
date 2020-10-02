@@ -43,6 +43,7 @@ User experience (UX) is embraced as much as possible by taking advantage of ever
   - history
   - back and forward navigation
   - bookmarks
+  - multiple tabs opened at the same time
 - minimum steps for every task
 - social login
 - menu search
