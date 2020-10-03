@@ -150,7 +150,7 @@ public class FinancialArea {
 
 ## UI components
 
-Your UI menu options can be use by the user to open a crud view to maintain your entities, a form to trigger some logic, or to get some data (perhaps in the form of a file to be downloaded). We can also use them to open any Vaadin component so, in fact, there is no limit in what we can show to the user.
+Your UI menu options can be use by the user to open a crud view to maintain your entities, a form to trigger some logic, or get some data (perhaps in the form of a file to be downloaded). We can also use them to open any Vaadin component so, in fact, there is no limit in what we can show to the user.
 
 
 
