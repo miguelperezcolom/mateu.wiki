@@ -78,8 +78,6 @@ public class CustomFieldsPOJO {
         setCountry("Spain");
         setTelephone("+34 629 60 21 88");
         setEmail("miguelperezcolom@gmail.com");
-
-        MDD.refreshUI();
     });
 
 
