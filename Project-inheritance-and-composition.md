@@ -39,7 +39,7 @@ public class HotelApp extends ERPApp {
 
 ```
 
-It is a very easy to understand schema and you can build extremely complicated and modular applications this way.
+It is a very easy to understand schema and you can build extremely complicated and modular applications this way, specially when leveraging the maven dependency mechanism.
 
 ## Extending persistence units
 
