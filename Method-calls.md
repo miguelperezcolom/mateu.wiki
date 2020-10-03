@@ -23,9 +23,8 @@ Alternatively, if your logic is big enough, you can create a class which impleme
 
 public class MyCommand implements Runnable {
 
-    String parameter1;
-
-    int parameter2;
+    public MyCommand(String parameter1, int parameter2) {
+    }
 
     @Override
     public void run() {
