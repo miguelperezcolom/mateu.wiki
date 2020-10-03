@@ -12,14 +12,14 @@ public class MyUI extends MateuUI {
 
 ```
 
-You just need to take into account that your theem should extend the `mateumddtheme` theme, unless you want to view strange things ;)
+You just need to take into account that your theem should extend the `mateu` theme, unless you want to view strange things ;)
 
 ```scss
 
-@import "../mateumddtheme/mateumddtheme.scss";
+@import "../mateu/mateu.scss";
 
 @mixin myTheme {
-  @include mateumddtheme;
+  @include mateu;
 
   // Insert your own theme rules here
 
