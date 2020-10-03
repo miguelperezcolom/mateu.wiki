@@ -2,7 +2,7 @@ Some times the UI content must change according to user actions, or depending on
 
 ### @VisibleIf
 
-You can annotate any field or method with the `@VisibleIf` annotation. This annotation accepts a string as parameter, which will be evaluated (after any value change) as a javascript sentence in order to guess if a field should be visible or not.
+You can annotate any field or method with the `@VisibleIf` annotation. This annotation accepts a string as parameter, which will be evaluated (after any value change) as a **javascript** sentence in order to guess if a field should be visible or not.
 
 Here you have an example:
 
