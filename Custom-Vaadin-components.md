@@ -1,4 +1,4 @@
-You can integrate your own Vaadin components inside a Mateu MDD application. Any class which extends Vaadin's Component class can be shown.
+You can integrate your own Vaadin components inside a Mateu application. Any class which extends Vaadin's Component class can be shown.
 
 You have several ways to use your own native Vaadin components:
 
@@ -9,7 +9,7 @@ You have several ways to use your own native Vaadin components:
 
 ### Annotate your field with @FieldBuilder
 
-The `FieldBuilder` annotation allows you to change the components that Mateu MDD creates, for an specific field.
+The `FieldBuilder` annotation allows you to change the components that Mateu creates, for an specific field.
 
 So, you just annotate your field and provide the field builder:
 
