@@ -4,6 +4,41 @@ For instance you could have an ERP application (an horizontal solution which sup
 
 ![](http://yuml.me/addc9377.svg)
 
+The diagram above would be translated to java as follows:
+
+```java
+
+public abstract class ERPApp {
+
+    // common menu options
+
+}
+
+
+@MateuUI(path = "/touroperation")
+public class TouroperationApp extends ERPApp {
+
+    // touroperation related menu options
+
+}
+
+
+@MateuUI(path = "/incoming")
+public class IncomingApp extends ERPApp {
+
+    // incoming related menu options
+
+}
+
+@MateuUI(path = "/hotel")
+public class HotelApp extends ERPApp {
+
+    // hotel related menu options
+
+}
+
+```
+
 It is a very easy to understand schema and you can build extremely complicated and modular applications this way.
 
 ## Extending persistence units
