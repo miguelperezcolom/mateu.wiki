@@ -1,12 +1,26 @@
-CRUDs and publishing methods from server side classes will often not be enough.
+One of the most typical features of any enterprise application is to show crud views to maintain our entities. This means a list view to list our entities, usually applying some filters, and the ability to create new entities, modify and delete them.
 
-You always need to create reports or special views for things that go off of the road.
+Creating a crud in Mateu is so easy as declaring a Class field with the entity class as value and annotate it with @MenuOption:
 
-Or perhaps you want to show a different view of an object, beside the default view which is created from the annotated class.
+```java
 
-That's why I included views at Mateu mdd.
+@MateuUI(path = "")
+public class SimpleUI {
 
-Currently you can create a list view (a browser with filters) from anything:
+    @MenuOption
+    Class persons = Person.class;
+
+}
+
+```
+
+Mateu will use java reflection to infer the filters, columns and list related actions which will be shown to the user. Mateu will also use java reflection to infer the form fields and form related actions which will be shown when the user wants to create or edit an entity.
+
+
+
+Anyway automatic CRUDs will often not be enough. You always need to create reports or special views for things that go off of the road. Or perhaps you want to show a different view of an object, beside the default view which is created from the annotated class.
+
+That's why I included views at Mateu. Currently you can create a list view (a browser with filters) from anything:
 
 - an rpc call
 - a jpql query
