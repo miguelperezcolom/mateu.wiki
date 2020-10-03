@@ -25,7 +25,7 @@ public class MyCommand implements Runnable {
 
     public MyCommand(String parameter1, int parameter2) {
 
-      // all parameters from the contructor will be requested to the user, before running it
+        // all parameters from the contructor will be requested to the user, before running it
 
     }
 
