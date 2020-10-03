@@ -1,5 +1,7 @@
 Declaring a form in Mateu is so easy as creating a class. Mateu will use java reflection to infer all of the form fields and form actions and you can use annotations to change the default behavior of Mateu.
 
+So, a form to send an email could be something like this:
+
 ```java
 
 public class MyForm {
@@ -20,4 +22,21 @@ public class MyForm {
 
 ```
 
+Which we could publish in this way:
+
+```java
+
+@MateuUI(path = "")
+public class SimpleUI {
+
+    @MenuOption
+    MyForm senEmail;
+
+}
+
+```
+
+Which would become something like this:
+
+AQUÍ UNA FOTO DEL FORMULARIO
 
