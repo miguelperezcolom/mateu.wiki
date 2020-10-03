@@ -47,7 +47,7 @@ Depending on the field complexity specific field editors will be opened for such
 
 ## Wireframes
 
-
+PENDIENTE
 
 ## User experience 
 
