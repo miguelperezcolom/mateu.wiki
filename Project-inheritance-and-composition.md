@@ -10,7 +10,7 @@ The diagram above would be translated to java as follows:
 
 public abstract class ERPApp {
 
-    // common menu options
+    // common menu options like invoicing, accounting, ...
 
 }
 
