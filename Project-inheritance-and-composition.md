@@ -2,7 +2,7 @@ Mateu MDD applications are just plain java projects with plain java classes. Thi
 
 For instance you could have an ERP application (an horizontal solution which supports invoicing and payments) and several vertical solutions which just extend the ERP.
 
-![](http://yuml.me/addc9377.svg)
+![](http://yuml.me/611b0fb5.svg)
 
 The diagram above would be translated to java as follows:
 
