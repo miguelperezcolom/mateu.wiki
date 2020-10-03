@@ -26,32 +26,16 @@ Here `MyFieldBuilder` must extend the `AbstractFieldBuilder` abstract class.
 
 Please check the project at Github for examples.
 
-### Return it from a method call
+### Return it as a menu option
 
-In order to open you Vaadin component you can return it from any method annotated as an action:
-
-```java
-
-    @Action
-    public Component openCustomVaadinComponent() {
-        return new CustomComponent();
-    } 
-
-```
-
-### Open it from a menu option
-
-Or create an action when building any menu:
+In order to open you Vaadin component you can return it from any field or method annotated as an action or menu option:
 
 ```java
 
-  // when building a menu
-
-  l.add(new MDDOpenCustomComponentAction("Custom component", 
-                                           CustomComponent.class));
+    @MenuOption
+    Component openCustomVaadinComponent;
 
 ```
-
 
 
 ### Overwrite the `getFieldBuilder` method of your application
@@ -115,7 +99,6 @@ public class CustomFieldsPOJO {
 ```
 
 
-You can view the result at [the demo website](http://mdddemo.mateu.io/public/showcasearea/mainmodule/fields/morefields/vaadincomponentfields).
 
 
 ## Remember
