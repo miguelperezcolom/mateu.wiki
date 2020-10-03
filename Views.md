@@ -14,9 +14,7 @@ public class SimpleUI {
 
 ```
 
-Mateu will use java reflection to infer the filters, columns and list related actions which will be shown to the user. Mateu will also use java reflection to infer the form fields and form related actions which will be shown when the user wants to create or edit an entity.
-
-
+Mateu will use java reflection to infer the filters, columns and list related actions which will be shown to the user. Mateu will also use java reflection to infer the form fields and form related actions which will be shown when the user wants to create or edit an entity. You can use [annotate](Supported-annotations-list) your entity class if you want to slightly override the default behavior of Mateu.
 
 Anyway automatic CRUDs will often not be enough. You always need to create reports or special views for things that go off of the road. Or perhaps you want to show a different view of an object, beside the default view which is created from the annotated class.
 
