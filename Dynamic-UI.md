@@ -28,7 +28,7 @@ The `@EnabledIf` annotation can be used exactly as the `@VisibleIf`, but it enab
 
 ### @Css
 
-The `@Css` annotation can be used exactly as the `@VisibleIf`, but it is used to guess which css classes must be applied to the component.
+The `@Css` annotation can be used exactly as the `@VisibleIf`, but it is used to guess which css classes must be applied to the component. Remember you can define your own css classes by using your own [theme](Themes).
 
 ### @DependsOn
 
