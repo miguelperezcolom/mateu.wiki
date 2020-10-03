@@ -2,6 +2,8 @@ Some times the UI content must change according to user actions, or depending on
 
 ### @VisibleIf
 
+### @EnabledIf
+
 ### @Css
 
 ### @DependsOn
