@@ -178,7 +178,6 @@ public class SamplePPOJO implements PersistentPOJO {
 
     @Override
     public void save() throws Throwable {
-        System.out.println("save(" + Helper.toJson(this) + ")");
         Helper.transact(em -> {
             
             // fill and save your entity
@@ -188,14 +187,13 @@ public class SamplePPOJO implements PersistentPOJO {
 
     @Override
     public void load(Object id) throws Throwable {
-        System.out.println("load(" + id + ")");
-        setName("id = " + id);
         
         Helper.transact(em -> {
             
-            // load your entity and fill this PMO
+            // load your entity and fill this pojo
             
         });
+
     }
 
 }
