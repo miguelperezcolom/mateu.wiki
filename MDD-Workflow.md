@@ -19,6 +19,7 @@ public class MyUI {
 
 ```
 
+Please note that you can create so many UIs as you want. Just remember to set a different `path` to each one to avoid collissions.
 
 ### Expose your JPA entities with CRUDs
 
