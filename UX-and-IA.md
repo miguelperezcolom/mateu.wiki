@@ -20,7 +20,7 @@ where "menu options" stands for any of:
 - custom components
 - parameters forms for method calls
 
-So, inside each listing we will find:
+Also, inside each listing we will find:
 
 - header
 - sums
