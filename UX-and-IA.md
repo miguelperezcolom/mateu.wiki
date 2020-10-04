@@ -27,7 +27,7 @@ Also, inside each listing we will find:
 - main filters
   - all filters
 - actions
-- found items
+- list of found items
 
 And inside each editor we will find:
 
