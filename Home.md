@@ -18,7 +18,7 @@ With Mateu you are in fact building Vaadin web applications, and it is not hidde
 
 ### Motivation
 
-Mateu was born as the result of the wish to develop by writing **the least lines of code**. Not only because I am lazy, but mainly because it is the best way to avoid bugs and problems.
+Mateu was born as the result of the wish to develop by writing the least lines of code. Not only because I am lazy, but mainly because it is the best way to **avoid bugs and problems**.
 
 As I did not find any framework neither technology offering this, I created my own framework. At the begining it is a big effort, but I have thoroughly verified that at middle and long term the benefits are absolutely huge. 
 
