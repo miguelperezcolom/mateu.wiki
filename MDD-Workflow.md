@@ -81,7 +81,7 @@ If you do not want a CRUD, but just a list view, you can:
 - extend `AbstractJPQLListView` and provide the JPQL query
 - implement the `RpcView` interface, if you do not want to get the list elements from a non JPQL query 
 
-And remember the target entity of our cruds can be a plain POJO instead of a JPA entity.
+All about list views is explained [here](Views). And remember the target entity of our cruds can be a plain POJO instead of a JPA entity.
 
 ### Create persistent POJOs
 
