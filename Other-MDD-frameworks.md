@@ -4,17 +4,13 @@ Fortunately there are other awesome MDD frameworks out there.
 
 ## OpenXava
 
-[OpenXava](http://www.openxava.org/) is a great framework with a lot of excellent features.
-
-As far as I have seen OpenXava generates, on the fly, CRUDs from our JPA entities. I think their product is quite similar to Mateu MDD, though I think we have arrived by different ways. 
+[OpenXava](http://www.openxava.org/) is a great framework with a lot of excellent features. As far as I have seen OpenXava generates, on the fly, CRUDs from our JPA entities. I think their product is quite similar to Mateu MDD, though I think we have arrived by different ways. 
 
 Also, OpenXava is a completely mature project while Mateu MDD is a newborn.
 
 ## Apache Isis
 
-Apache Isis is a wonderful and very complete Domain Driven Development framework.
-
-It uses JDO for persistence. It relies on DataNucleus, Wicket and Shiro. 
+Apache Isis is a wonderful and very complete Domain Driven Development framework. It uses JDO for persistence. It relies on DataNucleus, Wicket and Shiro. 
 
 I think it's more or less the same idea as Mateu MDD, though obviously far more complete and mature. 
 
@@ -26,17 +22,13 @@ I have not had a deep look at it, yet, but I think it is a great project and I'm
 
 ## JHipster
 
-As far as I have seen [JHipster](https://www.jhipster.tech/) is a code generator, rather than a runtime engine as Mateu MDD is.
-
-Also, JHipster seems more like a way to create a project which, out of the box, includes a lot of cool stuff while Mateu MDD only cares about the application core. Currently Mateu MDD is not about deployment or log viewing. JHipster helps you create Angular + Spring applications, while Mateu MDD applications are pure java ones.
+As far as I have seen [JHipster](https://www.jhipster.tech/) is a code generator, rather than a runtime engine as Mateu MDD is. Also, JHipster seems more like a way to create a project which, out of the box, includes a lot of cool stuff while Mateu MDD only cares about the application core. Currently Mateu MDD is not about deployment or log viewing. JHipster helps you create Angular + Spring applications, while Mateu MDD applications are pure java ones.
 
 As with the linkki framework, I think that I will bring some ideas from JHipster to Mateu MDD. 
 
 ## Cuba Framework
 
-The [Cuba Framework](https://www.cuba-platform.com/) is a Rapid Application Development (RAD) solution which generates a Vaadin based UI.
-
-It provides it's own IDE (the CubaStudio) to define the entities and views. The Cuba framework is also about BPM, reporting, charts, BI and full text search. It is a complete and well finished development framework. It seems to me like JHipster, but better done.
+The [Cuba Framework](https://www.cuba-platform.com/) is a Rapid Application Development (RAD) solution which generates a Vaadin based UI. It provides it's own IDE (the CubaStudio) to define the entities and views. The Cuba framework is also about BPM, reporting, charts, BI and full text search. It is a complete and well finished development framework. It seems to me like JHipster, but better done.
 
 I think that if I saw it before Mateu MDD would not exist ;) Anyway, now that I have both options, I think I prefer Mateu MDD as I think Mateu MDD saves me more development effort.
 
