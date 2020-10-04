@@ -67,7 +67,7 @@ Just by annotating your JPA class you can:
 - change the default presentation of a field
 - expose methods as actions, so the use can trigger method calls 
 
-If it is not enough, or if you do not want to pollute your JPA entity class with UI related stuff, you would consider the following steps.
+The full annotations list is available [here](Supported-annotations-list). If it is not enough, or if you do not want to pollute your JPA entity class with UI related stuff, you would consider the following steps.
 
 ### Create CRUDs (or lists or reports) from custom queries
 
