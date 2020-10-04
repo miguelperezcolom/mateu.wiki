@@ -205,11 +205,9 @@ public class SamplePPOJO implements PersistentPOJO {
 
 ### Create custom Vaadin components
 
-If none of the previous options is enough, you can also integrate your own Vaadin components inside a Mateu MDD application.
+If none of the previous options is enough, you can also integrate your own Vaadin components inside a Mateu MDD application. Any class which extends Vaadin's Component class can be shown.
 
-Any class which extends Vaadin's Component class can be shown.
-
-In order to open you Vaadin component you can return it from any method annotated as an action:
+In order to open you Vaadin component you can return it from any field or method annotated as an action or menu option:
 
 ```java
 
@@ -223,14 +221,20 @@ public class MyUI {
 
 ```
 
+Where `CustomComponent` would extend any Vaadin component. For instance:
 
+```java
+
+public class CustomComponent extends VerticalLayout {
+
+}
+
+```
 
 
 ## Expose your methods
 
-Remember you can also expose your java methods. 
-
-By default any of your entity methods which are annotated with `@Action` will be exposed as a button in the actions bar (inside the list view if it is a static method, or in the editor view if the method is not static).
+Remember you can also expose your java methods. By default any of your entity methods which are annotated with `@Action` will be exposed as a button in the actions bar (inside the list view if it is a static method, or in the editor view if the method is not static).
 
 If you want to expose any method in the application menu, you would simply add an action like the following to your menu:
 
