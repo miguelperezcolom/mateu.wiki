@@ -27,7 +27,7 @@ As I did not find any framework neither technology offering this, I created my o
 
 I am closing the version 1.0, which will be the last release using version 8 of Vaadin. As soon as it is ready, I will start preparing version 2.0 which will be based on version 14 of Vaadin.
 
-Mateu is currently used in production for several projects, and as time goes by it becomes more useful and proofs to be a good choice for developing applications. Even for developing all of your applications, when a UI is needed.
+Mateu is currently used in production for several projects, and as time goes by it becomes more useful and proofs to be a good choice for developing enterprise applications. Even for developing all of your applications, when a UI is needed.
 
 
 
