@@ -4,6 +4,24 @@ A wizard is just a set of steps the user must follow when filling some values or
 
 ```java
 
+@MateuUI(path = "")
+public class MySimpleApp {
+
+    @Home
+    MyWizardPage1 myWizard;
+
+}
+
+public class MyWizardPage1 implements WizardPage {
+
+    @NotEmpty
+    String yourName;
+
+    LocalDate yourBirthDate;
+
+    // ...
+
+}
 
 
 ```
