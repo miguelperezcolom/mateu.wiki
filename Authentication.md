@@ -65,7 +65,7 @@ Would make the config menu only visible for users with the `admin` or `superuser
 
 ## MateuSecurityManager
 
-As I said, you can provide it by yourself, or you can use one of the implementations provided by Mateu. If you want to provide the `MateuSecurityManager` implementation it by yourself, then you have to do 2 things:
+As I said, you can provide an implementation of the `MateuSecurityManager` interface by yourself, or you can use one of the implementations provided by Mateu. If you want to provide the `MateuSecurityManager` implementation it by yourself, then you have to do 2 things:
 
 - create a class which implements the interface
 - create a `META-INF/services/io.mateu.security.MateuSecurityManager` file which points to your implementation class
