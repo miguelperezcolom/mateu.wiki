@@ -63,6 +63,8 @@ public class SimpleUI {
 
 Would make the config menu only visible for users with the `admin` or `superuser` roles. In order to know if the user has one of those roles, I need you to provide an implementation of the `MateuSecurityManager` interface. You can provide it by yourself, or you can use one of the implementations provided by Mateu.
 
+## MateuSecurityManager
+
 If you want to provide the `MateuSecurityManager` implementation it by yourself, then you have to do 2 things:
 
 - create a class which implements the interface
