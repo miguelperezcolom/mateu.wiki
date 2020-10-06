@@ -36,7 +36,7 @@ For a basic UI protection that should be enough. If you only want to separate pu
 
 #### Provided servlet filter
 
-Please note that a default web filter is created for every Mateu UI. This web filter looks for an implementation of the `MateuSecuityManager` interface and, if found, will use it to validate your users. You can implement this interface by yourself or you can simply add the dependency for one of the provided implementations. More on this [below](). 
+Please note that a default web filter is created for every Mateu UI. This web filter looks for an implementation of the `MateuSecuityManager` interface and, if found, will use it to validate your users. You can implement this interface by yourself or you can simply add the dependency for one of the provided implementations. More on this [below](#mateusecuritymanager). 
 
 ## Authorization
 
@@ -61,7 +61,7 @@ public class SimpleUI {
 
 ```
 
-Would make the config menu only visible for users with the `admin` or `superuser` roles. In order to know if the user has one of those roles, I need you to provide an implementation of the `MateuSecurityManager` interface. You can provide it by yourself, or you can use one of the implementations provided by Mateu.
+Would make the config menu only visible for users with the `admin` or `superuser` roles. In order to know if the user has one of those roles, I need you to provide an implementation of the `MateuSecurityManager` interface. You can provide it by yourself, or you can use one of the implementations provided by Mateu. Just keep reading.
 
 ## MateuSecurityManager
 
