@@ -44,7 +44,7 @@ The third thing you should be aware of is that, if you want to show different me
 public class SimpleUI {
 
     @Submenu
-    @Private(roles = "admin,superuser")
+    @Private(roles = {"admin","superuser"})
     ConfigMenu config;
 
     @PublicHome
