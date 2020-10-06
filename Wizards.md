@@ -1,10 +1,12 @@
-Some times there are so many parameters in a method call that you want to split them among several steps. Other times, some parameters depend on previous values you have entered for other parameters. For these cases I added support for wizards inside Mateu MDD.
+Some times there are so many parameters in a method call that you want to split them among several steps. Other times, some parameters depend on previous values you have entered for other parameters. For these cases I added support for wizards inside Mateu.
 
-A wizard is just a set of steps the user must follow when filling some values or parameters. We can open wizards in 3 cases:
+A wizard is just a set of steps the user must follow when filling some values or parameters. We can open wizards either by returning an object implementing the `WizardPage` interface or by declaring a field of a type which implements that interface. E.g.:
 
-- by using the `MDDOpenWizard` action
-- as a field editor, by using the `@Wizard` annotation
-- when returned from a method
+```java
+
+
+
+```
 
 
 To create a wizard you must implement the `WizardPage` interface for each of the wizard pages:
