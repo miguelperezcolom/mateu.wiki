@@ -1,4 +1,4 @@
-## Basic protection
+## Do it outside of Mateu
 
 Mateu UIs are web applications, so all of the authentication mechanisms already available (http basic authentication, JAAS web filters, ...) can be used with Mateu UIs and you can do all of the authentication configuration out of Mateu. 
 
