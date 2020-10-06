@@ -4,6 +4,8 @@ If your Mateu UI has both public and private parts, then there are some things y
 
 The second thing you should be aware of is that Mateu will add a `Login` button at the public header which, when clicked, will redirect the user to the `/login` url. In the same manner, Mateu will add a `Logout` button at the header when you are inside the private part of the UI, which will redirect the user to `/private/logout` when clicked. You should get rid of those urls and do whatever you have to do (e.g. show a login form, and a bye message).
 
+For a basic UI protection that should be enough. If you only want to separate public from private content you can simply mark whatever part of your UI as `@Private` and resolve the authntication ouside of Mateu.
+
 The third thing you should be aware of is that, if you want to show different menus or change some behaviors depending on the user roles, you should provide an implementation of the `MateuSecurityManager` interface.
 
 
