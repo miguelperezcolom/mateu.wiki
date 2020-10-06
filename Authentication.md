@@ -27,7 +27,7 @@ public class SimpleUI {
 
 ```
 
-Please note that by default all is public. Once that you have annotated some parts of your UI as private, Mateu will use different paths for the public and for the private part of the UI. Please note that Mateu UIs urls have the form `/<public|private>/<area>/<module>/<menu>/.../<option>/...` so you can easily configure any filter at the http server or application server level with any url pattern: **just look at the begining of the url**.
+Please note that by default all is public. Once that you have annotated some parts of your UI as private, Mateu will use different paths for the public and for the private part of the UI. So, Mateu will use urls starting with `/public` or urls starting with `/private` depending on the type of content, so you can easily configure any filter at the http server or application server level with any url pattern: **just look at the begining of the url**.
 
 
 The second thing you should be aware of is that Mateu will add a `Login` button at the public header which, when clicked, will redirect the user to the `/login` url. In the same manner, Mateu will add a `Logout` button at the header when you are inside the private part of the UI, which will redirect the user to `/private/logout` when clicked. You should get rid of those urls and do whatever you have to do (e.g. show a login form, and a bye message).
