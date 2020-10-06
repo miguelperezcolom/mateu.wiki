@@ -20,7 +20,7 @@ public class Student extends Person {
 
 ```
 
-Please note that you can use `$this` to reference the object which is edited, and that you can not only reference values but also call your java methods from the javascript code.
+Please note that you can use `$this` to reference the object which is edited, and that you can not only reference values but **also call your java methods from the javascript code**.
 
 ### @EnabledIf
 
