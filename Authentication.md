@@ -6,7 +6,9 @@ So, if you want to protect your whole UI, you only need to configure your http s
 
 ## Do it inside Mateu
 
-Please note that a default web filter is created for every Mateu UI. This web filter looks for an implementation of the `MateuSecuityManager` interface and, if found, will use it to validate your users. You can implement this interface by yourself or you can simply add the dependency for one of the provided implementations. More on this [below](#mateusecuritymanager). 
+Please note that a default web filter is created for every Mateu UI. This web filter looks for an implementation of the `MateuSecurityManager` interface and, if found, will use it to validate your users. You can implement this interface by yourself or you can simply add the dependency for one of the provided implementations. More on this [below](#mateusecuritymanager). 
+
+So, if you want to protect your whole UI, if you do not want to do it outside Mateu you inly need to create a class implementing the  `MateuSecurityManager` interface. 
 
 ## Public and private parts inside the same UI
 
