@@ -150,4 +150,59 @@ And this would be the content of our `META-INF/services/io.mateu.security.MateuS
 org.example.FakeMateuSecurityManagerImpl
 ```
 
+### Provided SecurityManager implementations
 
+I have published some MateuSecurityManager implementations, so you do not actually need to write code. At the current time there are 3 available implementations:
+
+- Http Basic Authentication based
+- JAAS based
+- JPA based
+
+### Http Basic Authentication based
+
+Just add the dependency to your pom.xml:
+
+```xml
+
+    <dependency>
+      <groupId>io.mateu</groupId>
+      <artifactId>security-jpa</artifactId>
+      <version>1.0-SNAPSHOT</version>
+    </dependency>
+
+```
+
+And configure basic http authentcation wherever (e.g. in your http server).
+
+### JAAS authentication based
+
+Just add the dependency to your pom.xml:
+
+```xml
+
+    <dependency>
+      <groupId>io.mateu</groupId>
+      <artifactId>security-jaas</artifactId>
+      <version>1.0-SNAPSHOT</version>
+    </dependency>
+
+```
+
+And configure JAAS authentication in your servlet container.
+
+
+### JPA authentication based
+
+Just add the dependency to your pom.xml:
+
+```xml
+
+    <dependency>
+      <groupId>io.mateu</groupId>
+      <artifactId>security-jpa</artifactId>
+      <version>1.0-SNAPSHOT</version>
+    </dependency>
+
+```
+
+And add the entities to your persistence.xml file, or add the package xxx to your SpringBoot scan.
