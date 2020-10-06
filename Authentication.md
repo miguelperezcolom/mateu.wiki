@@ -72,7 +72,8 @@ This could be a sample implementation of the `MateuSecurityManager` interface:
 public class FakeMateuSecurityManagerImpl implements MateuSecurityManager {
 
     @Override
-    public boolean validate(javax.servlet.http.HttpSession httpSession, String login, String password) throws Throwable {
+    public boolean validate(javax.servlet.http.HttpSession httpSession, String login, String password) 
+      throws Throwable {
         if (!"admin".equalsIgnoreCase(login)) throw new Exception("Invalid user");
         if (!"1".equalsIgnoreCase(password)) throw new Exception("Invalid password");
         httpSession.setAttribute("__user", new UserPrincipal() {
