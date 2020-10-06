@@ -27,7 +27,7 @@ public class MyWizardPage1 implements WizardPage {
 ```
 
 
-To create a wizard you must implement the `WizardPage` interface for each of the wizard pages:
+The `WizardPage` interface is quite an easy and straightforward one:
 
 ```java
 
