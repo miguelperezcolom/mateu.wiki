@@ -4,6 +4,10 @@ Mateu UIs are web applications, so all of the authentication mechanisms already 
 
 So, if you want to protect your whole UI, you only need to configure your http server or do it in the application server, whatever you prefer. 
 
+## Do it inside Mateu
+
+Please note that a default web filter is created for every Mateu UI. This web filter looks for an implementation of the `MateuSecuityManager` interface and, if found, will use it to validate your users. You can implement this interface by yourself or you can simply add the dependency for one of the provided implementations. More on this [below](#mateusecuritymanager). 
+
 ## Public and private parts inside the same UI
 
 If your Mateu UI has both public and private parts, then there are some things you should be aware of. The first thing is that you can use the `@Private` annotation to annotate all of the parts of your UI which are private:
@@ -34,9 +38,6 @@ The second thing you should be aware of is that Mateu will add a `Login` button 
 
 For a basic UI protection that should be enough. If you only want to separate public from private content you can simply mark whatever part of your UI as `@Private` and resolve the authentication outside of Mateu, by filtering the urls.
 
-#### Provided servlet filter
-
-Please note that a default web filter is created for every Mateu UI. This web filter looks for an implementation of the `MateuSecuityManager` interface and, if found, will use it to validate your users. You can implement this interface by yourself or you can simply add the dependency for one of the provided implementations. More on this [below](#mateusecuritymanager). 
 
 ## Authorization
 
