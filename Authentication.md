@@ -34,9 +34,9 @@ The second thing you should be aware of is that Mateu will add a `Login` button 
 
 For a basic UI protection that should be enough. If you only want to separate public from private content you can simply mark whatever part of your UI as `@Private` and resolve the authentication outside of Mateu, by filtering the urls.
 
-## Advanced protection
+## Authorization
 
-The third thing you should be aware of is that, if you want to show different menus or change some behaviors depending on the user roles, you should provide an implementation of the `MateuSecurityManager` interface. If you provide an implementaion you can start using the `@Private` annotation attributes for a fine graned access control. For instance:
+The third thing you should be aware of is that, if you want to show different menus or change some behaviors depending on the user roles (authorization), you should provide an implementation of the `MateuSecurityManager` interface. If you provide an implementaion you can start using the `@Private` annotation attributes for a fine graned access control. For instance:
 
 ```java
 
