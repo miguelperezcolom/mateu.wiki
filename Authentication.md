@@ -158,7 +158,7 @@ I have published some MateuSecurityManager implementations, so you do not actual
 - JAAS based
 - JPA based
 
-### Http Basic Authentication based
+#### Http Basic Authentication based
 
 Just add the dependency to your pom.xml:
 
@@ -174,7 +174,7 @@ Just add the dependency to your pom.xml:
 
 And configure basic http authentcation wherever (e.g. in your http server).
 
-### JAAS authentication based
+#### JAAS authentication based
 
 Just add the dependency to your pom.xml:
 
@@ -191,7 +191,7 @@ Just add the dependency to your pom.xml:
 And configure JAAS authentication in your servlet container.
 
 
-### JPA authentication based
+#### JPA authentication based
 
 Just add the dependency to your pom.xml:
 
