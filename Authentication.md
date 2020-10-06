@@ -166,7 +166,7 @@ Just add the dependency to your pom.xml:
 
     <dependency>
       <groupId>io.mateu</groupId>
-      <artifactId>security-jpa</artifactId>
+      <artifactId>security-httpbasic</artifactId>
       <version>1.0-SNAPSHOT</version>
     </dependency>
 
