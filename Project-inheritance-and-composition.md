@@ -43,7 +43,7 @@ It is a very easy to understand schema and you can build extremely complicated a
 
 ## Extending persistence units
 
-In order to extend persistence units Mateu MDD includes a maven plugin so you can create new persistence units from existing ones. You just need to include the following code in your pom.xml:
+In order to extend persistence units Mateu includes a maven plugin so you can create new persistence units from existing ones. You just need to include the following code in your pom.xml:
 
 ```xml
   <build>
