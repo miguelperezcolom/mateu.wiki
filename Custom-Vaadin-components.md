@@ -57,7 +57,7 @@ public class MyUI implements FieldBuilderProvider {
 
 ``` 
 
-### Embed in an editor
+### Embed it inside an editor
 
 If you want to embed any Vaadin component in your editor, you just need to create fields in your entity / pojo with the Vaadin component as type:
 
