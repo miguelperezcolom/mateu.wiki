@@ -28,7 +28,7 @@ Please note the `@Getter` and `@Setter` lombok annotations, as fields without ge
 
 As there are no `@MenuOption`, `@Submenu`, `@Home`, `@PrivateHome`, `@PublicHome` annotated fields in our `SimpleForm` class, Mateu understands that you want to publish a simple form in the `/form` url, and the header with the menus will be hidden. The form above would become something like this:
 
-AQUÍ UNA FOTO DEL FORMULARIO
+![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/form.jpg?raw=true)
 
 
 If you want to include the form as a menu option in a bigger application, you only need to put it as a `@MenuOption` annotated field like this:
