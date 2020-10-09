@@ -26,7 +26,7 @@ public class SimpleForm {
 
 Please note the `@Getter` and `@Setter` lombok annotations, as fields without getters will not be shown and fields without setters will not be editable.
 
-As there are no `@MenuOption`, `@Submenu`, `@Home`, `@PrivateHome`, `@PublicHome` Mateu understands that you want to publish a simple form in the `/form` url, and the header with the menus will be hidden. The form above would become something like this:
+As there are no `@MenuOption`, `@Submenu`, `@Home`, `@PrivateHome`, `@PublicHome` annotated fields in our `MyForm` class, Mateu understands that you want to publish a simple form in the `/form` url, and the header with the menus will be hidden. The form above would become something like this:
 
 AQUÍ UNA FOTO DEL FORMULARIO
 
