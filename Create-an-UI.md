@@ -52,7 +52,21 @@ public class MySimpleApp {
 
 More about authentication and authorization at [Authentication](https://github.com/miguelperezcolom/mateu-mdd/wiki/Authentication).
 
-Please note that you can publish as many UIs as you want as far as you provide different urls in the `path` attribute of the `@MateuUI` annotation. E.g. `@MateuUI(path = "")` , `@MateuUI(path = "/invoicing")`, `@MateuUI(path = "/users")`.
+Please note that you can publish as many UIs as you want as far as you provide different urls in the `path` attribute of the `@MateuUI` annotation. E.g. 👍 
+```java
+
+@MateuUI(path = "")
+public class MySimpleApp { }
+
+@MateuUI(path = "/invoices")
+public class InvoicesApp { }
+
+
+@MateuUI(path = "/sales")
+public class SalesApp { }
+
+
+```
 
 ## Add submenus
 
