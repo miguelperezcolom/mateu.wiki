@@ -1,6 +1,10 @@
 ## Maven and JDK >= 11 needed
 
-Mateu MDD needs maven and java 11. (para java11+ necesito resolver la dependencia a nashorn)
+Mateu needs maven and java 11.
+
+## Javascript engine available
+
+Mateu uses a javascript engine to some expressions inside some annotations (e.g. @VisibleIf, @EnabledIf, ...). Above java 11 you need to add a valid javascript engine to your project. Please read [https://michel-kraemer.github.io/citeproc-java/using/javascript-engines/](https://michel-kraemer.github.io/citeproc-java/using/javascript-engines/).
 
 ## Make parameter names visible
 
