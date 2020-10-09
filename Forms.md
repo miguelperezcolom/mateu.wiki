@@ -5,7 +5,8 @@ So, a form to send an email could be something like this:
 ```java
 
 @MateuUI(path = "/form")
-public class MyForm {
+@Getter@Setter
+public class SimpleForm {
 
     String email;
 
@@ -23,9 +24,9 @@ public class MyForm {
 
 ```
 
+Please note the @Getter and @Setter lombok annotations, as fields without getters will not be shown and fields without setters will not be editable.
 
-
-Which would become something like this:
+The form above would become something like this:
 
 AQUÍ UNA FOTO DEL FORMULARIO
 
