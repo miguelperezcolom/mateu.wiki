@@ -24,14 +24,14 @@ public class SimpleForm {
 
 ```
 
-Please note the @Getter and @Setter lombok annotations, as fields without getters will not be shown and fields without setters will not be editable.
+Please note the `@Getter` and `@Setter` lombok annotations, as fields without getters will not be shown and fields without setters will not be editable.
 
 The form above would become something like this:
 
 AQUÍ UNA FOTO DEL FORMULARIO
 
 
-If you want to include the form as a menu option in a bigger application, you only need to put it as a @MenuOption annotated field like this:
+If you want to include the form as a menu option in a bigger application, you only need to put it as a `@MenuOption` annotated field like this:
 
 ```java
 
