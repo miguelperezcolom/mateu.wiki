@@ -34,7 +34,7 @@ In order to open you Vaadin component you can return it from any field or method
 ```
 
 
-### Overwrite the `getFieldBuilder` method of your application
+### Implement the `FieldBuilderProvider`interface
 
 Do this if you want to change the **default** field builder for a field type for the whole application.  
 
