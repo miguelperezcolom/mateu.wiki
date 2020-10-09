@@ -11,8 +11,7 @@ mvn jetty:run -Djetty.port=8083
 Or the database url:
 
 ```
-mvn jetty:run \
--Djavax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/yourdatabase
+mvn jetty:run -Djavax.persistence.jdbc.url=jdbc:postgresql://localhost:5432/yourdatabase
 ```
 
 ## Using a properties file
