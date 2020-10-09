@@ -24,7 +24,9 @@ You can also use some annotations in your menu option declaration to change the 
 public class SimpleUI {
 
     @MenuOption
-    @FieldsFilter("name,age")
+    @FilterFields("name")
+    @Columns("id,name,age")
+    @EditableFileds("name,age")
     Class persons = Person.class;
 
 }
