@@ -4,6 +4,7 @@ So, a form to send an email could be something like this:
 
 ```java
 
+@MateuUI(path = "/form")
 public class MyForm {
 
     String email;
