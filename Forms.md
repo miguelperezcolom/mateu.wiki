@@ -30,3 +30,18 @@ The form above would become something like this:
 
 AQUÍ UNA FOTO DEL FORMULARIO
 
+
+If you want to include the form as a menu option in a bigger application, you only need to put it as a @MenuOption annotated field like this:
+
+```java
+
+@MateuUI(path = "")
+public class SimpleUI {
+
+    @MenuOption
+    MyForm sendEmail;
+
+}
+
+```
+
