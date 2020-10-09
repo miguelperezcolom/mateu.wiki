@@ -3,7 +3,7 @@ You can integrate your own [Vaadin components](https://vaadin.com/docs/v8/index.
 You have several ways to use your own native Vaadin components:
 
 - use the `@FieldBuilder` annotation
-- make your UI implement the `FieldBuilderProvider`interface
+- make your UI implement the `FieldBuilderProvider` interface
 - embed it in an editor 
 
 ### Annotate your field with @FieldBuilder
@@ -34,7 +34,7 @@ In order to open you Vaadin component you can return it from any field or method
 ```
 
 
-### Implement the `FieldBuilderProvider`interface
+### Implement the `FieldBuilderProvider` interface
 
 Do this if you want to change the **default** field builder for a field type for the whole application.  
 
