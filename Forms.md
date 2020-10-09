@@ -23,33 +23,7 @@ public class MyForm {
 
 ```
 
-Which we could publish in this way:
 
-```java
-
-@MateuUI(path = "")
-public class SimpleUI {
-
-    @MenuOption
-    MyForm senEmail;
-
-}
-
-```
-
-Or this way:
-
-```java
-
-@MateuUI(path = "")
-public class SimpleUI {
-
-    @Home
-    MyForm senEmail;
-
-}
-
-```
 
 Which would become something like this:
 
