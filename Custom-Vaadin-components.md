@@ -1,4 +1,4 @@
-You can integrate your own Vaadin components inside a Mateu application. Any class which extends Vaadin's Component class can be shown.
+You can integrate your own [Vaadin components](https://vaadin.com/docs/v8/index.html) inside a Mateu application. Any class which extends Vaadin's Component class can be shown.
 
 You have several ways to use your own native Vaadin components:
 
