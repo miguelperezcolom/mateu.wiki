@@ -8,11 +8,9 @@ This chapter focuses on the second point.
 
 ## The simplest case
 
-Your application can be just a class with methods that you want to expose.
+Building an UI with Mateu is so easy as creating a class and adding some annotations. Your ui can be a simple form or it can be a full application with menus, and submenus. If you only want to create a form please visit [Forms](Forms). If you want to create an app with menus, home, etc please keep reading.
 
-If this is your case, you could simply extend the `MateuUI` class and annotate the fields and methods you want to publish.
-
-This is an example:
+Creating an UI with Mateu is so easy as this:
 
 ```java
 
