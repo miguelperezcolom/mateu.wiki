@@ -4,7 +4,7 @@ You have several ways to use your own native Vaadin components:
 
 - use the `@FieldBuilder` annotation
 - make your UI implement the `FieldBuilderProvider` interface
-- embed it in an editor 
+- embed it inside an editor 
 
 ### Annotate your field with @FieldBuilder
 
