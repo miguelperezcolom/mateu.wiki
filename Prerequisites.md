@@ -1,6 +1,6 @@
 ## Maven and JDK >= 11 needed
 
-Mateu needs maven and java 11.
+Mateu needs maven and java 11+.
 
 ## Javascript engine available
 
