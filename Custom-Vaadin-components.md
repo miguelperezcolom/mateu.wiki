@@ -3,8 +3,7 @@ You can integrate your own [Vaadin components](https://vaadin.com/docs/v8/index.
 You have several ways to use your own native Vaadin components:
 
 - use the `@FieldBuilder` annotation
-- return it from a published method call
-- overwrite the `getFieldBuilder` method of your application
+- make your UI implement the `FieldBuilderProvider`interface
 - embed it in an editor 
 
 ### Annotate your field with @FieldBuilder
@@ -44,14 +43,14 @@ Do this if you want to change the **default** field builder for a field type for
 /**
  * Created by miguel on 3/1/17.
  */
-public class ERPApp extends BaseMDDApp {
+public class MyUI implements FieldBuilderProvider {
 
     // here your app stuff
 
     @Override
-    public AbstractFieldBuilder getFieldBuilder(FieldInterfaced field) {
+    public IFieldBuilder getFieldBuilder(FieldInterfaced field) {
         if (FareValue.class.equals(field.getType())) return new FareValueFieldBuilder();
-        else return super.getFieldBuilder(field); // remember to call the super method ;)
+        else return null;
     }
 }
 
