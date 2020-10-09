@@ -6,9 +6,11 @@ As we pointed out in the previous chapter, for creating a mateu-mdd application 
 This chapter focuses on the second point.
 
 
-## The simplest case
+## The basic usage
 
-Building an UI with Mateu is so easy as creating a class and adding some annotations. Your ui can be a simple form or it can be a full application with menus, and submenus. If you only want to create a form please visit [Forms](Forms). If you want to create an app with menus, home, etc please keep reading.
+Building an UI with Mateu is so easy as creating a class and adding some annotations. 
+
+Your ui can be a simple form or it can be a full application with menus, and submenus. If you only want to create a form please visit [Forms](Forms). If you want to create an app with menus, home, etc please keep reading.
 
 Creating an UI with Mateu is so easy as this:
 
