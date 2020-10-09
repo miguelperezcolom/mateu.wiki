@@ -43,6 +43,7 @@ Do this if you want to change the **default** field builder for a field type for
 /**
  * Created by miguel on 3/1/17.
  */
+@MateuUI(path = "")
 public class MyUI implements FieldBuilderProvider {
 
     // here your app stuff
