@@ -19,7 +19,7 @@ Mateu artifacts are available at a private maven repository, so you need to add 
 
 ## Javascript engine available
 
-Mateu uses a javascript engine to evaluate some expressions inside some annotations (e.g. @VisibleIf, @EnabledIf, ...). Please be aware that **above java 11** you need to explicitely add a valid javascript engine to your project. Please read [https://michel-kraemer.github.io/citeproc-java/using/javascript-engines/](https://michel-kraemer.github.io/citeproc-java/using/javascript-engines/).
+Mateu uses a javascript engine to evaluate some expressions inside some annotations (e.g. `@VisibleIf`, `@EnabledIf`, ...). Please be aware that **above java 11** you need to explicitely add a valid javascript engine to your project. Please read [https://michel-kraemer.github.io/citeproc-java/using/javascript-engines/](https://michel-kraemer.github.io/citeproc-java/using/javascript-engines/).
 
 ## Make parameter names visible
 
