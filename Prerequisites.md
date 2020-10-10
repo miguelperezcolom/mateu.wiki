@@ -2,6 +2,21 @@
 
 Mateu needs maven and java 11+.
 
+## Add Mateu repository to your pom
+
+Mateu artifacts are available at a private maven repository, so you need to add the repository to your pom.xml:
+
+```xml
+
+  <repositories>
+    <repository>
+      <id>mateu-central</id>
+      <url>http://nexus.mateu.io/repository/mateu-central</url>
+    </repository>
+  </repositories>
+
+```
+
 ## Javascript engine available
 
 Mateu uses a javascript engine to evaluate some expressions inside some annotations (e.g. @VisibleIf, @EnabledIf, ...). Please be aware that **above java 11** you need to explicitely add a valid javascript engine to your project. Please read [https://michel-kraemer.github.io/citeproc-java/using/javascript-engines/](https://michel-kraemer.github.io/citeproc-java/using/javascript-engines/).
