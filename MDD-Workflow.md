@@ -8,8 +8,6 @@ This is the first step. The only thing you have to do is to create a class and a
 
 ```java
 
-...
-
 @MateuUI(path = "")
 public class MyUI {
 
