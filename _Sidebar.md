@@ -9,7 +9,7 @@
   - [MDD Workflow](MDD-Workflow)
   - [Create your model](Create-your-model)
   - [Create an UI](Create-an-UI)
-  - [Java-UI mapping *](Java-UI-mapping)
+  - [Java-UI mapping](Java-UI-mapping)
   - [List views](Views)
   - [Forms](Forms)
   - [Wizards](Wizards)
