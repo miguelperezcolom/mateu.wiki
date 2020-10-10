@@ -40,7 +40,19 @@ In this chapter we will see all of the use cases for UI component inference from
 
 ## Limit possible values
 
+You can limit the possible values for any reference field, like below:
 
+```java
+
+    private Student student;
+
+    public DataProvider getStudentDataProvider() {
+        return new ListDataProvider(
+             // get a list of students from wherever
+          );
+    }
+
+```
 
 ## Change inference
 @Help
