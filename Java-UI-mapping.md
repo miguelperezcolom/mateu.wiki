@@ -5,7 +5,8 @@ In this chapter we will see all of the use cases for UI component inference from
 <table>
   <tr><th>Java code</th><th>UI component</th></tr>
   <tr><td colspan="2"><h3>00. UI</h3></td></tr>
-  <tr><td><b>UI</b>. E.g.<code language="java">@MateuUI(path="")</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field15.png?raw=true" width="389"></p></td></tr>
+  <tr><td><b>App</b>. E.g.<code language="java">@MateuUI(path="") public class ComplexUI {}</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field15.png?raw=true" width="389"></p></td></tr>
+  <tr><td><b>Form</b>. E.g.<code language="java">@MateuUI(path="/form") public class SimpleForm {}</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field17.png?raw=true" width="389"></p></td></tr>
   <tr><td><b>Class field</b>. E.g.<code language="java">Class students = Student.class</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field16.png?raw=true" width="389"></p></td></tr>
   <tr><td colspan="2"><h3>01. Basic fields</h3></td></tr>
   <tr><td><b>String field</b>. E.g.<code language="java">String name</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field01.png?raw=true" width="389"></p></td></tr>
