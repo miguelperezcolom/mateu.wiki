@@ -3,9 +3,19 @@
 Obviously you need a valid spring boot project, with Web enabled. If not, you should go to [Spring Boot Initializr](https://start.spring.io/) and create a new project with the Web dependency.
 
 
-## Step 2: Add Mateu dependency
+## Step 2: Add Mateu dependency and repository
 
 ```xml
+
+<repositories>
+  <repository>
+    <id>mateu-central</id>
+    <url>http://nexus.mateu.io/repository/mateu-central</url>
+  </repository> 
+</repositories>
+
+...
+
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>mdd-springboot</artifactId>
