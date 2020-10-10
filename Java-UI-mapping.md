@@ -8,19 +8,13 @@ In this chapter we will see all of the use cases for UI component inference from
   <tr><td><b>String field</b>. E.g.<code language="java">String name</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field01.png?raw=true" width="389"></p></td></tr>
   <tr><td><b>@TextArea String field</b>. E.g.<code language="java">String commentOnClassification</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field07.png?raw=true" width="434"></p></td></tr>
   <tr><td><b>int | long | float | double field</b>. E.g. <code language="java">int age</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field02.png?raw=true" width="118"></p></td></tr>
-  <tr><td><b>Integer | Long | Float | Double field</b>. E.g. <code language="java">Double value</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field02.png?raw=true" width="118"></p></td></tr>
+  <tr><td><b>Integer | Long | Float | Double field</b>. E.g. <code language="java">Integer maximumAllowedRatio</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field13.png?raw=true" width="118"></p></td></tr>
   <tr><td><b>boolean | Boolean field</b>. E.g. <code language="java">boolean parentsAuthorization</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field04.png?raw=true" width="155"></p></td></tr>
   <tr><td><b>Enumeration field</b>. E.g. <code language="java">GradeValue averageGrade</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field05.png?raw=true" width="170"></p></td></tr>
 
 
   <tr><td colspan="2"><h3>02. Reference fields</h3></td></tr>
-  <tr><td><b>One to one</b>. E.g. <code language="java"></code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field06.png?raw=true" width="226"></p><!--
-<h5>Directionality</h5>
-<table>
-<tr><td>Unidirectional</td><td></td></tr>
-<tr><td>Bidirectional</td><td></td></tr>
-<tr><td>Cascade</td><td></td></tr>
-</table>-->
+  <tr><td><b>One to one</b>. E.g. <code language="java"></code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field06.png?raw=true" width="226"></p>
 <h5>Behavior</h5>
 <table>
 <tr><td>@UseIdToSelect</td><td></td></tr>
