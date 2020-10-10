@@ -27,7 +27,6 @@ You just need to add a menu option to open a complete CRUD for your JPA entities
 
 ```java
 
-...
 
 @MateuUI(path = "")
 public class MyUI{
