@@ -45,4 +45,4 @@ In this chapter we will see all of the use cases for UI component inference from
 
 ### Change default component
 
-A nivel de clase y a nivel de UI
+You can change the default Vaadin component for any field. Just check [Vaadin components](Custom-Vaadin-components).
