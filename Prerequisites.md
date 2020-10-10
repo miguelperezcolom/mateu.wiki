@@ -1,6 +1,6 @@
-## Maven and JDK >= 11 needed
+## Maven and JDK >= 1.8 needed
 
-Mateu needs maven and java 11+.
+Mateu needs maven and java 1.8+.
 
 ## Add Mateu repository to your POM
 
