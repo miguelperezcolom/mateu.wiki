@@ -2,14 +2,24 @@
 
 Obviously you need a valid java web project.
 
-## Step 2: Add Mateu dependency
+## Step 2: Add Mateu dependency and repository
 
 ```xml
-    <dependency>
-      <groupId>io.mateu</groupId>
-      <artifactId>mdd-j2ee</artifactId>
-      <version>${mateu.version}</version>
-    </dependency>
+
+<repositories>
+  <repository>
+    <id>mateu-central</id>
+    <url>http://nexus.mateu.io/repository/mateu-central</url>
+  </repository> 
+</repositories>
+
+...
+
+<dependency>
+  <groupId>io.mateu</groupId>
+  <artifactId>mdd-j2ee</artifactId>
+  <version>${mateu.version}</version>
+</dependency>
 
 ```
 
