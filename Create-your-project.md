@@ -2,7 +2,7 @@
 
 Mateu MDD can run in a Java SE, J2EE or SpringBoot application context.
 
-Along this chapter we will be reviewing the Java SE use case. For Spring Boot fans please visit [Use inside Spring Boot projects](Use-inside-Spring-Boot-projects) and, if you want to use Mateu in an existing java web prject please visit [Use inside J2EE projects](Use-inside-J2EE-projects).
+Along this chapter we will be reviewing how to create a Java SE web project which already includes Mateu and JPA. For Spring Boot fans please visit [Use inside Spring Boot projects](Use-inside-Spring-Boot-projects) and, if you want to use Mateu in an existing java web prject please visit [Use inside J2EE projects](Use-inside-J2EE-projects).
 
 # Create you project (Java SE option)
 
