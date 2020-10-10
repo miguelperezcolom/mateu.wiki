@@ -55,9 +55,8 @@ You can limit the possible values for any reference field, like below:
 ```
 
 ## Change inference
-@Help
-@Output
-...
+
+You can change the default behavior of the fields with annotations like `@Help`, `@Output` and simmilar. You can check the full list of annotations [here](Supported-annotations-list).
 
 ### Change default component
 
