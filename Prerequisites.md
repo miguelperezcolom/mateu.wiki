@@ -2,7 +2,7 @@
 
 Mateu needs maven and java 11+.
 
-## Add Mateu repository to your pom
+## Add Mateu repository to your POM
 
 Mateu artifacts are available at a private maven repository, so you need to add the repository to your pom.xml:
 
