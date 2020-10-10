@@ -43,6 +43,6 @@ In this chapter we will see all of the use cases for UI component inference from
 @Output
 ...
 
-## Change default component
+### Change default component
 
 A nivel de clase y a nivel de UI
