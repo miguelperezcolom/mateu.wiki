@@ -14,6 +14,7 @@ public class MyUI extends MateuUI {
 
 You just need to take into account that your theem should extend the `mateu` theme, unless you want to view strange things ;)
 
+
 ```scss
 
 @import "../mateu/mateu.scss";
@@ -30,3 +31,15 @@ You just need to take into account that your theem should extend the `mateu` the
 You can find a complete explanation of Vaadin Themes [here](https://vaadin.com/docs/v8/framework/themes/themes-overview.html).
 
 Mateu theme simply extends the Vaadin [Valo theme](https://vaadin.com/docs/v8/framework/themes/themes-valo.html), so all of the variables and configuration that you can use with the [Valo theme](https://vaadin.com/docs/v8/framework/themes/themes-valo.html) can also be used inside your theme.
+
+## Typical customizations
+
+There are some things you would surely want to customize, when creating your Mateu UIs. Let's check them.
+
+### Favicon
+
+### Header image
+
+### Header background color
+
+
