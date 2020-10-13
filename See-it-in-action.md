@@ -1,6 +1,6 @@
 They say it's better one image than 1000 words:
 
-![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateumdd.gif?raw=true)
+![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateumddv2.gif?raw=true)
 
 
 
