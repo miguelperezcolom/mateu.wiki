@@ -4,7 +4,7 @@ These are the typical steps for creating a UI with Mateu. It goes from the most 
 
 ### Create your UI
 
-This is the first step. The only thing you have to do is to create a class and annotate it wit the `@MateuUI` annotation.
+This is the first step. The only thing you have to do is to create a class and annotate it wit the `@MateuUI` annotation:
 
 ```java
 
