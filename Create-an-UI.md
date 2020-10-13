@@ -111,6 +111,11 @@ public class MySimpleApp {
 
 ```
 
+The typical aspect of the menu bar is like this:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/header_simple.png?raw=true" width="973"/></p>
+
+
 
 You can do a lot more things with Mateu MDD, but here we are just opening your appetite ;)
 
@@ -164,6 +169,15 @@ public class FinancialArea {
 }
 
 ```
+
+This is the typical header with areas:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/header_complex.png?raw=true" width="971"/></p>
+
+And this is what happens when you clic on the area icon or area name:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/changearea.png?raw=true" width="976"/></p>
+
 
 ## UI components
 
