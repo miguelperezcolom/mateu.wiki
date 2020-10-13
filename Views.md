@@ -14,6 +14,15 @@ public class SimpleUI {
 
 ```
 
+That single line of code will result in a list view like this:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/crud01.png?raw=true" width="700"/></p>
+
+And, when we clic on a row, in an editor like this:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/crud02.png?raw=true" width="700"/></p>
+
+
 Mateu will use java reflection to infer the filters, columns and list related actions which will be shown to the user. Mateu will also use java reflection to infer the form fields and form related actions which will be shown when the user wants to create or edit an entity. You can use [annotate](Supported-annotations-list) your entity class if you want to slightly override the default behavior of Mateu.
 
 You can also use some annotations in your menu option declaration to change the default behavior of Mateu:
