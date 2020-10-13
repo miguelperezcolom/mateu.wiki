@@ -26,6 +26,11 @@ public class MySimpleApp {
 
 ```
 
+It woudl result in something like this:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ui01.png?raw=true" width="1105"/></p>
+
+
 If you want to let you users maintain any of your JPA entities you can tell Mateu MDD to expose a CRUD as follows:
 
 ```java
