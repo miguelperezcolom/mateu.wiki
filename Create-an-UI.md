@@ -176,7 +176,7 @@ This is the typical header with areas:
 
 And this is what happens when you clic on the area icon or area name:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/changearea.png?raw=true" width="976"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/changeareav2.png?raw=true" width="1021"/></p>
 
 
 ## UI components
