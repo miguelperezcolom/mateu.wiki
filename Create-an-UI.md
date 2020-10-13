@@ -111,7 +111,7 @@ public class MySimpleApp {
 
 ```
 
-The typical aspect of the menu bar is like this:
+The typical aspect of the menu bar is like this, showing the app name and the menu options:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/header_simple.png?raw=true" width="973"/></p>
 
