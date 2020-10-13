@@ -55,6 +55,16 @@ The user will navigate through the wizard pages until `hasNext()` returns `false
 
 And that's all.
 
+This would an example of the first page of a wizard:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/wizard01.png?raw=true" width="600"/></p>
+
+
+And this couls the an example of the last page of a wizard:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/wizard02.png?raw=true" width="600"/></p>
+
+
 I use them for example to let the users confirm a booking, so 
 
 - the user first tells me when and where he wants to go for holidays
