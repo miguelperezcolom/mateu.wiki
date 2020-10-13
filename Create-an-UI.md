@@ -170,11 +170,11 @@ public class FinancialArea {
 
 ```
 
-This is the typical header with areas:
+This is the typical header with areas, which shows the current area and its menus:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/header_complex.png?raw=true" width="971"/></p>
 
-And this is what happens when you clic on the area icon or area name:
+And this is what happens when you clic on the area icon or area name, so a window pop ups to let us choose which area we want to change to:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/changeareav2.png?raw=true" width="1021"/></p>
 
