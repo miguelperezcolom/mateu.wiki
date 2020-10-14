@@ -26,9 +26,17 @@ public class MySimpleApp {
 
 ```
 
-It woudl result in something like this:
+It would result in something like this:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ui01.png?raw=true" width="800"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ui01.png?raw=true" width="600"/></p>
+
+
+And remember it's fully responsive:
+
+<p align="center"><table align="center" border=0 width=600>
+<tr><td><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mobile01.png?raw=true" width="300"/></td><td></td><td><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mobile02.png?raw=true" width="300"/></td></tr>
+<tr><td align="center">As seen on mobile</td><td></td><td align="center">Menu opened on mobile</td></tr></table></p>
+
 
 
 If you want to let you users maintain any of your JPA entities you can tell Mateu MDD to expose a CRUD as follows:
