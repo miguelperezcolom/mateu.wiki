@@ -196,6 +196,24 @@ And this is what happens when you clic on the area icon or area name, so a windo
 
 Your UI menu options can be use by the user to open a [crud view](Views) to maintain your entities, a [form](Forms) to trigger some logic, or get some data (perhaps in the form of a file to be downloaded). We can also use them to open any [Vaadin component](Custom-Vaadin-components) so, in fact, there is no limit in what we can show to the user.
 
+## Read request parameters
+
+If you want to read the request parameters to instantiate your UI you only have to create a contructor with an HttpServletRequest as parameter:
+
+```java
+
+@MateuUI(path = "")
+public class SimpleUI {
+
+    public SimpleUI(HttpServletRequest request) {
+        // use request parameters and attributes for UI initialization
+    }
+
+
+
+}
+
+```
 
 
 ***
