@@ -1,12 +1,12 @@
 Here we will check how to deal with authentication and authorization for your UI.
 
-## Do it outside of Mateu
+# Do it outside of Mateu
 
 Mateu UIs are web applications, so all of the authentication mechanisms already available (http basic authentication, JAAS web filters, ...) can be used with Mateu UIs and you can do all of the authentication configuration out of Mateu. 
 
 So, if you want to protect your UI in an authenticated or not mode (without roles), you only need to configure your http server or do it in the application server, whatever you prefer.
 
-## Do it inside Mateu
+# Do it inside Mateu
 
 Please note that a default web filter is created for every Mateu UI. This web filter looks for an implementation of the `MateuSecurityManager` interface and, if found, will use it to validate your users. You can implement this interface by yourself or you can simply add the dependency for one of the provided implementations. More on this [below](#mateusecuritymanager). 
 
