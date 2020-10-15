@@ -17,7 +17,7 @@
   - [Dynamic UI](Dynamic-UI)
   - [Themes](Themes)
   - [**Vaadin** components](Custom-Vaadin-components)
-  - [Authentication](Authentication)
+  - [Auth](Authentication)
   - [I18n](I18n)
   - [Project composition](Project-inheritance-and-composition)
   - [Deploy your app](Deploy-your-app)
