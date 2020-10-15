@@ -86,7 +86,7 @@ org.example.FakeMateuSecurityManagerImpl
 
 I have published some MateuSecurityManager implementations, so you do not actually need to write code. At the current time there are 3 available implementations:
 
-- Htpaswd file based
+- Htpasswd file based
 - JPA based
 
 #### Htpasswd file based
