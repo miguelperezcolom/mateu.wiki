@@ -86,13 +86,14 @@ org.example.FakeMateuSecurityManagerImpl
 
 I have published some MateuSecurityManager implementations, so you do not actually need to write code. At the current time there are 3 available implementations:
 
-- Http Basic Authentication based
-- JAAS based
+- Htpaswd file based
 - JPA based
 
 #### Htpasswd file based
 
-Just add the dependency to your pom.xml:
+Here you should provide a htpasswd formatted file with your usernames and their encrypted passwords. You should use the `htpasswd` tool to create the file.
+
+In order to enable it, just add the dependency to your pom.xml:
 
 ```xml
 
@@ -109,7 +110,9 @@ Create an htpasswd file and provide its path with and `htpasswd` java property. 
 
 #### JPA authentication based
 
-Just add the dependency to your pom.xml:
+Here soem authentication related entities are created, so users and passwords are kept in the database.
+
+In order to enable it, just add the dependency to your pom.xml:
 
 ```xml
 
@@ -121,4 +124,4 @@ Just add the dependency to your pom.xml:
 
 ```
 
-And add the entities to your persistence.xml file, or add the package xxx to your SpringBoot scan.
+And add the entities under the `io.mateu.mdd.core.model` package to your persistence.xml file, or add the package `io.mateu.mdd.core.model` to your SpringBoot scan.
