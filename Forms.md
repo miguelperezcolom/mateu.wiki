@@ -67,3 +67,6 @@ public class SimpleForm {
 
 ```
 
+So you can later do something like this:
+
+`http://localhost:8080/form?email=hola`
