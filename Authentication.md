@@ -74,84 +74,7 @@ As I said, you can provide an implementation of the `MateuSecurityManager` inter
 - create a `META-INF/services/io.mateu.security.MateuSecurityManager` file which points to your implementation class
 
 
-This could be a sample implementation of the `MateuSecurityManager` interface:
-
-```java
-
-public class FakeMateuSecurityManagerImpl implements MateuSecurityManager {
-
-    @Override
-    public boolean validate(javax.servlet.http.HttpSession httpSession, String login, String password) 
-      throws Throwable {
-        if (!"admin".equalsIgnoreCase(login)) throw new Exception("Invalid user");
-        if (!"1".equalsIgnoreCase(password)) throw new Exception("Invalid password");
-        httpSession.setAttribute("__user", new UserPrincipal() {
-            @Override
-            public String getLogin() {
-                return login;
-            }
-
-            @Override
-            public List<String> getRoles() {
-                return new ArrayList<>();
-            }
-
-            @Override
-            public String getName() {
-                return "Mateu";
-            }
-
-            @Override
-            public String getEmail() {
-                return "test@test.ss";
-            }
-
-            @Override
-            public IResource getPhoto() {
-                return null;
-            }
-        });
-        return true;
-    }
-
-    @Override
-    public String getName(javax.servlet.http.HttpSession httpSession) {
-        return "Mateu";
-    }
-
-    @Override
-    public UserPrincipal getPrincipal(javax.servlet.http.HttpSession httpSession) {
-        return (UserPrincipal) httpSession.getAttribute("__user");
-    }
-
-    @Override
-    public void set(javax.servlet.http.HttpSession httpSession, String name) {
-
-    }
-
-    @Override
-    public boolean check(javax.servlet.http.HttpSession httpSession, Private annotation) {
-        return false;
-    }
-
-    @Override
-    public boolean isProfileAvailable(javax.servlet.http.HttpSession httpSession) {
-        return false;
-    }
-
-    @Override
-    public Object getProfile(javax.servlet.http.HttpSession httpSession) {
-        return null;
-    }
-
-    @Override
-    public String recoverPassword(javax.servlet.http.HttpSession httpSession, String nameOrEmail) {
-        return null;
-    }
-}
-
-```
-
+For a sample implementation of the `MateuSecurityManager` interface please look at [https://github.com/miguelperezcolom/mateu-security/blob/master/fake/src/main/java/io/mateu/security/fake/FakeMateuSecurityManagerImpl.java](https://github.com/miguelperezcolom/mateu-security/blob/master/fake/src/main/java/io/mateu/security/fake/FakeMateuSecurityManagerImpl.java).
 
 And this would be the content of our `META-INF/services/io.mateu.security.MateuSecurityManager` file:
 
@@ -167,7 +90,7 @@ I have published some MateuSecurityManager implementations, so you do not actual
 - JAAS based
 - JPA based
 
-#### Http Basic Authentication based
+#### Htpasswd file based
 
 Just add the dependency to your pom.xml:
 
@@ -175,29 +98,13 @@ Just add the dependency to your pom.xml:
 
     <dependency>
       <groupId>io.mateu</groupId>
-      <artifactId>security-httpbasic</artifactId>
+      <artifactId>security-htpasswd</artifactId>
       <version>1.0-SNAPSHOT</version>
     </dependency>
 
 ```
 
-And configure basic http authentcation wherever (e.g. in your http server).
-
-#### JAAS authentication based
-
-Just add the dependency to your pom.xml:
-
-```xml
-
-    <dependency>
-      <groupId>io.mateu</groupId>
-      <artifactId>security-jaas</artifactId>
-      <version>1.0-SNAPSHOT</version>
-    </dependency>
-
-```
-
-And configure JAAS authentication in your servlet container.
+Create an htpasswd file and provide its path with and `htpasswd` java property. E.g. `java -Dhtpasswd=<path to your htpasswd file> ...`. Please note that the htpasswd file could also be in the classpath, and the `htpasswd` property woudl be it's route inside the classpath.
 
 
 #### JPA authentication based
