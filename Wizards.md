@@ -76,11 +76,11 @@ If you want to read the request parameters to instantiate your UI you only have 
 public class MyWizardPage1 implements WizardPage {
 
     public MyWizardPage1(HttpServletRequest request) {
-        email = request.getParameter("email");
+        name= request.getParameter("name");
     }
 
 
-    String email;
+    String name;
 
 
 
@@ -90,7 +90,7 @@ public class MyWizardPage1 implements WizardPage {
 
 So you can later do something like this:
 
-`http://localhost:8080/wizard?email=hola`
+`http://localhost:8080/wizard?name=Mateu`
 
 
 
