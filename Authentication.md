@@ -2,7 +2,7 @@
 
 Mateu UIs are web applications, so all of the authentication mechanisms already available (http basic authentication, JAAS web filters, ...) can be used with Mateu UIs and you can do all of the authentication configuration out of Mateu. 
 
-So, if you want to protect your whole UI, you only need to configure your http server or do it in the application server, whatever you prefer. 
+So, if you want to protect your UI in an authenticated or not mode (without roles), you only need to configure your http server or do it in the application server, whatever you prefer.
 
 ## Do it inside Mateu
 
