@@ -60,19 +60,37 @@ This would an example of the **first page** of a wizard:
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/wizard01.png?raw=true" width="600"/></p>
 
 
-And this couls the an example of the **last page** of a wizard:
+And this could the an example of the **last page** of a wizard:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/wizard02.png?raw=true" width="600"/></p>
 
 
-I use them for example to let the users confirm a booking, so 
+## Read request parameters
 
-- the user first tells me when and where he wants to go for holidays
-- in the following step I show the list of available hotels and he can choose one of them
-- in the following step I show the list of available rooms fo this hotel, so he can choose
-- in the following step he fills some data and chooses to confirm the booking
+If you want to read the request parameters to instantiate your UI you only have to create a contructor with an HttpServletRequest as parameter:
 
- 
+```java
+
+@MateuUI(path = "/wizard")
+@Getter@Setter
+public class MyWizardPage1 implements WizardPage {
+
+    public MyWizardPage1(HttpServletRequest request) {
+        email = request.getParameter("email");
+    }
+
+
+    String email;
+
+
+
+}
+
+```
+
+So you can later do something like this:
+
+`http://localhost:8080/wizard?email=hola`
 
 
 
