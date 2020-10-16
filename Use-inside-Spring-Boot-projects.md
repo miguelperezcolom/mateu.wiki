@@ -1,6 +1,6 @@
 ## Step 1: Have an Spring Boot web project
 
-Obviously you need a valid spring boot project, with Web and Data-JPA enabled. If not, you should go to [Spring Boot Initializr](https://start.spring.io/) and create a new project with the Web and the Data-JPA dependency.
+Obviously you need a valid spring boot project, with **Web** and **Data JPA** enabled. If not, you should go to [Spring Boot Initializr](https://start.spring.io/) and create a new project with the **Web** and the **Data JPA** dependency.
 
 
 ## Step 2: Add Mateu dependency and repository
