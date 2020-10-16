@@ -1,6 +1,6 @@
 ## Choose among Java SE, J2EE or Springboot
 
-Mateu MDD can run in a Java SE, J2EE or SpringBoot application context. The main difference is that while in the SE option you would let Mateu add all the JPA stuff, in the SpringBoot and J2EE options the JPA engine is already provided.
+Mateu MDD can run in a Java SE, J2EE or SpringBoot application context. The main difference is that while in the SE option you would let Mateu add all the JPA related stuff, in the SpringBoot and J2EE options the JPA engine is already provided.
 
 Along this chapter we will be reviewing how to create a Java SE web project which already includes Mateu and JPA. For Spring Boot fans please visit [Use inside Spring Boot projects](Use-inside-Spring-Boot-projects) and, if you want to use Mateu in an existing java web prject please visit [Use inside J2EE projects](Use-inside-J2EE-projects).
 
