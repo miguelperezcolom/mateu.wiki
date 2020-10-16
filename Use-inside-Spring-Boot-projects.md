@@ -24,28 +24,8 @@ Obviously you need a valid spring boot project, with Web enabled. If not, you sh
 
 ```
 
-## Step 3: Add io.mateu.mdd.springboot to your components scan
 
-Just add the `scanBasePackages`attribute for the `@SpringBootApplication` annotation, with your base package and `io.mateu.mdd.springboot`, like below:
-
-```java
-package com.example.demo;
-
-import org.springframework.boot.SpringApplication;
-import org.springframework.boot.autoconfigure.SpringBootApplication;
-
-@SpringBootApplication(scanBasePackages = {"com.example.demo", "io.mateu.mdd.springboot"})
-public class DemoApplication {
-
-	public static void main(String[] args) {
-		SpringApplication.run(DemoApplication.class, args);
-	}
-
-}
-
-```
-
-## Step 4: Create your Mateu UIs like always
+## Step 3: Create your Mateu UIs like always
 
 Nothing special is required.
 
