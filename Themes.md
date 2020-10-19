@@ -94,7 +94,7 @@ And place your css file in the classpath, in the folder `/VAADIN`. An example `/
 
 ```css
 
-.mateu .maincomponent .mateu-header {
+body .mateu .maincomponent .mateu-header {
     background-color: green;
 }
 
