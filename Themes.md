@@ -49,7 +49,17 @@ public class MyUI {
 
 ```
 
-You can also place the icon inside the classpath, in the `/VAADIN` folder and use relative paths like this: `images/html5.svg`.
+You can also place the icon inside the classpath, in the `/VAADIN` folder and use relative paths like this: `images/html5.svg`. In this case the java code would be like this:
+
+```java
+
+@MateuUI(path = "", favIcon = "images/html5.svg")
+public class MyUI {
+
+}
+
+```
+
 
 ### Header image
 
