@@ -38,8 +38,57 @@ There are some things you would surely want to customize, when creating your Mat
 
 ### Favicon
 
+Changing the favIcon is as simple as this:
+
+```java
+
+@MateuUI(path = "", favIcon = "https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg")
+public class MyUI {
+
+}
+
+```
+
+You can also place the icon inside the classpath, in the `/VAADIN` folder and use relative paths like this: `images/html5.svg`.
+
 ### Header image
 
+Changing the favIcon is as simple as this:
+
+```java
+
+@MateuUI(path = "", logo = "https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg")
+public class MyUI {
+
+}
+
+```
+
+You can also place the icon inside the classpath, in the `/VAADIN` folder and use relative paths like this: `images/html5.svg`.
+
+
 ### Header background color
+
+For changing the header background color (or any css style, indeed) you only have to add your own css in this way:
+
+```java
+
+@MateuUI(path = "", stylesheets = "estilo.css")
+public class MyUI {
+
+}
+
+```
+
+And place your css file in the classpath, in the folder `/VAADIN`. An example `/VAADIN/estilo.css` for changing the header background color could be like this:
+
+```css
+
+.mateu .maincomponent .mateu-header {
+    background-color: green;
+}
+
+```
+
 
 
