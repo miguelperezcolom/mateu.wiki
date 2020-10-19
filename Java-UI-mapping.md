@@ -34,7 +34,7 @@ In this chapter we will see all of the use cases for UI component inference from
   <tr><td><b>boolean[] field</b>. E.g. <code language="java">boolean[] officeDays</code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field14.png?raw=true" width="109"></p></td></tr>
 
 
-  <tr><td><b>Collection fields</b>. E.g. <code language="java"></code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field12.png?raw=true" width="566"></p><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field09.png?raw=true" width="204"></p></td></tr>
+  <tr><td><b>Collection fields</b>. E.g. <code language="java"></code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field12.png?raw=true" width="566"></p><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field19.png?raw=true" width="223"></p></td></tr>
   <tr><td><b>Map fields</b>. E.g. <code language="java"></code></td><td><p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/field08.png?raw=true" width="566"></p></td></tr>
 </table>
 
