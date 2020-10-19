@@ -2,20 +2,6 @@
 
 Mateu needs maven and java 1.8+.
 
-## Add Mateu repository to your POM
-
-Mateu artifacts are available at a private maven repository, so you need to add the repository to your pom.xml:
-
-```xml
-
-  <repositories>
-    <repository>
-      <id>mateu-central</id>
-      <url>http://nexus.mateu.io/repository/mateu-central</url>
-    </repository>
-  </repositories>
-
-```
 
 ## Javascript engine available
 
