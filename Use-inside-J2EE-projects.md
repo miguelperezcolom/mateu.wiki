@@ -2,18 +2,9 @@
 
 Obviously you need a valid java web project.
 
-## Step 2: Add Mateu dependency and repository
+## Step 2: Add Mateu dependency
 
 ```xml
-
-<repositories>
-  <repository>
-    <id>mateu-central</id>
-    <url>http://nexus.mateu.io/repository/mateu-central</url>
-  </repository> 
-</repositories>
-
-...
 
 <dependency>
   <groupId>io.mateu</groupId>
