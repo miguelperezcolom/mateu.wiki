@@ -9,7 +9,7 @@ Obviously you need a valid java web project.
 <dependency>
   <groupId>io.mateu</groupId>
   <artifactId>mdd-j2ee</artifactId>
-  <version>${mateu.version}</version>
+  <version>0.0.15</version>
 </dependency>
 
 ```
