@@ -11,7 +11,7 @@
   - [Create your model](Create-your-model)
   - [Create an UI](Create-an-UI)
   - [Java-UI mapping](Java-UI-mapping)
-  - [List views](Views)
+  - [Cruds](Views)
   - [Forms](Forms)
   - [Wizards](Wizards)
   - [Method calls](Method-calls)
