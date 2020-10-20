@@ -4,7 +4,7 @@
 - [User manual](User-manual)
   - [Prerequisites](Prerequisites)
   - [Create your project](Create-your-project)
-  - [Use in J2SE](Use-inside-J2SE-projects)
+  - [Use in **J2SE**](Use-inside-J2SE-projects)
   - [Use in **Spring Boot**](Use-inside-Spring-Boot-projects)
   - [Use in **J2EE**](Use-inside-J2EE-projects)
   - [MDD Workflow](MDD-Workflow)
