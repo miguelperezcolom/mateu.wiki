@@ -14,6 +14,8 @@ Obviously you need a valid java web project.
 
 ```
 
+This dependency will also add eclipselink so, if you already have 
+
 ## Step 3: Ensure it uses the servlet 3+ specification
 
 In case you have a `web.xml` file:
