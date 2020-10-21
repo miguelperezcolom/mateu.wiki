@@ -4,7 +4,7 @@ Mateu MDD can run in a Java SE, J2EE or SpringBoot application context. The main
 
 Along this chapter we will be reviewing how to create a Java SE web project which already includes Mateu and JPA. For Spring Boot fans please visit [Use inside Spring Boot projects](Use-inside-Spring-Boot-projects) and, if you want to use Mateu in an existing java web prject please visit [Use inside J2EE projects](Use-inside-J2EE-projects). If you want to use Mateu inside an existing java web project please visit [Use inside J2SE projects](Use-inside-J2SE-projects).
 
-# Create you project (Java SE option)
+# Create your project (Java SE option)
 
 To create your mateu mdd project you just have to use the provided archetype, e.g. by issuing the following command (just copy and paste it in  your terminal or windows command line):
 
