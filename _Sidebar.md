@@ -27,6 +27,7 @@
 - [UX and IA](UX-and-IA)
 - [Lombok extension](Lombok-extension)
 - [Other MDD frameworks](Other-MDD-frameworks)
+- [How is it made](How-is-it-made)
 - [Roadmap](Roadmap)
 - [Javadoc](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/)
 - [Thanks](Thanks)
