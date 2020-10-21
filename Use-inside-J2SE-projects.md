@@ -1,6 +1,6 @@
 ## Step 1: Have an standard web project
 
-Obviously you need a valid java web project. If you are creating a new project, you could check (this link)[Create-your-project].
+Obviously you need a valid java web project. If you are creating a new project, you could check [this link](Create-your-project).
 
 ## Step 2: Add Mateu dependency
 
