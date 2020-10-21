@@ -127,3 +127,22 @@ In order to enable it, just add the dependency to your pom.xml:
 ```
 
 And add the entities under the `io.mateu.mdd.core.model` package to your persistence.xml file, or add the package `io.mateu.mdd.core.model` to your SpringBoot scan.
+
+#### OAuth
+
+In both cases you can use the following properties to enable Oauth authentication (Github, Google or Microsoft):
+
+```
+oauthonly=false
+oauth.newusersallowed=false
+
+oauth.github.client_id=bdd76a0129dd43644978
+oauth.github.client_secret=bb0ab3ac568a1a73357eb78a65095852dd1d0588
+
+oauth.google.client_id=175320980792-uqhihpt0a1bmrt2qmumvjvv224qph64j.apps.googleusercontent.com
+oauth.google.client_secret=ihS01_MkDkNvZcW3qsvNFxeB
+
+oauth.microsoft.client_id=9bf56a28-b65b-4583-b9f5-3bd1c1cfffc6
+oauth.microsoft.client_secret=nosenecesita
+
+```
