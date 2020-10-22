@@ -1,6 +1,6 @@
 ## Maven and JDK >= 1.8 needed
 
-Mateu needs maven and java 1.8+.
+Mateu needs maven (or gradle, if you prefer) and java 1.8+.
 
 
 ## Javascript engine available
