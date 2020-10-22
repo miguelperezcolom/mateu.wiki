@@ -10,7 +10,7 @@ So, if you want to protect your UI in an authenticated or not mode (without role
 
 Please note that a default web filter is created for every Mateu UI. This web filter looks for an implementation of the `MateuSecurityManager` interface and, if found, will use it to validate your users. You can implement this interface by yourself or you can simply add the dependency for one of the provided implementations. More on this [below](#mateusecuritymanager). 
 
-So, if you want to protect your whole UI and you do not want to do it outside Mateu you only need to create a class implementing the  `MateuSecurityManager` interface. 
+So, if you want to protect your whole UI and you do not want to do it outside Mateu you only need to create a class implementing the  `MateuSecurityManager` interface and annotate your private UI parts withe the `@Private` annotation. 
 
 ## Public and private parts inside the same UI
 
