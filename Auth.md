@@ -146,4 +146,7 @@ oauth.microsoft.client_id=dgdfgdfg
 oauth.microsoft.client_secret=dsfgdfgdfg
 
 ```
+
+If the id and secret is present for any oauth provider, then the sign in button for that provider will be visible in the login form. If the `oauthonly` is `true` the user will not be able to use his login and password, and only the oauth sign in buttons will be visible in the login form. 
+
 Obviously you should change the ids and secrets for your own ones. Please note that the callback url is usually set at each application definition, in each oauth provider, so you will surely have to create an application for each UI (as they have different paths).
