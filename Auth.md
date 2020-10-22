@@ -102,7 +102,7 @@ In order to enable it, just add the dependency to your pom.xml:
     <dependency>
       <groupId>io.mateu</groupId>
       <artifactId>security-htpasswd</artifactId>
-      <version>1.0.3</version>
+      <version>1.0.7</version>
     </dependency>
 
 ```
@@ -121,7 +121,7 @@ In order to enable it, just add the dependency to your pom.xml:
     <dependency>
       <groupId>io.mateu</groupId>
       <artifactId>security-jpa</artifactId>
-      <version>1.0.3</version>
+      <version>1.0.7</version>
     </dependency>
 
 ```
@@ -136,8 +136,8 @@ In both cases you can use the following properties to enable Oauth authenticatio
 oauthonly=false
 oauth.newusersallowed=false
 
-oauth.github.client_id=bdd76a0129dd43644978
-oauth.github.client_secret=bb0ab3ac568a1a73357eb78a65095852dd1d0588
+oauth.github.client_id=2043fd5fdff6f9986731
+oauth.github.client_secret=1220c641ac37d215f79dded684476e4ebb5a6c43
 
 oauth.google.client_id=175320980792-uqhihpt0a1bmrt2qmumvjvv224qph64j.apps.googleusercontent.com
 oauth.google.client_secret=ihS01_MkDkNvZcW3qsvNFxeB
@@ -146,3 +146,4 @@ oauth.microsoft.client_id=9bf56a28-b65b-4583-b9f5-3bd1c1cfffc6
 oauth.microsoft.client_secret=nosenecesita
 
 ```
+Obviously you should change the ids and secrets for your own ones. Please note that the callback url is usually set at each application definition, in each oauth provider, so you will surely have to create an application for each UI (as they have different paths).
