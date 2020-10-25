@@ -35,6 +35,7 @@ String creditCadNumber;</code></pre></td><td>___</td></tr>
   <tr><td><code language="java">@Css</code></td><td>___</td></tr>
   <tr><td><code language="java">@DataProvider</code></td><td>___</td></tr>
   <tr><td><code language="java">@DependsOn</code></td><td>___</td></tr>
+  <tr><td><code language="java">@Embed</code></td><td>___</td></tr>
   <tr><td><code language="java">@EnabledIf</code></td><td>___</td></tr>
   <tr><td><code language="java">@EndTabs</code></td><td>___</td></tr>
   <tr><td><code language="java">@ExpandOnOpen</code></td><td>___</td></tr>
