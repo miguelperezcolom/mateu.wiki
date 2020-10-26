@@ -9,7 +9,7 @@ Obviously you need a valid j2ee project. Mateu will use container managed transa
 <dependency>
   <groupId>io.mateu</groupId>
   <artifactId>mdd-j2ee</artifactId>
-  <version>0.0.24</version>
+  <version>0.0.25</version>
 </dependency>
 
 ```
