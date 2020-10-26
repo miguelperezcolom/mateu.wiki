@@ -13,20 +13,25 @@ There are three groups of annotations supported:
   <tr><th>Annotation</th><th>Description</th></tr>
 
   <tr><td colspan="2"><h4>UI</h4></td></tr>
-  <tr><td><code language="java"><b>@MateuUI</b></code></td><td>___</td></tr>
-  <tr><td><code language="java"><b>@Area</b></code></td><td>___</td></tr>
-  <tr><td><code language="java"><b>@Submenu</b></code></td><td>___</td></tr>
-  <tr><td><code language="java"><b>@MenuOption</b></code></td><td>___</td></tr>
-  <tr><td><code language="java"><b>@Action</b></code></td><td>___</td></tr>
+  <tr><td><code language="java"><b>@MateuUI</b></code></td><td>Used to create and publish an UI</td></tr>
+  <tr><td><code language="java"><b>@Area</b></code></td><td>Used to mark any field as an area, inside an UI</td></tr>
+  <tr><td><code language="java"><b>@Submenu</b></code></td><td>Used to mark any field as a submenu, inside an UI</td></tr>
+  <tr><td><code language="java"><b>@MenuOption</b></code></td><td>Used to mark any field or method as a menu option</td></tr>
+  <tr><td><code language="java"><b>@Action</b></code></td><td>Used to mark any method as an action, so a button will be created </td></tr>
 
-  <tr><td colspan="2"><h4>Field filtering</h4></td></tr>
-  <tr><td><code language="java">@Columns</code></td><td>___</td></tr>
-  <tr><td><code language="java">@EditableFields</code></td><td>___</td></tr>
-  <tr><td><code language="java">@FilterFields</code></td><td>___</td></tr>
+  <tr><td colspan="2"><h4>Crud field filtering</h4></td></tr>
+  <tr><td><code language="java">@Columns</code></td><td>Used to state which columns should be created when generating a crud</td></tr>
+  <tr><td><code language="java">@EditableFields</code></td><td>Used to state which fields should be created when generating a crud editor</td></tr>
+  <tr><td><code language="java">@FilterFields</code></td><td>Used to state which filters should be created when generating a crud filters</td></tr>
 
   <tr><td colspan="2"><h4>Behavior</h4></td></tr>
-  <tr><td><pre><code language="java"><b>@VisibleIf("$this.age > 18")</b>
-String creditCadNumber;</code></pre></td><td>___</td></tr>
+  <tr><td>@VisibleIf</td><td>Allows to control the visibility of any field as a result of the evaluation of a javascript statement</td></tr>
+  <tr><td>@Css</td><td>Allows to control the css classes of any field a result of the evaluation of a javascript statement</td></tr>
+  <tr><td>@EnabledIf</td><td>Allows to control if a field should be enabled as a result of the evaluation of a javascript statement</td></tr>
+
+
+
+  <tr><td colspan="2"><h4>Behavior</h4></td></tr>
   <tr><td><code language="java">@Balance</code></td><td>___</td></tr>
   <tr><td><code language="java">@Caption</code></td><td>___</td></tr>
   <tr><td><code language="java">@CellStyleGenerator</code></td><td>___</td></tr>
