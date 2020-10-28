@@ -21,13 +21,13 @@ Alternatively, if your logic is big enough, you can create a class which impleme
 
 ```java
 
+@Getter@Setter
 public class MyCommand implements Runnable {
 
-    public MyCommand(String parameter1, int parameter2) {
+    String parameter1;
 
-        // all parameters from the contructor will be requested to the user, before running it
-
-    }
+    String parameter2;
+    // all parameters from the contructor will be requested to the user, before running it
 
     @Override
     public void run() {
