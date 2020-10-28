@@ -4,8 +4,8 @@ This is my roadmap (revisited):
 - add unit tests as possible
 - _migrate to Vaadin 10_ (STARTED)
 - ~~publish, do some marketing and try to join collaborators~~ (DONE)
-- develop a better Vaadin Add-on
-- turn Mateu MDD to a Quarkus / Spring / j2ee project
+- ~~develop a better Vaadin Add-on~~ (DISCARDED)
+- ~~turn Mateu MDD to a Quarkus / Spring / j2ee project~~ (DONE)
 - migrate to .Net (huge but attractive task)
   - write a port of Vaadin
   - wrte a port of Mateu MDD
