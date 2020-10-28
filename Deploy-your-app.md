@@ -6,7 +6,7 @@ This means deploying to cloud and using managed services.
 
 ## Remember
 
-Mateu MDD applications generate just a war file. You only need a servlet container (jetty, tomcat, undertow, ...) to deploy it.
+Mateu J2SE applications generate just a war file. You only need a servlet container (jetty, tomcat, undertow, ...) to deploy it.
 
 TODO: añadir ejemplo de como ejecutar utilizando jetty-runner, o desde tomcat
 
