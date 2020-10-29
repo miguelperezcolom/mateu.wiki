@@ -19,4 +19,4 @@ If you want to contribute code, you can obviously create a pull request and it w
 - QA
 - Documentation
 
-Please feel free to contact me at miguelperezcolom@gmail.com if you are interested.
+Please feel free to contact me at miguelperezcolom@gmail.com if you are interested, or if you have any question.
