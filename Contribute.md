@@ -1,4 +1,4 @@
-There is a lot of work, so any help is the most appreciated. There are many ways to contribute to the project:
+There is a lot of work pending, so any help is the most appreciated. There are many ways to contribute to the project:
 
 - use it, and provide feedback
 - help on diffussion: talk about it to your friends, write an article, ...
