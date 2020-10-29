@@ -31,6 +31,7 @@
 - [Roadmap](Roadmap)
 - [Javadoc](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/)
 - [Thanks](Thanks)
+- [Contribute](Contribute)
 
 <!--
 - [Mateu MDD at SonarQube](Sonar)
