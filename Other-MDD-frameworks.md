@@ -11,11 +11,11 @@ I like Mateu as it does not generate code (I definitely do not want more code, b
 
 ## Jboss Forge
 
-[Jboss Forge](https://forge.jboss.org/) is a wonderful J2EE code generator under the umbrella of Jboss. It mainly provides a command line tool to generate an app code (menus, cruds, ...).
+[Jboss Forge](https://forge.jboss.org/) is a wonderful J2EE code generator under the umbrella of Jboss. It mainly provides a command line tool to generate our app code (entities, menus, cruds, ...).
 
 ## Spring Roo
 
-[Spring Roo](https://projects.spring.io/spring-roo/) is a fantastic Spring code generator under the umbrella of Spring. It mainly provides a command line tool to generate an app code (menus, cruds, ...).
+[Spring Roo](https://projects.spring.io/spring-roo/) is a fantastic Spring code generator under the umbrella of Spring. It mainly provides a command line tool to generate our app code (entities, menus, cruds, ...).
 
 ## OpenXava
 
