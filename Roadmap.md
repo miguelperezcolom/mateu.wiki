@@ -2,7 +2,7 @@ This is my roadmap (revisited):
 
 - ~~complete and document the framework~~ (DONE)
 - add unit tests as possible
-- _migrate to Vaadin 10_ (STARTED)
+- _migrate to Vaadin 10+_ (STARTED)
 - ~~publish, do some marketing and try to join collaborators~~ (DONE)
 - ~~develop a better Vaadin Add-on~~ (DISCARDED)
 - ~~turn Mateu MDD to a Quarkus / Spring / j2ee project~~ (DONE)
@@ -10,7 +10,7 @@ This is my roadmap (revisited):
 
 I know, there are not dates, but please be patient.
 
-Mateu MDD is already in production in some projects. I think it will be migrated to Vaadin 10 by the end of 2019.
+Mateu MDD is already in production in some projects. I think it will be migrated to Vaadin 17 by the end of 2020.
 
 If the force is with me ;)
 
