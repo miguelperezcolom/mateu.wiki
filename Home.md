@@ -15,11 +15,6 @@ Mateu uses the wonderful Vaadin framework to build the UI.
 
 With Mateu you are in fact building Vaadin web applications, and it is not hidden, so you can use any Vaadin component you want, as if they were native Mateu components, in your application. The same happens for Vaadin themes.
 
-### On top of Vaadin
-
-Mateu uses the wonderful Vaadin framework to build the UI.
-
-With Mateu you are in fact building Vaadin web applications, and it is not hidden, so you can use any Vaadin component you want, as if they were native Mateu components, in your application. The same happens for Vaadin themes.
 
 ### On top of your favourite framework
 
