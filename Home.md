@@ -18,7 +18,7 @@ With Mateu you are in fact building Vaadin web applications, and it is not hidde
 
 ### On top of your favourite framework
 
-Mateu is framework independent so, as fas as your application does not depend on J2EE, Springboot or Quarkus, your UIs will work on any of them. The truth is that with Mateu you have the freedom to use the framework of your choice.
+Mateu is framework independent so, as fas as your application does not depend on J2EE, Springboot or Quarkus, your UIs will work on any of them. The truth is that with Mateu you have the freedom to use the framework of your choice. I indeed think freedom is one of the strong points of Mateu: build your appications the way you prefer, and just use Mateu when you need to quick and easily build the UI ;)
 
 ### Actual status
 
