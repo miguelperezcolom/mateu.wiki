@@ -17,6 +17,10 @@ I like Mateu as it does not generate code (I definitely do not want more code, b
 
 [Spring Roo](https://projects.spring.io/spring-roo/) is a fantastic Spring code generator under the umbrella of Spring. It mainly provides a command line tool to generate our app code (entities, menus, cruds, ...).
 
+## JHipster
+
+As far as I have seen [JHipster](https://www.jhipster.tech/) is a code generator, rather than a runtime engine as Mateu MDD is. Also, JHipster seems more like a way to create a project which, out of the box, includes a lot of cool stuff while Mateu MDD only cares about the application core. Currently Mateu MDD is not about deployment or log viewing. JHipster helps you create Angular + Spring applications, while Mateu MDD applications are pure java ones.
+
 ## OpenXava
 
 [OpenXava](http://www.openxava.org/) is a great framework with a lot of excellent features. As far as I have seen OpenXava generates, on the fly, CRUDs from our JPA entities. I think their product is quite similar to Mateu MDD, though I think we have arrived by different ways. 
@@ -32,12 +36,6 @@ I think it's more or less the same idea as Mateu MDD, though obviously far more 
 The [linkki framework](http://linkki-framework.org/) is another awesome framework which implements the Presentation Model Object (PMO) pattern. It is also based on Vaadin, as Mateu MDD does. 
 
 I have not had a deep look at it, yet, but I think it is a great project and I'm sure I will bring some of the ideas of the linkki framework to Mateu MDD.
-
-## JHipster
-
-As far as I have seen [JHipster](https://www.jhipster.tech/) is a code generator, rather than a runtime engine as Mateu MDD is. Also, JHipster seems more like a way to create a project which, out of the box, includes a lot of cool stuff while Mateu MDD only cares about the application core. Currently Mateu MDD is not about deployment or log viewing. JHipster helps you create Angular + Spring applications, while Mateu MDD applications are pure java ones.
-
-As with the linkki framework, I think that I will bring some ideas from JHipster to Mateu MDD. 
 
 ## Cuba Framework
 
