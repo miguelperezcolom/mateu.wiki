@@ -6,7 +6,7 @@ Fortunately there are other awesome MDD frameworks out there. I think we can mak
 - MDD engines (apache isis, openxava, mateu)
 - RAD frameworks (cuba)
 
-I like Mateu as it does not generate code (I definitely do not want more code, but less), it works on Vaadin so I can easily extend my UIs while using pure plain java, and as I can define the whole UI using plain old java. I think this places Mateu as a good (and different) alternative for building our UI.
+I like Mateu as it does not generate code (I definitely do not want more code, but less), it works on Vaadin so I can easily extend my UIs while using pure plain java, and as I can define the whole UI using plain old java it's framework (springboot, j2ee, quarkus) independent. I think this places Mateu as a good (and different) alternative for building our UI.
 
 
 ## Jboss Forge
