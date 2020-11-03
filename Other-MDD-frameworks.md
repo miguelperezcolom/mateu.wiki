@@ -1,6 +1,21 @@
-This project is not anything new under the sun :(
+This project is not anything new under the sun :( 
 
-Fortunately there are other awesome MDD frameworks out there.
+Fortunately there are other awesome MDD frameworks out there. I think we can make 3 big groups:
+
+- code generators (spring roo, jbos forge and jhipster)
+- MDD engines (apache isis, openxava, mateu)
+- RAD frameworks (cuba)
+
+I like Mateu as it does not generate code (I definitely do not want more code, but less), it works on Vaadin so I can easily extend my UIs while using pure plain java, and as I can define the whole UI using plain old java. I think this places Mateu as a good (and different) alternative for building our UI.
+
+
+## Jboss Forge
+
+[Jboss Forge](https://forge.jboss.org/) is a wonderful J2EE code generator under the umbrella of Jboss. It mainly provides a command line tool to generate an app code (menus, cruds, ...).
+
+## Spring Roo
+
+[Spring Roo](https://projects.spring.io/spring-roo/) is a fantastic Spring code generator under the umbrella of Spring. It mainly provides a command line tool to generate an app code (menus, cruds, ...).
 
 ## OpenXava
 
