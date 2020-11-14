@@ -6,7 +6,7 @@ Besides infering components, Mateu also uses java reflection for creating the JP
 
 When it comes to effectively create the views, Mateu uses plain **Vaadin 8** components, and I must say it runs quite smoothly. Also, this approach enables Mateu extension points so we can add our own custom Vaadin components and/or themes, or get them from any addon available in the Vaadin Directory.
 
-In order to support **Springboot**, **j2ee** and **j2se** different classes are provided and/or generated using annotation processors in order to make things work on each platform.
+In order to support **Springboot**, **j2ee**, **quarkus** and **j2se** different classes are provided and/or generated using annotation processors in order to make things work on each platform.
 
 Giving support to so many platforms, and making it ready for migration to Vaadin 14 makes this a bit complicated. This is a quick view of the projects involved in building Mateu:
 
