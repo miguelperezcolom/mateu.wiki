@@ -1,4 +1,4 @@
-## Step 1: Have an Quarkus web project
+## Step 1: Have a Quarkus web project
 
 You should already have a Quarkus project with the following dependencies:
 
