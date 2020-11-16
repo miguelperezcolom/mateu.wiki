@@ -6,6 +6,7 @@
   - [Use in **Spring Boot**](Use-inside-Spring-Boot-projects)
   - [Use in **J2EE**](Use-inside-J2EE-projects)
   - [Use in **J2SE**](Use-inside-J2SE-projects)
+  - [Use in **Quarkus**](Use-inside-Quarkus-projects)
   - [MDD Workflow](MDD-Workflow)
   - [Create your model](Create-your-model)
   - [Create an UI](Create-an-UI)
