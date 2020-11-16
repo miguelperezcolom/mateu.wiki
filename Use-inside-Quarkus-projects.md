@@ -1,6 +1,37 @@
 ## Step 1: Have an Quarkus web project
 
-Obviously you need a valid spring boot project, with **Web** and **Data JPA** enabled. If not, you should go to [Spring Boot Initializr](https://start.spring.io/) and create a new project with the **Web** and the **Data JPA** dependency. Please note that, if you add the Data JPA dependency, you will surely want to add also a database dependency (e.g. **H2**).
+You should already have a Quarkus project with the following dependencies:
+
+```xml
+
+    <dependency>
+      <groupId>io.quarkus</groupId>
+      <artifactId>quarkus-hibernate-validator</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>io.quarkus</groupId>
+      <artifactId>quarkus-undertow-websockets</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>io.quarkus</groupId>
+      <artifactId>quarkus-undertow</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>io.quarkus</groupId>
+      <artifactId>quarkus-hibernate-orm-panache</artifactId>
+    </dependency>
+    <dependency>
+      <groupId>io.quarkus</groupId>
+      <artifactId>quarkus-arc</artifactId>
+    </dependency>
+
+    <!-- here any database you want -->
+    <dependency>
+      <groupId>io.quarkus</groupId>
+      <artifactId>quarkus-jdbc-h2</artifactId>
+    </dependency>
+
+```
 
 
 ## Step 2: Add Mateu dependency
