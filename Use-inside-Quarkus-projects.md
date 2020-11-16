@@ -1,4 +1,4 @@
-Please note that Mateu uses java reflection and, also, creates java classes on the fly with javassist. This means that, at the moment, you are not going to be able to use native compliation. I plan to remove java reflection and runtime classes generation so, as soon as this happens, you will be able to use Graalvm's native compilation.
+Please note that Mateu uses java reflection and, also, creates java classes on the fly with javassist. This means that, **at the moment, you are not going to be able to use native compliation**. I plan to remove java reflection and runtime classes generation so, as soon as this happens, you will be able to use Graalvm's native compilation.
 
 ## Step 1: Have a Quarkus web project
 
