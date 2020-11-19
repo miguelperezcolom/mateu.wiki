@@ -13,6 +13,9 @@ public class Tarea {
     @Id@GeneratedValue
     private long id;
 
+    @Version
+    private long version;
+
     private String name = "Tarea creada " + LocalDateTime.now();
 
 
