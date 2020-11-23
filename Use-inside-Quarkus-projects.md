@@ -43,7 +43,7 @@ You should already have a Quarkus project with the following dependencies:
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>mdd-quarkus</artifactId>
-    <version>0.0.25</version>
+    <version>0.0.26</version>
 </dependency>
 
 ```
