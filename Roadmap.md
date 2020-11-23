@@ -7,6 +7,7 @@ This is my roadmap (revisited):
 - ~~develop a better Vaadin Add-on~~ (DISCARDED)
 - ~~turn Mateu MDD to a Quarkus / Spring / j2ee project~~ (DONE)
 - remove any reflection usage to enable Graalvm native compilation
+- create a Vaadin semantic component library (tailwind style: hero, card, ...)
 - migrate to .Net (huge but attractive task)
 
 I know, there are not dates, but please be patient.
