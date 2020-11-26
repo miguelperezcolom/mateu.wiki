@@ -102,7 +102,7 @@ In order to enable it, just add the dependency to your pom.xml:
     <dependency>
       <groupId>io.mateu</groupId>
       <artifactId>security-htpasswd</artifactId>
-      <version>1.0.8</version>
+      <version>1.0.9</version>
     </dependency>
 
 ```
@@ -121,7 +121,7 @@ In order to enable it, just add the dependency to your pom.xml:
     <dependency>
       <groupId>io.mateu</groupId>
       <artifactId>security-jpa</artifactId>
-      <version>1.0.8</version>
+      <version>1.0.9</version>
     </dependency>
 
 ```
