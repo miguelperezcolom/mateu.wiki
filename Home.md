@@ -22,7 +22,7 @@ Mateu is framework independent so, as fas as your application does not depend on
 
 ### Actual status
 
-I am closing the version 1.0, which will be the last release using version 8 of Vaadin. As soon as it is ready, I will start preparing version 2.0 which will be based on version 14 of Vaadin.
+I have already started the development of the new version of Mateu, which will be based on Vaadin Flow (please visit [Upcoming Flow based version](Upcoming-Flow-based-version)).
 
 Mateu is currently used in production for several projects, and as time goes by it becomes more useful and proofs to be a good choice for developing enterprise applications. Even for developing all of your applications, when a UI is needed.
 
