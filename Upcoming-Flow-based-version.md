@@ -74,7 +74,7 @@ public class MyApp {
 
 ### Semantic components  
 
-I will create a set of components which we will be able to use inside our UIs (e.g. a hero, a footer, cards, ...).
+I will create a set of semantic components (UX) which we will be able to use inside our UIs (e.g. a hero, a footer, cards, ...).
 
 ## Conclusion
 
