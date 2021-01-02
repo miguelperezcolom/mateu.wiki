@@ -49,6 +49,10 @@ public class MyForm {
 
 ```
 
+### For target
+
+I will add a parameter to the @Action annotation so we will be able to state the form target (e.g. replace form, show message at the top, show message at the bottom, show message below button, ...) 
+
 ### More layouts
 
 We will be able to state different layouts for our applications (e.g. with the menu at the left side), and even create our custom layouts:
