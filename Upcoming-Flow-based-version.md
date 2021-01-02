@@ -2,7 +2,7 @@ Mateu migration to Vaadin Flow has already started. Besides migrating to Vaadin 
 
 ## New features 
 
-These are some of the new features which are being added to Mateu:
+These are some of the new features which are being added to Mateu.
 
 ### New way to create cruds
 
