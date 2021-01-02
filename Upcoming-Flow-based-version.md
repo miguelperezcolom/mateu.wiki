@@ -40,14 +40,30 @@ public class MyForm {
 
     // form fields
 
-    String persons = "select x.id, x.name, x.age from Person x where x.name = :name";
+    // nested form, with its own actions
+    SubForm subform;
+
+    // more form fields and actions
 }
 
 ```
 
-### Custom layout
+### More layouts
+
+We will be able to state different layouts for our applications (e.g. with the menu at the left side), and even create our custom layouts:
+
+```java
+
+@MateuUI(layout = LeftSideMenuLayout.class)
+public class MyApp {
+
+}
+
+```
+
 ### Semantic components  
 
+I will create a set of components which we will be able to use inside our UIs (e.g. a hero, a footer, cards, ...).
 
 ## Conclusion
 
