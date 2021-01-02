@@ -1,4 +1,10 @@
-Mateu migration to Vaadin Flow has already started. Besides migrating to Vaadin Flow, I am using this migration to remove a lot of old code and to add some features to Mateu.
+Mateu migration to Vaadin Flow has already started. This should allow us to use the latest version of Vaadin.
+
+Besides migrating to Vaadin Flow, I am using this migration to remove a lot of old code and to add some features to Mateu. The project has evolved a lot during these years, and there was a lot of old code which needed some refactoring.
+
+I have also revisited a lot of decisions I made when I started the project. This revision has taken a lot of time, but it's part of my workflow to periodically rethink things and check if I would better do things in a different way. 
+
+This migration will not affect your existing applications unless you are using your own custom vaadin components.
 
 ## New features 
 
@@ -72,4 +78,10 @@ I will create a set of components which we will be able to use inside our UIs (e
 
 ## Conclusion
 
-With this migration I hope it will be easier to add custom components to you apps. 
+With this new version of Mateu you will indeed be using the last version of Vaadin, which is obviously a good thing (it sounds strange to build your app on top of a deprecated, though good, library). Also, you will be able to build your own webcomponents and use them from your application. 
+
+With the new features you will need even less lines of code to write your UIs, so it seems a good step forward.
+
+The main technical issues have already been solved, so only plain work is left. Anyway, surely it will take some months before the new version sees the light.
+
+
