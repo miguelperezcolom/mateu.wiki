@@ -1,4 +1,4 @@
-Mateu migration to Vaadin Flow has already started. This should allow us to use the latest version of Vaadin.
+Mateu migration to Vaadin Flow has already started. This should allow us to use the latest version of Vaadin when building our UIs using Mateu.
 
 Besides migrating to Vaadin Flow, I am using this migration to remove a lot of old code and to add some features to Mateu. The project has evolved a lot during these years, and there was a lot of old code which needed some refactoring.
 
