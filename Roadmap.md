@@ -9,8 +9,8 @@ This is my roadmap (revisited again):
 - ~~remove any reflection usage to enable Graalvm native compilation~~ (DISCARDED)
 - create a Vaadin semantic component library (tailwind style: hero, card, ...)
 - plugable layout
-- migrate to .Net (huge but attractive task)
-- create a DSl for Mateu (as a very long term task. Perhaps 2022-3)
+- migrate to .Net (huge but attractive task. Perhaps during 2022)
+- create a DSl for Mateu (as a very long term task. Perhaps during 2023-4)
 
 I know, there are not dates, but please be patient.
 
