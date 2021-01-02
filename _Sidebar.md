@@ -30,6 +30,7 @@
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [How is it made](How-is-it-made)
 - [Roadmap](Roadmap)
+- [Upcoming-Flow-based-version](Upcoming-Flow-based-version)
 - [Javadoc](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/)
 - [Thanks](Thanks)
 - [Contribute](Contribute)
