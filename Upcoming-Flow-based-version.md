@@ -55,7 +55,7 @@ public class MyForm {
 
 ```
 
-### For target
+### Form target
 
 I will add a parameter to the @Action annotation so we will be able to state the form target (e.g. replace form, show message at the top, show message at the bottom, show message below button, ...) 
 
