@@ -41,6 +41,7 @@ public class MyForm {
     // form fields
 
     // nested form, with its own actions
+    @NestedForm
     SubForm subform;
 
     // more form fields and actions
