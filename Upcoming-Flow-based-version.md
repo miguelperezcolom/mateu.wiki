@@ -78,7 +78,7 @@ I will create a set of semantic components (UX) which we will be able to use ins
 
 ## Conclusion
 
-With this new version of Mateu you will indeed be using the last version of Vaadin, which is obviously a good thing (it sounds strange to build your app on top of a deprecated, though good, library). Also, you will be able to build your own webcomponents and use them from your application. 
+With this new version of Mateu you will indeed be using the latest version of Vaadin, which is obviously a good thing (it sounds strange to build your app on top of a deprecated, though good, library). Also, you will be able to build your own webcomponents and use them from your application. 
 
 With the new features you will need even less lines of code to write your UIs, so it seems a good step forward.
 
