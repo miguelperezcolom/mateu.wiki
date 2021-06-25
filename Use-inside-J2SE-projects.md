@@ -10,6 +10,12 @@ Obviously you need a valid java web project. If you are creating a new project, 
   <groupId>io.mateu</groupId>
   <artifactId>mdd-j2se</artifactId>
   <version>0.0.27</version>
+  <exclusions>
+      <exclusion>
+          <groupId>io.mateu</groupId>
+          <artifactId>prelombok</artifactId>
+      </exclusion>
+  </exclusions>
 </dependency>
 
 ```
