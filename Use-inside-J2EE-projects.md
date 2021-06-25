@@ -10,6 +10,12 @@ Obviously you need a valid j2ee project. Mateu will use container managed transa
   <groupId>io.mateu</groupId>
   <artifactId>mdd-j2ee</artifactId>
   <version>0.0.27</version>
+  <exclusions>
+      <exclusion>
+          <groupId>io.mateu</groupId>
+          <artifactId>prelombok</artifactId>
+      </exclusion>
+  </exclusions>
 </dependency>
 
 ```
