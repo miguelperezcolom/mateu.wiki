@@ -44,6 +44,12 @@ You should already have a Quarkus project with the following dependencies:
     <groupId>io.mateu</groupId>
     <artifactId>mdd-quarkus</artifactId>
     <version>0.0.27</version>
+    <exclusions>
+        <exclusion>
+            <groupId>io.mateu</groupId>
+            <artifactId>prelombok</artifactId>
+        </exclusion>
+    </exclusions>
 </dependency>
 
 ```
