@@ -87,4 +87,4 @@ The main technical issues have already been solved, so only plain work is left. 
 ## Documents and materials
 
 - [Analysis doc](https://docs.google.com/document/d/1lHoGS80YvNJsLp3ij8bDvJgB7qVqvVlmtE2uc14j9mc/edit?usp=sharing)
-- [Design doc](https://docs.google.com/document/d/18E2gnV_sVw9yB7gOUgZYSXVqx2gCq2gCkLiC7vss35k/edit?usp=sharing)
+- [Design doc (WIP)](https://docs.google.com/document/d/18E2gnV_sVw9yB7gOUgZYSXVqx2gCq2gCkLiC7vss35k/edit?usp=sharing)
