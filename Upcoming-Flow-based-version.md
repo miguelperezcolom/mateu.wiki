@@ -84,4 +84,7 @@ With the new features you will need even less lines of code to write your UIs, s
 
 The main technical issues have already been solved, so only plain work is left. Anyway, it will surely take some months before the new version sees the light.
 
+## Documents and materials
+
+- [Analysis doc](https://docs.google.com/document/d/1lHoGS80YvNJsLp3ij8bDvJgB7qVqvVlmtE2uc14j9mc/edit?usp=sharing)
 
