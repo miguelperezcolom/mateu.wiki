@@ -36,6 +36,17 @@ We should be able to infer the whole crud (columns, filters and target entity) f
 
 ```
 
+## New repo builder
+
+You will be able to create UI components from your model like with repos in Spring boot data:
+
+```java
+
+TBD
+
+```
+
+
 ### Nested forms
 
 We will be able to create forms inside forms:
