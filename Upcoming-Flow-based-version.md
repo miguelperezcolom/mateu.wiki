@@ -42,7 +42,25 @@ You will be able to create UI components from your model like with repos in Spri
 
 ```java
 
-TBD
+@MateuBuilder
+public interface MyBuilder {
+
+    CrudComponent<Person> getCrudForPerson();
+
+    FormComponent<Person> getFormForPerson();
+
+    FormComponent<Person> getEditorForPerson(Supplier<Person> loader, Consumer<Person> save);
+
+    FormComponent<Person> getFormForPerson(Consumer<Person> save, Consumer<Person> process);
+
+    @Jpql("select p.name from Person p")
+    CrudComponent<Person> getCrudForPersonFromJpqlAnnotation();
+
+    CrudComponent<Person> getCrudForPersonFromJpql(String jpql);
+
+    CustomizedCrudComponent<PersonSearchForm, PersonRow, PersonForm, PersonService> getCustomizedCrudForPerson();
+
+}
 
 ```
 
