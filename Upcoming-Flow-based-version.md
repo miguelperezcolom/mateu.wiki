@@ -58,7 +58,8 @@ public interface MyBuilder {
 
     CrudComponent<Person> getCrudForPersonFromJpql(String jpql);
 
-    CustomizedCrudComponent<PersonSearchForm, PersonRow, PersonForm, PersonService> getCustomizedCrudForPerson();
+    CustomizedCrudComponent<PersonSearchForm, PersonRow, PersonForm, PersonService> 
+        getCustomizedCrudForPerson();
 
 }
 
