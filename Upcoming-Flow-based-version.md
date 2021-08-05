@@ -47,6 +47,11 @@ public interface MyBuilder {
 
     CrudComponent<Person> getCrudForPerson();
 
+    @Filters("id,name,age")
+    @Columns("name,birthDate,registered")
+    @Fileds("name,age,birthDate,registered")
+    CrudComponent<Person> getAnotherCrudForPerson();
+
     FormComponent<Person> getFormForPerson();
 
     FormComponent<Person> getEditorForPerson(Supplier<Person> loader, Consumer<Person> save);
