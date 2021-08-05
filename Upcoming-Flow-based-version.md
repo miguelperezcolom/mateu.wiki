@@ -67,6 +67,10 @@ public interface MyBuilder {
 
 ```
 
+### List view options
+
+For the list view of cruds you will be able to switch among detailed list, cards and master-detail layouts.
+
 
 ### Nested forms
 
