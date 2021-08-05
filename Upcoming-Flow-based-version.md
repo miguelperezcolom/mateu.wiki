@@ -71,6 +71,10 @@ public interface MyBuilder {
 
 For the list view of cruds you will be able to switch among detailed list, cards and master-detail layouts.
 
+### Save crud filters
+
+You will be able to save and restore filters used in cruds. Filters will be available for global and user scope.
+
 
 ### Nested forms
 
