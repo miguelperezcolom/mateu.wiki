@@ -48,8 +48,8 @@ public interface MyBuilder {
     CrudComponent<Person> getCrudForPerson();
 
     @Filters("id,name,age")
-    @Columns("name,birthDate,registered")
-    @Fileds("name,age,birthDate,registered")
+    @Columns("name[width=200px],birthDate,registered")
+    @Fileds("name*,age,birthDate,registered")
     CrudComponent<Person> getAnotherCrudForPerson();
 
     FormComponent<Person> getFormForPerson();
