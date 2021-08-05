@@ -62,8 +62,7 @@ public interface MyBuilder {
         getCustomizedCrudForPerson();
 
     CustomizedCrudComponent<PersonSearchForm, PersonRow, PersonEditorForm> 
-        getOtherCustomizedCrudForPerson(Service<PersonSearchForm, PersonRow, PersonEditorForm> 
-            service);
+        getOtherCustomizedCrudForPerson(Service<PersonSearchForm, PersonRow, PersonEditorForm> service);
 }
 
 ```
