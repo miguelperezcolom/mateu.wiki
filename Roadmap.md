@@ -11,6 +11,7 @@ This is my roadmap (revisited again):
 - plugable layout
 - migrate to .Net (huge but attractive task. Perhaps during 2022)
 - create a DSl for Mateu (as a very long term task. Perhaps during 2023-4)
+- create ports for android native apps and javafx
 
 I know, there are not dates, but please be patient.
 
