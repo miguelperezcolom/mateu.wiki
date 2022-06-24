@@ -51,7 +51,7 @@ Mateu MDD uses annotation processors at some parts so, in your IDE, enable annot
 
 Since mvn 3.8.1 http repos are blocked, so you need to add mirrors for some vaadin repos.
 
-Just add this to your `settings.xml` file:
+Just add this to your `.m2/settings.xml` file:
 
 ```xml
 
