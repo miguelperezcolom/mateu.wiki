@@ -46,3 +46,30 @@ Mateu uses java reflection to infer the right components. Unfortunately paramete
 ## Enable annotation processing
 
 Mateu MDD uses annotation processors at some parts so, in your IDE, enable annotation processing.
+
+## Add mirrors for vaadin repos
+
+Since mvn 3.8.1 http repos are blocked, so you need to add mirrors for some vaadin repos.
+
+Just add this to your `settings.xml` file:
+
+```xml
+
+<settings>
+	<mirrors>
+		<mirror>
+            <id>vaadin-addons-http-unblocker</id>
+            <mirrorOf>vaadin-addons</mirrorOf>
+            <name>vaadin-addons mirrored</name>
+            <url>http://maven.vaadin.com/vaadin-addons</url>
+        </mirror>
+		<mirror>
+            <id>vaadin-prereleases-http-unblocker</id>
+            <mirrorOf>vaadin-prereleases</mirrorOf>
+            <name>vaadin-prereleases mirrored</name>
+            <url>http://maven.vaadin.com/vaadin-prereleases</url>
+        </mirror>
+	</mirrors>
+</settings>
+
+```
