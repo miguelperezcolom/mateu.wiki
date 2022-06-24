@@ -30,7 +30,7 @@ Nothing special is required.
 
 package com.example.demo.uis;
 
-import io.mateu.mdd.core.annotations.Home;
+import io.mateu.mdd.shared.annotations.Home;
 import io.mateu.mdd.core.annotations.MateuUI;
 
 @MateuUI(path = "/myui")
