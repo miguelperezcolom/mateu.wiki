@@ -15,6 +15,8 @@ Obviously you need a valid spring boot project, with **Web** and **Data JPA** en
 
 ```
 
+**NOTE:** if using jdk>17 the you whould pass the following paramneter to the jvm: `--add-opens java.base/java.lang=ALL-UNNAMED`
+
 
 ## Step 3: Create your Mateu UIs like always
 
