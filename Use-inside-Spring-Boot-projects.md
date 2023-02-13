@@ -10,7 +10,7 @@ Obviously you need a valid spring boot project, with **Web** and **Data JPA** en
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>mdd-springboot</artifactId>
-    <version>1.1.46</version>
+    <version>1.1.47</version>
 </dependency>
 
 ```
