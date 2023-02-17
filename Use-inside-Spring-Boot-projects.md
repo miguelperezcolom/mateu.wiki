@@ -12,7 +12,7 @@ As per today Spring boot 3.x is not supported yet.
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>mdd-springboot</artifactId>
-    <version>1.1.52</version>
+    <version>1.1.53</version>
 </dependency>
 
 ```
