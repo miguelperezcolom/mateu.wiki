@@ -1,6 +1,6 @@
 This project is not anything new under the sun :( 
 
-Fortunately there are other awesome MDD frameworks out there. I think we can make 3 big groups:
+Fortunately there are other awesome model driven development (MDD) frameworks out there. I think we can make 3 big groups:
 
 - code generators (spring roo, jbos forge and jhipster)
 - MDD engines (apache isis, openxava, mateu)
@@ -54,10 +54,3 @@ I will update this list as I know about other MDD (or similar) tools.
 
 I hope it helps.
 
-
-
-
-
-***
-
-Continue with the manual at [OOP and JPA](OOP-and-JPA).
