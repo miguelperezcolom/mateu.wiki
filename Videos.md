@@ -7,4 +7,4 @@ There are these videos available:
 - [The Bakery app with Mateu MDD](https://youtu.be/VFMM283mD_Y)
 - More to come ;)
 
-They all are for version 1 of Mateu. I'll publish new videos for version 2 soon, I hope ;)
+They all are for version 1 of Mateu. I'll publish new videos for version 2 soon, I hope 😅 
