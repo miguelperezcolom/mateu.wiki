@@ -1,8 +1,8 @@
-### Full enterprise app
+### Explorer
 
-To see it in action just go to [https://demo.quotravel.eu/](https://demo.quotravel.eu/).
+To see it in action just go to [https://demo.quotravel.eu/](https://snazzy-axolotl-972053.netlify.app/).
 
-It is a real case app which shows the main Mateu MDD usages.
+There you can see examples for all the supported features.
 
 ### Simple app
 
