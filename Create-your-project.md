@@ -2,7 +2,7 @@
 
 Obviously you need a valid spring boot project, with **Reactive Web** enabled. If not, you should go to [Spring Boot Initializr](https://start.spring.io/) and create a new project with the **Reactive Web** dependency.
 
-**As per today only Spring boot 3.x is supported.**
+**As per today only Spring boot 3 is supported.**
 
 ## Step 2: Add Mateu dependency
 
@@ -10,8 +10,8 @@ Obviously you need a valid spring boot project, with **Reactive Web** enabled. I
 
 <dependency>
     <groupId>io.mateu</groupId>
-    <artifactId>mdd-lit</artifactId>
-    <version>1.1.55</version>
+    <artifactId>mdd-remote-lit</artifactId>
+    <version>2.0.1</version>
 </dependency>
 
 ```
