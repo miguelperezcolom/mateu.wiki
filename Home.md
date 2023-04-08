@@ -8,7 +8,7 @@ Mateu also provides tools to allow you to expose your model to your users by cre
 
 Mateu is currently used in production for several projects, and as time goes by it becomes more useful and proofs to be a good choice for developing enterprise applications. Even for developing all of your applications, when a UI is needed.
 
-**Version 2 of Mateu is born**. This new version does not depend on Vaadin and is tied (as per today) to Spring boot 3. 
+**Version 2 of Mateu is born !!**. This new version does not depend on Vaadin and is tied (as per today) to Spring boot 3. 
 
 I hope you like it ;)
 
