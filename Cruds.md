@@ -10,12 +10,12 @@ import io.mateu.mdd.shared.annotations.MateuUI;
 import io.mateu.mdd.shared.interfaces.SortCriteria;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Scope;
-import org.springframework.stereotype.Service;
+import org.springframework.stereotype.Component;
 
 import java.util.List;
 
 @MateuUI("/crud")
-@Service @Scope("prototype")
+@Component@Scope("prototype")
 public class SimpleCrud implements Crud<SearchForm, Row> {
 
     @Autowired
