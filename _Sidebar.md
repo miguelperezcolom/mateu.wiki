@@ -3,7 +3,6 @@
 - [Videos *](Videos)
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
-  - [Use in **Spring Boot**](Use-inside-Spring-Boot-projects)
   - [MDD Workflow](MDD-Workflow)
   - [Create your model](Create-your-model)
   - [Create an UI](Create-an-UI)
