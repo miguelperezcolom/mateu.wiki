@@ -7,7 +7,6 @@
   - [Cruds](Views)
   - [Auth](Auth)
   - [I18n](I18n)
-  - [Project composition](Project-inheritance-and-composition)
 - [UX and IA](UX-and-IA)
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [How is it made](How-is-it-made)
