@@ -3,8 +3,15 @@ Declaring a form in Mateu is so easy as creating a class. Mateu will use java re
 So, a form to send an email could be something like this:
 
 ```java
+package com.example.demo;
 
-@MateuUI(path = "/form")
+import io.mateu.mdd.shared.annotations.MainAction;
+import io.mateu.mdd.shared.annotations.MateuUI;
+import io.mateu.mdd.shared.annotations.TextArea;
+import lombok.Getter;
+import lombok.Setter;
+
+@MateuUI("/form")
 @Getter@Setter
 public class SimpleForm {
 
@@ -15,20 +22,19 @@ public class SimpleForm {
     @TextArea
     String body;
 
-    @Action(icon = VaadinIcons.ENVELOPE)
-    public void send() throws Throwable {
+    @MainAction
+    public void send() {
         // send the email
     }
-
+    
 }
-
 ```
 
 Please note the `@Getter` and `@Setter` lombok annotations, as fields without getters will not be shown and fields without setters will not be editable.
 
 As there are no `@MenuOption`, `@Submenu`, `@Home`, `@PrivateHome`, `@PublicHome` annotated fields in our `SimpleForm` class, Mateu understands that you want to publish a simple form in the `/form` url, and the header with the menus will be hidden. The form above would become something like this:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/formv2.png?raw=true" width="545"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/simpleform.png?raw=true" width="545"/></p>
 
 If you want to include the form as a menu option in a bigger application, you only need to put it as a `@MenuOption` annotated field like this:
 
