@@ -50,29 +50,3 @@ public class SimpleUI {
 
 ```
 
-## Read request parameters
-
-If you want to read the request parameters to instantiate your UI you only have to create a contructor with an HttpServletRequest as parameter:
-
-```java
-
-@MateuUI(path = "/form")
-@Getter@Setter
-public class SimpleForm {
-
-    public SimpleForm(HttpServletRequest request) {
-        email = request.getParameter("email");
-    }
-
-
-    String email;
-
-
-
-}
-
-```
-
-So you can later do something like this:
-
-`http://localhost:8080/form?email=hola`
