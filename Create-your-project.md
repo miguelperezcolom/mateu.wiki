@@ -1,6 +1,6 @@
 ## Step 1: Have an Spring Boot web project
 
-Obviously you need a valid spring boot project, with **Web** and **Data JPA** enabled. If not, you should go to [Spring Boot Initializr](https://start.spring.io/) and create a new project with the **Web** and the **Data JPA** dependency. Please note that, if you add the Data JPA dependency, you will surely want to add also a database dependency (e.g. **H2**).
+Obviously you need a valid spring boot project, with **Reactive Web** enabled. If not, you should go to [Spring Boot Initializr](https://start.spring.io/) and create a new project with the **Reactive Web** dependency.
 
 **As per today only Spring boot 3.x is supported.**
 
@@ -10,7 +10,7 @@ Obviously you need a valid spring boot project, with **Web** and **Data JPA** en
 
 <dependency>
     <groupId>io.mateu</groupId>
-    <artifactId>mdd-springboot</artifactId>
+    <artifactId>mdd-lit</artifactId>
     <version>1.1.55</version>
 </dependency>
 
@@ -18,7 +18,7 @@ Obviously you need a valid spring boot project, with **Web** and **Data JPA** en
 
 
 
-## Step 3: Create your Mateu UIs like always
+## Step 3: Create your Mateu UI
 
 Nothing special is required.
 
@@ -27,19 +27,15 @@ Nothing special is required.
 package com.example.demo;
 
 import io.mateu.mdd.shared.annotations.MateuUI;
-import lombok.Getter;
 
-@MateuUI("/myui")
-@Getter
-public class MyUI {
-
-    String msg = "Hello world";
+@MateuUI("")
+public class HelloWorld {
 
 }
 
 ```
 
-When you run you spring boot application, you will find your ui at [http:localhost:8080/myui](http:localhost:8080/myui) (for the code above) as expected:
+When you run you spring boot application, you will find your ui at [http:localhost:8080](http:localhost:8080) (for the code above) as expected:
 
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/myui.png?raw=true" width="600"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/helloworld.png?raw=true" width="600"/></p>
