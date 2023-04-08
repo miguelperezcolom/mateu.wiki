@@ -8,8 +8,6 @@
   - [Auth](Auth)
   - [I18n](I18n)
   - [Project composition](Project-inheritance-and-composition)
-- [Supported annotations list](Supported-annotations-list)
-- [Supported properties list](Supported-properties-list)
 - [UX and IA](UX-and-IA)
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [How is it made](How-is-it-made)
