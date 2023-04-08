@@ -24,15 +24,15 @@ Nothing special is required.
 
 ```java
 
-package com.example.demo.uis;
+package com.example.demo;
 
-import io.mateu.mdd.shared.annotations.Home;
-import io.mateu.mdd.core.annotations.MateuUI;
+import io.mateu.mdd.shared.annotations.MateuUI;
+import lombok.Getter;
 
 @MateuUI("/myui")
+@Getter
 public class MyUI {
 
-    @Home
     String msg = "Hello world";
 
 }
