@@ -3,8 +3,6 @@
 - [Videos *](Videos)
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
-  - [MDD Workflow](MDD-Workflow)
-  - [Create your model](Create-your-model)
   - [Create an UI](Create-an-UI)
   - [Java-UI mapping](Java-UI-mapping)
   - [Cruds](Views)
