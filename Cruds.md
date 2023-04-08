@@ -1,6 +1,6 @@
 One of the most typical features of any enterprise application is to show crud views to maintain our entities. This means a list view to list our entities, usually applying some filters, and the ability to create new entities, modify and delete them.
 
-Creating a crud in Mateu is so easy as declaring a Class field with the entity class as value and annotate it with `@MenuOption`:
+Creating a crud in Mateu is so easy as declaring a class which implements the `Crud` interface:
 
 ```java
 package com.example.demo;
