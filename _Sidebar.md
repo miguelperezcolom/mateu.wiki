@@ -1,6 +1,6 @@
 - [Home](./)
 - [See it in action](See-it-in-action)
-- [Videos *](Videos)
+- [Videos](Videos)
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
   - [Forms](Forms)
