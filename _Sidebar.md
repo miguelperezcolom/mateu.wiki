@@ -4,7 +4,7 @@
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
   - [Forms](Forms)
-  - [Cruds](Views)
+  - [Cruds](Cruds)
   - [Auth](Auth)
   - [I18n](I18n)
 - [UX and IA](UX-and-IA)
