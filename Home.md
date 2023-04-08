@@ -11,9 +11,3 @@ Mateu is currently used in production for several projects, and as time goes by 
 **Version 2 of Mateu is born !!**. This new version does not depend on Vaadin and is tied (as per today) to Spring boot 3. 
 
 I hope you like it ;)
-
-
-***
-
-
-Continue with the manual at [see it in action](See-it-in-action).
