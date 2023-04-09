@@ -6,5 +6,40 @@ Mateu uses **annotation processors** only for the `@MateuUI` annotation, in orde
 
 Mateu decouples the frontend and the backend side by using a simple API. Therefore we can seamlessly use different frontend and backend implementations together. E.g. we can use the frontend component against a UI defined with Mateu or against a Camunda workflow engine. We can even create a .Net implementation of that API in order to define our UIS using C#.
 
+In the end we are just building a kind of higher level Vaadin which, also, does not need to keep anything in session. So, instead of working with labels, inputs, or buttons as we do with Vaadin we will work, when using Mateu, with forms, cruds and actions using plain java objects and methods. Also, any object managed by Mateu is fully serializable and can be stored anyway so we do not need to manage sticky sessions for redirecting our user requests always to the same server, neither restarts are gonna take our users out as no session needs to be maintained. In the end, we are just using simple micro services.
+
+### Embedding Mateu UIs
+
+Mateu frontend reference implementation uses web components, so you only need to add the script and use the web component in your page. Something like this:
+
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>This is a demo</title>
+    <script type="module" src="https://unpkg.com/mateu-ui/dist/assets/mateu.js"></script>
+</head>
+<body>
+<mateu-ui uiId="com.example.demoremote.ui.demoApp.DemoApp"
+          baseUrl="https://explorer.mateu.io/mateu/v1">
+</mateu-ui>
+<script>
+    document.documentElement.setAttribute('theme', 'light')
+</script>
+</body>
+</html>
+```
+
+### Composition
+
+TBD
+
+## The journey paradigm
+
+TBD
+
 
 
