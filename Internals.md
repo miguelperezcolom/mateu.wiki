@@ -2,7 +2,7 @@ Mateu simply infers the UI views from the java objects **at runtime**. Every tim
 
 Mateu uses **annotation processors** only for the `@MateuUI` annotation, in order to generate the controller and associate it to a path.
 
-### The architecture of Mateu
+## The architecture of Mateu
 
 Mateu decouples the frontend and the backend side by using a simple API. Therefore we can seamlessly use different frontend and backend implementations together. E.g. we can use the frontend component against a UI defined with Mateu or against a Camunda workflow engine. We can even create a .Net implementation of that API in order to define our UIS using C#.
 
@@ -43,7 +43,7 @@ While you can obviously put something in from of Mateu's API in order to handle 
 
 Those interfaces/classes are `RemoteJourney` and `RemoteMenu`. 
 
-### The journey paradigm
+## The journey paradigm
 
 In Mateu everything is a journey. So, when the user selects a menu option he is indeed starting a journey and every view he sees in the browser is one step of that journey. At every step he can take different actions which, in the end, will bring her/him to another step of the journey.
 
