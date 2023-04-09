@@ -9,7 +9,7 @@
   - [I18n](I18n)
 - [UX and IA](UX-and-IA)
 - [Other MDD frameworks](Other-MDD-frameworks)
-- [How is it made](How-is-it-made)
+- [Internals](Internals)
 - [Roadmap](Roadmap)
 - [Javadoc](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/)
 - [Thanks](Thanks)
