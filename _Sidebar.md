@@ -8,10 +8,10 @@
   - [Auth](Auth)
   - [I18n](I18n)
 - [UX and IA](UX-and-IA)
-- [Other MDD frameworks](Other-MDD-frameworks)
 - [Internals](Internals)
 - [Roadmap](Roadmap)
 - [Javadoc](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/)
+- [Other MDD frameworks](Other-MDD-frameworks)
 - [Thanks](Thanks)
 
 <!--
