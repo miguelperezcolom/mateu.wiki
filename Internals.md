@@ -12,7 +12,7 @@ In the end we are just building a kind of higher level Vaadin which, also, does 
 
 Mateu frontend reference implementation uses web components, so you only need to add the script and use the web component in your page. Something like this:
 
-```
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -35,11 +35,16 @@ Mateu frontend reference implementation uses web components, so you only need to
 
 ### Composition
 
-TBD
+While you can obviously put something in from of Mateu's API in order to handle composition, mixing and routing to any micro services you have behind, you can also easily do it using some special interfaces/classes provided by Mateu.
 
-## The journey paradigm
+Those interfaces/classes are `RemoteJourney` and `RemoteMenu`. 
 
-TBD
+### The journey paradigm
+
+In Mateu everything is a journey. So, when the user selects a menu option he is indeed starting a journey and every view he sees in the browser is one step of that journey. At every step he can take different actions which, in the end, will bring her/him to another step of the journey.
+
+This simplification of the user experience (UX) makes it possible to define a very simple API and, therefore, you only need to develop a pretty simple frontend component or a very simple backend micro service. I have written an implementation of that API for Camunda and another for UIs defined using Mateu.
+
 
 
 
