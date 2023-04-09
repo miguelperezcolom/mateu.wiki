@@ -6,7 +6,7 @@ Fortunately there are other awesome model driven development (MDD) frameworks ou
 - MDD engines (apache isis, openxava, mateu)
 - RAD frameworks (cuba)
 
-I like Mateu as it does not generate code (I definitely do not want more code, but less), it works on Vaadin so I can easily extend my UIs while using pure plain java, and as I can define the whole UI using plain old java it's framework (springboot, j2ee, quarkus) independent. I think this places Mateu as a good (and different) alternative for building our UI.
+I like Mateu as it does not generate code (I definitely do not want more code, but less), it works following very simple paradigms and the frontend and the backend are completely decoupled by a very simple API. I think this places Mateu as a good (and different) alternative for building our UI.
 
 
 ## Jboss Forge
@@ -48,7 +48,7 @@ I think that if I saw it before Mateu MDD would not exist ;) Anyway, now that I 
 
 Fortunately there are some wonderful frameworks for helping you to develop faster and more reliably. Though all of them are great, I think none is perfect. Also, there are a lot of factors that you must consider when choosing your development tool (your team members skills, the kind of applications you build, the mid and long term, and a huge lot more) so I understand that, unfortunately, today there is not a silver bullet which could be the right solution for everyone. At the end I understand that you have to choose the one which better suits your needs, and do your best to assume its weaknesses.
 
-I would say that, from the list, my favourite one is the Cuba framework. If I would have known it before, Mateu MDD would definitely not exist. Anyway today I like more the way that Mateu MDD faces the development. I think Mateu MDD proposes a more java like view of the development, and this brings a lot of good things to you. Also, I see Mateu MDD as a lighter and less intrusive framework, and freedom is one thing which I highly appreciate. Perhaps it makes sense that both frameworks exist.     
+I would say that, from the list, my favourite one is the Cuba framework. Anyway today I like more the way Mateu faces the development. I think Mateu proposes a more java like view of the development, and this brings a lot of good things to you. Also, I see Mateu as a lighter and less intrusive framework, and freedom is one thing which I highly appreciate. Perhaps it makes sense that both frameworks exist.     
 
 I will update this list as I know about other MDD (or similar) tools.
 
