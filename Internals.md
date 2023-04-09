@@ -8,7 +8,11 @@ Mateu decouples the frontend and the backend side by using a simple API. Therefo
 
 In the end we are just building a kind of higher level Vaadin which, also, does not need to keep anything in session. So, instead of working with labels, inputs, or buttons as we do with Vaadin we will work, when using Mateu, with forms, cruds and actions using plain java objects and methods. Also, any object managed by Mateu is fully serializable and can be stored anyway so we do not need to manage sticky sessions for redirecting our user requests always to the same server, neither restarts are gonna take our users out as no session needs to be maintained. In the end, we are just using simple micro services.
 
-### Embedding Mateu UIs
+## Micro frontends
+
+Mateu is tightly related to micro services and micro frontends. We can both easily embed our UIs in any existing website (no matter how it is built) and in existing UIs defined using Mateu.
+
+### Embedding in frontend
 
 Mateu frontend reference implementation uses web components, so you only need to add the script and use the web component in your page. Something like this:
 
@@ -33,7 +37,7 @@ Mateu frontend reference implementation uses web components, so you only need to
 </html>
 ```
 
-### Composition
+### Composition in backend
 
 While you can obviously put something in from of Mateu's API in order to handle composition, mixing and routing to any micro services you have behind, you can also easily do it using some special interfaces/classes provided by Mateu.
 
