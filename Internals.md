@@ -71,7 +71,7 @@ Those interfaces/classes are `RemoteJourney` and `RemoteMenu`. You can use them 
 
 ```
 
-where `aSimpleForm` is the journey type id.
+where `aSimpleForm` is the journey type id in the remote micro service.
 
 ## The journey paradigm
 
