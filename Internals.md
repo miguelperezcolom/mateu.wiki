@@ -34,6 +34,29 @@ Mateu frontend reference implementation uses web components, so you only need to
 </html>
 ```
 
+That would embed the whole UI (including menus) in any website. If you want to embed only a form or crud you can do it with the following snippet:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>This is a demo</title>
+    <script type="module" src="https://unpkg.com/mateu-ui/dist/assets/mateu.js"></script>
+</head>
+<body>
+    <journey-starter journeytypeid="forms_returnsResult"
+                     baseurl="https://explorer.mateu.io/mateu/v1">
+        
+    </journey-starter>
+</body>
+</html>
+``` 
+
+In the end they are just web components, so you can place them wherever you want.
+
 ### Composition in backend
 
 While you can obviously put something in from of Mateu's API in order to handle composition, mixing and routing to any micro services you have behind, you can also easily do it using some special interfaces/classes provided by Mateu.
