@@ -27,12 +27,9 @@ Mateu frontend reference implementation uses web components, so you only need to
     <script type="module" src="https://unpkg.com/mateu-ui/dist/assets/mateu.js"></script>
 </head>
 <body>
-<mateu-ui uiId="com.example.demoremote.ui.demoApp.DemoApp"
+    <mateu-ui uiId="com.example.demoremote.ui.demoApp.DemoApp"
           baseUrl="https://explorer.mateu.io/mateu/v1">
-</mateu-ui>
-<script>
-    document.documentElement.setAttribute('theme', 'light')
-</script>
+    </mateu-ui>
 </body>
 </html>
 ```
