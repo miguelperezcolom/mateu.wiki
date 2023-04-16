@@ -75,6 +75,14 @@ Those three classes will result in a list view like this:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/crud.png?raw=true" width="700"/></p>
 
+Obviously the logic for applying the filters, paging and sorting relies on the `SimpleCrudService` service which we injected in our crud and depends on whet you have behind (e.g. rest endpoints, JPA entities, an sql database, ...).
+
+If you want to enable the addition of new records you just need to overwrite the `Object getNewRecordForm()` method in your crud and return the object which represents that form.
+
+If you want to enable the edition of existing records you just need to overwrite the `Object getDetail(Row row)` method in your crud and return the object which holds the form for that row.
+
+Iy you want to enable the deletion of existing records you just need to overwrite the `void delete(List<Row> selection)` method in you crud and implement the deletion logic.
+
 
 
 Please visit [https://github.com/miguelperezcolom/mateu-mdd/tree/master/demo-remote](https://github.com/miguelperezcolom/mateu-mdd/tree/master/demo-remote) for a complete reference.
