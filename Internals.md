@@ -61,7 +61,17 @@ In the end they are just web components, so you can place them wherever you want
 
 While you can obviously put something in from of Mateu's API in order to handle composition, mixing and routing to any micro services you have behind, you can also easily do it using some special interfaces/classes provided by Mateu.
 
-Those interfaces/classes are `RemoteJourney` and `RemoteMenu`. 
+Those interfaces/classes are `RemoteJourney` and `RemoteMenu`. You can use them as follows:
+
+```java
+
+    @MenuOption
+    private RemoteJourney remoteForm = 
+                 new RemoteJourney("https://demo.mateu.io/mateu/v1", "aSimpleForm");
+
+```
+
+where `aSimpleForm` is the journey type id.
 
 ## The journey paradigm
 
