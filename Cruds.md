@@ -75,7 +75,7 @@ Those three classes will result in a list view like this:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/crud.png?raw=true" width="700"/></p>
 
-Obviously the logic for applying the filters, paging and sorting relies on the `SimpleCrudService` service which we injected in our crud and depends on whet you have behind (e.g. rest endpoints, JPA entities, an sql database, ...).
+Obviously the logic for applying the filters, paging and sorting relies on the `SimpleCrudService` service which we injected in our crud and depends on what you have behind (e.g. rest endpoints, JPA entities, an sql database, ...).
 
 If you want to enable the **addition** of new records you just need to overwrite the `Object getNewRecordForm()` method in your crud and return the object which represents that form.
 
