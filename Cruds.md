@@ -35,8 +35,46 @@ public class SimpleCrud implements Crud<SearchForm, Row> {
 }
 ```
 
-That single class will result in a list view like this:
+You will also need a class to define the search fields:
+
+```java
+package com.example.demoremote.ui.manual;
+
+import lombok.Data;
+
+@Data
+public class SearchForm {
+
+    String text;
+
+}
+```
+
+And another class to define the columns for the list:
+
+```java
+package com.example.demoremote.ui.manual;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data@AllArgsConstructor@NoArgsConstructor
+public class Row {
+
+    String id;
+
+    String name;
+
+    int age;
+
+}
+```
+
+Those three classes will result in a list view like this:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/crud.png?raw=true" width="700"/></p>
+
+
 
 Please visit [https://github.com/miguelperezcolom/mateu-mdd/tree/master/demo-remote](https://github.com/miguelperezcolom/mateu-mdd/tree/master/demo-remote) for a complete reference.
