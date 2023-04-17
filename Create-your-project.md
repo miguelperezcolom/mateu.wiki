@@ -11,7 +11,7 @@ Obviously you need a valid spring boot project, with **Reactive Web** enabled. I
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>mdd-remote-lit</artifactId>
-    <version>2.2.1</version>
+    <version>2.2.2</version>
 </dependency>
 
 ```
