@@ -67,11 +67,11 @@ Those interfaces/classes are `RemoteJourney` and `RemoteMenu`. You can use them 
 
     @MenuOption
     private RemoteJourney remoteForm = 
-                 new RemoteJourney("https://demo.mateu.io/mateu/v1", "aSimpleForm");
+                 new RemoteJourney("https://explorer.mateu.io/mateu/v1", "starWars_starWarsCharacters");
 
 ```
 
-where `aSimpleForm` is the journey type id in the remote micro service.
+where `starWars_starWarsCharacters` is the journey type id in the remote micro service.
 
 ## The journey paradigm
 
