@@ -54,7 +54,7 @@ spring:
 
 ```
 
-It may be useful to increase the log level for spring security:
+It might be useful to also increase the log level for spring security:
 
 ```yml
 
