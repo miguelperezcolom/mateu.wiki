@@ -54,6 +54,20 @@ spring:
 
 ```
 
+It may be useful to increase the log level for spring security:
+
+```yml
+
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
+
+
+```
+
+
 And finally add a class for disabling cssrf and setting urls protection:
 
 ```java
