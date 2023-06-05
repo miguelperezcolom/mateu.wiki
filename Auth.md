@@ -23,6 +23,9 @@ If you are using the default frontend from Mateu you just need to use the `@Keyc
 
 ```
 
+If you just have copy/pasted the code above, you can use `test`/`test` as user/password.
+
+
 ## Protect your endpoints
 
 In order to protect your endpoints you only need to add Spring security as usual. So, in your `pom.xml` add the dependencies:
