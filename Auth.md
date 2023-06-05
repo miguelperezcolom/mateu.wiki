@@ -48,13 +48,9 @@ Then you need to add the configuration in your `application.yml` file:
 spring:
   security:
     oauth2:
-      client:
-        provider:
-          keycloak:
-            issuer-uri: http://keycloak.wefox.com/auth/realms/prueba
-        registration:
-          keycloak:
-            client-id: cliente
+      resourceserver:
+        jwt:
+          issuer-uri: http://keycloak.mateu.io/realms/prueba
 
 ```
 
@@ -67,9 +63,15 @@ And finally add a class for disabling cssrf and setting urls protection:
 public class WebSecurityConfig {
 
     @Bean
-    SecurityWebFilterChain springSecurityFilterChain(final ServerHttpSecurity http) {
+    SecurityWebFilterChain springSecurityFilterChain(ServerHttpSecurity http) {
         http
-                .csrf(csrf -> csrf.disable());
+                .authorizeExchange(exchanges -> exchanges
+                        .pathMatchers("/mateu/**").authenticated()
+                        .anyExchange().permitAll()
+                )
+                .oauth2ResourceServer(oauth2 -> oauth2
+                        .jwt(withDefaults())
+                );
         return http.build();
     }
 
