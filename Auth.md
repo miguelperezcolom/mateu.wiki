@@ -48,11 +48,32 @@ spring:
       client:
         provider:
           keycloak:
-            issuer-uri: https://id-dev.wefox.com/auth/realms/wefox
+            issuer-uri: http://keycloak.wefox.com/auth/realms/prueba
         registration:
           keycloak:
-            client-id: wefox-dp-backoffice
+            client-id: cliente
+
 ```
+
+And finally add a class for disabling cssrf and setting urls protection:
+
+```java
+
+@EnableWebFluxSecurity
+@Configuration
+public class WebSecurityConfig {
+
+    @Bean
+    SecurityWebFilterChain springSecurityFilterChain(final ServerHttpSecurity http) {
+        http
+                .csrf(csrf -> csrf.disable());
+        return http.build();
+    }
+
+}
+
+```
+
 
 # Fine grained UI
 
