@@ -11,7 +11,7 @@ If you are using keycloak you can just follow these steps...
 
 ## Add keycloak to the frontend component
 
-You just need to use the `@KeycloakSecured` annotation to our UI class as follows:
+If you are using the default frontend from Mateu you just need to use the `@KeycloakSecured` annotation to our UI class as follows:
 
 ```java
 
@@ -23,9 +23,36 @@ You just need to use the `@KeycloakSecured` annotation to our UI class as follow
 
 ```
 
-
 ## Protect your endpoints
 
+In order to protect your endpoints you only need to add Spring security as usual. So, in your `pom.xml` add the dependencies:
+
+```xml
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-oauth2-client</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-oauth2-resource-server</artifactId>
+        </dependency>
+```
+
+Then you need to add the configuration in your `application.yml` file:
+
+```yml
+
+spring:
+  security:
+    oauth2:
+      client:
+        provider:
+          keycloak:
+            issuer-uri: https://id-dev.wefox.com/auth/realms/wefox
+        registration:
+          keycloak:
+            client-id: wefox-dp-backoffice
+```
 
 # Fine grained UI
 
