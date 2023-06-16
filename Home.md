@@ -1,6 +1,8 @@
 **Mateu** is a java library for creating awesome and reliable **responsive web applications** from our java classes at speed of light.
 
-The main idea is to achieve it with **the fewest lines of code**. In Mateu you **only** need to know **java**, so you do not need to know about html, javascript, or css to build your apps.
+The main idea is to achieve it with **the fewest lines of code**. 
+
+In Mateu you **only** need to know **java**, so you do not need to know about html, javascript, or css to build your apps.
 
 ### Actual status
 
