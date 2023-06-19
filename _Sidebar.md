@@ -7,6 +7,7 @@
   - [Cruds](Cruds)
   - [Auth](Auth)
   - [I18n](I18n)
+  - [JPA](JPA)
 - [UX and IA](UX-and-IA)
 - [Internals](Internals)
 - [Roadmap](Roadmap)
