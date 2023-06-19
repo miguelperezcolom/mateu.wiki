@@ -66,7 +66,7 @@ public class Team {
 
 ```
 
-When you run you spring boot application, you will find your ui at [http:localhost:8080](http:localhost:8080) (for the code above) as expected:
+When you run you spring boot application and navigate to the `Teams` menu option, you will find your crud as expected:
 
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/teams.png?raw=true" width="600"/></p>
