@@ -7,6 +7,17 @@ That means a valid spring boot 3 project, with **Reactive Web** and **Mateu** as
 ```xml
 
 <dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-data-jpa</artifactId>
+</dependency>
+
+<dependency>
+    <groupId>com.h2database</groupId>
+    <artifactId>h2</artifactId>
+    <scope>runtime</scope>
+</dependency>
+
+<dependency>
     <groupId>io.mateu</groupId>
     <artifactId>mdd-jpa</artifactId>
     <version>2.2.29</version>
