@@ -34,17 +34,14 @@ Nothing special is required.
 
 package com.example.demoremote.domains.nfl.entities;
 
-import lombok.AllArgsConstructor;
 import lombok.Getter;
-import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
-import java.util.UUID;
 
 @Entity
-@Getter@Setter@AllArgsConstructor@NoArgsConstructor
+@Getter@Setter
 public class Team {
 
     @Id
