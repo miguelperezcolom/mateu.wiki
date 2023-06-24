@@ -36,12 +36,14 @@ The components inside every view slot are rendered one below the other, and they
 
 The ViewMetadata can be of different types:
 
-- Form
+- Form <-- remove?
 - Crud
 - Card
 - Stepper
 - Tabs
 - Accordion
+- Action bar
+- Section
 
 Inside a form we can find the following things:
 
@@ -60,7 +62,7 @@ Inside each section we can find:
 - id
 - caption
 - description
-- type
+- type: one of Card, Transparent, Tab, Accordion
 - readOnly
 - actions
 - fieldGroups
