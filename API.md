@@ -40,3 +40,50 @@ The ViewMetadata can be of different types:
 - Crud
 - Card
 - Stepper
+- Tabs
+- Accordion
+
+Inside a form we can find the following things:
+
+- title
+- subtitle
+- status
+- readOnly
+- badges
+- sections
+- actions
+- mainActions
+- validations
+
+Inside each section we can find:
+
+- id
+- caption
+- description
+- type
+- readOnly
+- actions
+- fieldGroups
+
+For each field group we have:
+
+- id
+- caption
+- lines
+
+For each line we have:
+
+- fields
+
+For each field we have:
+
+- id
+- type
+- stereotype
+- observed
+- caption
+- placeholder
+- cssClasses
+- description
+- validations
+- attributes
