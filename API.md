@@ -4,14 +4,14 @@ So, the user can create journeys by clicking on menu options. He/she is presente
 
 ## The model
 
-The main model element is the Step. It contains the information needed for building the UI for any step.
+The main model element is the Step. It contains the information needed for building the UI for any step and includes data, rules and the view definition.
 
 - Step
   - data
   - rules: Rule[]
   - view: View
 
-The view contains the main skeleton for the UI:
+The view contains the main skeleton for the UI, similarly to any html page:
 
 - View
   - title
@@ -26,3 +26,17 @@ The view contains the main skeleton for the UI:
     - components: Component[]
   - footer
     - components: Component[]
+
+The components inside every view slot are rendered one below the other, and they contain the following things:
+
+- Component
+  - id
+  - metadata: ViewMetadata
+  - attributes: Map<String, Object>
+
+The ViewMetadata can be of different types:
+
+- Form
+- Crud
+- Card
+- Stepper
