@@ -2,48 +2,9 @@ I have done my best with Mateu UIs to provide the best user experience (UX) poss
 
 ## Navigation tree 
 
-In order to explain the information architecture (IA) for Mateu UIs I will start by providing a navigation map of the resulting site:
+Since version 2 of Mateu a lot of things have been taken out of Mateu, and so the navigation has been simplified. Now you only have direct components (journeys) exposed under a url and a complete UI which contains a header with a multi level menu.
 
-- public home
-  - menu options
-- login
-  - register
-  - lost password
-  - private home
-    - menu options
-
-where "menu options" stands for any of:
-
-- listings
-  - record editors
-    - field editors
-- custom components
-- parameters forms for method calls
-
-Also, inside each listing we will find:
-
-- header
-- sums
-- main filters
-  - all filters
-- actions
-- list of found items
-
-And inside each editor we will find:
-
-- header
-- kpis
-- actions
-- sections (only one sections visible at a time)
-  - field groups
-    - fields
-      - field related actions
-
-As you can see, the first level is about authentication. This level is **optional** and is only visible if you have marked parts of your UI as private. If there is nothing marked as private, then there is no private part of the site. If everything is private, then there is no public home and the first thing the user sees is the login form.
-
-Both the public and the private zones are structured in areas, though this complexity is hidden and transparent for the user. If you have created areas they will appear as the main menu options, and all of the menus and submenus will be options of each area menu. If you have not declared areas the basic menu options will appear directly in the main application menu.
- 
-Depending on the field complexity specific field editors will be opened for such complex fields (e.g. for embeded objects or collections). Reference fields (e.g. @ManyToOne or @OneToOne annotated fields) will allow to open an editor for that field value if the user is authorized.
+All the authentication stuff has just been removed and is not part of Mateu, so putting parts of your UI under a public or private zones are up to you.
 
 ## Wireframes
 
