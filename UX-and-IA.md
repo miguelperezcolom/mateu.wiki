@@ -47,9 +47,14 @@ Depending on the field complexity specific field editors will be opened for such
 
 ## Wireframes
 
-The View is the top level structure for an step:
+The View is the top level structure for an step which is, basically, a set of slots which matches the typical html5 page structure:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ia_view.png?raw=true" width="400"/></p>
+
+Any of the slots is optional, and will only be visible if it has some content. The slot itself is just a container of components which are layered one below the other:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ia_slot.png?raw=true" width="400"/></p>
+
 
 ## User experience 
 
