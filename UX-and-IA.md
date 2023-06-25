@@ -47,7 +47,9 @@ Depending on the field complexity specific field editors will be opened for such
 
 ## Wireframes
 
-PENDIENTE
+The View is the top level structure for an step:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ia_view.png?raw=true" width="600"/></p>
 
 ## User experience 
 
