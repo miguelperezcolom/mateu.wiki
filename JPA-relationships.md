@@ -15,6 +15,6 @@ In case we know that there are only a few options available we can also annotate
 
 In case the cascade type stated in the annotation is `ALL` or `PERSIST` an embedded crud is displayed instead, as far as the target class is not abstract.
 
-If the target class is abstract or if then the view becomes read only and a crud is displayed. That means that we would modify the other fields by clicking on "Edit" while the x-to-many entities will be managed using the crud.
+If the target class is abstract or if the `mappedBy` attribute in the annotation is present then the view becomes read only and a crud is displayed. That means that we would modify the other fields by clicking on "Edit" while the x-to-many entities will be managed using the crud.
 
 
