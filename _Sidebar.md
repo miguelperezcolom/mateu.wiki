@@ -8,6 +8,7 @@
   - [Auth](Auth)
   - [I18n](I18n)
   - [JPA](JPA)
+    - [Relationships](JPA-relationships)
 - [UX and IA](UX-and-IA)
 - [Internals](Internals)
   - [API](API)
