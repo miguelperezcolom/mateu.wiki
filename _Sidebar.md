@@ -4,6 +4,7 @@
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
   - [Forms](Forms)
+    - [Fields mappings](Field-mappings)
   - [Cruds](Cruds)
   - [Auth](Auth)
   - [I18n](I18n)
