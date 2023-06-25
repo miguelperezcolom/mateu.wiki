@@ -53,7 +53,7 @@ The View is the top level structure for an step which is, basically, a set of sl
 
 Any of the slots is optional, and will only be visible if it has some content. The slot itself is just a container of components which are layered one below the other:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ia_slot.png?raw=true" width="400"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ia_slot.png?raw=true" width="200"/></p>
 
 
 ## User experience 
