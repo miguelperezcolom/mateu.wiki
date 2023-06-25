@@ -2,7 +2,7 @@ I have done my best with Mateu UIs to provide the best user experience (UX) poss
 
 ## Navigation tree 
 
-Since version 2 of Mateu a lot of things have been taken out of Mateu, and so the navigation has been simplified. Now you only have direct components (journeys) exposed under a url and a complete UI which contains a header with a multi level menu.
+Since version 2 of Mateu a lot of things have been taken out of Mateu, and so the navigation has been simplified. Now you only have direct components (forms and cruds, aka journeys) exposed under a url and a complete UI which contains a header with a multi level menu.
 
 All the authentication stuff has just been removed and is not part of Mateu, so putting parts of your UI under a public or private zones are up to you. Usually you would simply use plain Spring boot security for that.
 
