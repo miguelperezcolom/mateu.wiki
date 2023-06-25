@@ -47,6 +47,12 @@ Depending on the field complexity specific field editors will be opened for such
 
 ## Wireframes
 
+A UI is composed of a header and a slot for the step:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ia_ui.png?raw=true" width="400"/></p>
+
+The header is optional, and is only visible it there is a menu to be shown.
+
 The View is the top level structure for an step which is, basically, a set of slots which matches the typical html5 page structure:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ia_view.png?raw=true" width="400"/></p>
