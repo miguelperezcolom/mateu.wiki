@@ -57,6 +57,10 @@ That would embed the whole UI (including menus) in any website. If you want to e
 
 In the end they are just web components, so you can place them wherever you want.
 
+#### Performance considerations
+
+Please notice that the bundle weights something like 300KB, so you will perhaps want to preload it from a login page or similar in order to avoid blank page times. You can also add a spinner in the html and it would disappear when the javascript is loaded.
+
 ### Composition in backend
 
 While you can obviously put something in from of Mateu's API in order to handle composition, mixing and routing to any micro services you have behind, you can also easily do it using some special interfaces/classes provided by Mateu.
