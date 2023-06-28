@@ -4,7 +4,7 @@ Mateu central point is its API. This API supports the UI paradigm implemented in
 
 So, the user can create journeys by clicking on menu options. He/she is presented the next step in that journey and he/she can ask to run actions from any step.
 
-At some point, I will provide additional endpoints to bundle some calls, for efficiency reasons.
+At some point, I will provide additional endpoints to bundle some calls, for efficiency reasons. E.g. running one action alway implies recovering the updated status of a journey and the current step, so we can bundle them together in 1 only network roundtrip.
 
 Please notice that the api only understands one level (journey / step / actions), so nested components must be handled by the implementor using the action ids or whatever.
 
