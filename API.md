@@ -17,6 +17,8 @@ The main model element is the Step. It contains the information needed for build
   - rules: Rule[]
   - view: View
 
+Please notice that data and rules are common for all the components inside a view, so you need to add prefixes or whatever in order to avoid conflicts.
+
 The view contains the main skeleton for the UI, similarly to any html page:
 
 - View
