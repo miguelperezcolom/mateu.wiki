@@ -1,5 +1,7 @@
 Mateu simply infers the UI views from the java objects **at runtime**. Every time you ask for an url Mateu looks for the corresponding java object, inspects it using java reflection, and creates the view. The reason for using java reflection instead of meta programming with annotation processing is because it allows us not to access at compile time to all of the entities and classes we are going to navigate through. By using java reflection we can create the uis on the fly, while the performance keeps all right.
 
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-0.png?raw=true" width="800"/></p>
+
 Mateu uses **annotation processors** only for the `@MateuUI` annotation, in order to generate the controller and associate it to a path.
 
 ## The architecture of Mateu
