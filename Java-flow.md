@@ -74,6 +74,33 @@ A `Form` contains the structure/metadata for building a form.
 
 A class is by default translated to a `Form`, where the fields are inferred from the class fields and the actions are inferred from the class methods (the ones that are annotated with `@Action` or `@MainAction`).
 
+#### Crud
+
+A `Crud` is used for store the definition of a crud or listing. 
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-16.png?raw=true" width="500"/></p>
+ 
+This is the translation for any class implementing the `Crud<SearchForm, Row>` interface. Please notice the `Crud<SearchForm, Row>` interface will force you to implement te following methods:
+
+```java
+public class MyCrud implements Crud<MySearchForm, MyRow> {
+    @Override
+    public Flux<MyRow> fetchRows(MySearchForm filters, 
+                                 List<SortCriteria> sortOrders, 
+                                 int offset, 
+                                 int limit) throws Throwable {
+        return null;
+    }
+
+    @Override
+    public Mono<Long> fetchCount(MySearchForm filters) throws Throwable {
+        return null;
+    }
+}
+```
+
+
+
 
 
 
