@@ -13,6 +13,7 @@
 - [UX and IA](UX-and-IA)
 - [Internals](Internals)
   - [API](API)
+  - [Java flow](Java-flow)
 - [Roadmap](Roadmap)
 - [Javadoc](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/)
 - [Other MDD frameworks](Other-MDD-frameworks)
