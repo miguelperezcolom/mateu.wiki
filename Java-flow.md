@@ -36,7 +36,11 @@ So, we have several endpoints / flows:
 - get step
 - run action
 
-Let's look at them in detail.
+Let's look at them in detail but, before, let's make clear how the requests arrive to Mateu's code:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-7.png?raw=true" width="400"/></p>
+
+So, the generated controller translates the http request to the `MateuService` class. From now we will look at the flow starting at `MateuService`.
 
 ### Get ui
 
