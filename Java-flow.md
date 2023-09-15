@@ -80,7 +80,7 @@ A `Crud` is used for store the definition of a crud or listing.
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-16.png?raw=true" width="500"/></p>
  
-This is the translation for any class implementing the `Crud<SearchForm, Row>` interface. Please notice the `Crud<SearchForm, Row>` interface will force you to implement te following methods:
+This is the translation for any class implementing the `Crud<SearchForm, Row>` interface. Please notice the `Crud<SearchForm, Row>` interface will force you to implement the following methods:
 
 ```java
 public class MyCrud implements Crud<MySearchForm, MyRow> {
