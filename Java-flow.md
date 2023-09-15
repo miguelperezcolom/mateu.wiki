@@ -26,6 +26,21 @@ Once the component is loaded in the browser it will start asking the API for wha
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-5.png?raw=true" width="500"/></p>
 
+So, we have several endpoints / flows:
+
+- get ui
+- create journey
+- get journey
+- get step
+- run action
+
+Let's look at them in detail.
+
+### Get ui
+
+This endpoint retrieves the menu definition, and the header. It also returns the default journey type id (the journey type for the home view).
+
+
 
 
 
