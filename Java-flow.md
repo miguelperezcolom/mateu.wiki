@@ -46,6 +46,22 @@ So, the generated controller translates the http request to the `MateuService` c
 
 This endpoint retrieves the menu definition, and the header. It also returns the default journey type id (the journey type for the home view).
 
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-9.png?raw=true" width="300"/></p>
+
+The UIMapper is the main actor here. The UIMapper receives as parameter the UI class name, and it creates a new instance and uses java reflection to look for the menu options and sets it as the class for inferring the home page:
+
+`ui.setHomeJourneyTypeId(uiInstance.getClass().getName());`
+
+### Create journey
+
+This endpoint creates a journey from a journey type id. In our case the journey type id is the id of the menu option which, typically, if the name of the field used to define the menu option.
+
+
+
+
+
+
+
 
 
 
