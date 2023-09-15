@@ -20,7 +20,7 @@ So, the user asks for the url as stated in the `@MateuUI` annotation.
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-3.png?raw=true" width="300"/></p>
 
-That will go to the `HelloController` (generated from our `Hello` class) which will serve the html, which includes the frontend componentof Mateu which, in the end, is painting things in the browser and sending the user actions (e.g. clicks) to the Mateu API.
+That will go to the `HelloController` (remember, it's generated from our `Hello` class) which will serve the html, which includes the frontend componentof Mateu which, in the end, is painting things in the browser and sending the user actions (e.g. clicks) to the Mateu API.
 
 
 
