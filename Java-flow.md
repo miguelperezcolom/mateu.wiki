@@ -99,6 +99,11 @@ public class MyCrud implements Crud<MySearchForm, MyRow> {
 }
 ```
 
+### Get journey
+
+This endpoint creates return the status from a journey id. The status is basically used to know the id of the current step.
+
+
 
 
 
