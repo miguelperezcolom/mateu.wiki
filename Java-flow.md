@@ -115,7 +115,7 @@ This endpoint returns the view definition and data for a step from a journey id 
 
 This endpoint runs an action for a step from a journey id, step id and action id. There is no return value for this endpoint, other than a 200.
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-20.png?raw=true" width="400"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-20.png?raw=true" width="800"/></p>
 
 
 
