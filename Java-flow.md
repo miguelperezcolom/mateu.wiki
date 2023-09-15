@@ -44,8 +44,16 @@ So, the generated controller translates the http request to the `MateuService` c
 
 It is important to understand that `MateuService` is a simply orchestrator which calls command and queries. While commands create or update journeys and steps, queries only read them in order to send the json to the frontend component in the browser.
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-21.png?raw=true" width="400"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-21.png?raw=true" width="600"/></p>
 
+Commands use to follow always the same pseudocode:
+
+- create target class instance
+- fill it with data from request body
+- call any method if necessary
+- create and store a new step from the result of the method call, or update the current step and store it
+
+When storing and restoring from the store the instance is serialized and deserialized.
 
 ### Get ui
 
