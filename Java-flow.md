@@ -1,2 +1,13 @@
 Here we are gonna review the flow in the java side of Mateu.
 
+## First stage: code generation
+
+Mateu is generating 3 classes for any class `XX` annotated with `@MateuUI`:
+
+- `XXConfig`: a spring boot configuration for adding Mateu packages to spring boot class scanning
+- `XXController`: a controller for serving a `index.html` file at the path specified in the `@MateuUI` annotation
+- `XXMateuController`: a controller for serving the rest API which is the core of Mateu
+
+
+
+
