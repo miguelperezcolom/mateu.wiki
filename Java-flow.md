@@ -24,7 +24,7 @@ That will go to the `HelloController` (remember, it's generated from our `Hello`
 
 Once the component is loaded in the browser it will start asking the API for what to paint, following the following sequence:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-6.png?raw=true" width="500"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-17.png?raw=true" width="500"/></p>
 
 ## The API calls
 
