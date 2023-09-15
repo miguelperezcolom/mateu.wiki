@@ -62,7 +62,7 @@ This command basically creates a `JourneyContainer` instance and stores it in th
 
 This is the structure of a `JourneyContainer`:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-13.png?raw=true" width="500"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-14.png?raw=true" width="500"/></p>
 
 Please notice the `Data` component is just a `Map<String, Object>`, even though we represent it as a class for clarity sake.
 
