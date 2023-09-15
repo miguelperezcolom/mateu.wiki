@@ -8,7 +8,7 @@ Mateu is generating 3 classes for any class `XX` annotated with `@MateuUI`:
 - `XXController`: a controller for serving a `index.html` file at the path specified in the `@MateuUI` annotation
 - `XXMateuController`: a controller for serving the rest API which is the core of Mateu
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-1.png?raw=true" width="600"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-1.png?raw=true" width="700"/></p>
 
 
 
