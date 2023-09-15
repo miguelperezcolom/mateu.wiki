@@ -66,6 +66,14 @@ This is the structure of a `JourneyContainer`:
 
 Please notice the `Data` component is just a `Map<String, Object>`, even though we represent it as a class for clarity sake.
 
+#### Form
+
+A `Form` contains the structure/metadata for building a form.
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-15.png?raw=true" width="500"/></p>
+
+A class is by default translated to a `Form`, where the fields are inferred from the class fields and the actions are inferred from the class methods (the ones that are annotated with `@Action` or `@MainAction`).
+
 
 
 
