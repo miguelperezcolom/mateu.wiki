@@ -30,17 +30,22 @@ Once the component is loaded in the browser it will start asking the API for wha
 
 So, we have several endpoints / flows:
 
-- get ui
-- create journey
-- get journey
-- get step
-- run action
+- get ui (GET)
+- create journey (POST)
+- get journey (GET)
+- get step (GET)
+- run action (POST)
 
-Let's look at them in detail but, before, let's make clear how the requests arrive to Mateu's code:
+POST requests make changes in the journeys, while GET requests only read data. Let's look at them in detail but, before, let's make clear how the requests arrive to Mateu's code:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-7.png?raw=true" width="400"/></p>
 
 So, the generated controller translates the http request to the `MateuService` class. From now we will look at the flow starting at `MateuService`. We will leave the remote UI thing out for the sake of simplicity.
+
+It is important to understand that `MateuService` is a simply orchestrator which calls command and queries. While commands create or update journeys and steps, queries only read them in order to send the json to the frontend component in the browser.
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-21.png?raw=true" width="400"/></p>
+
 
 ### Get ui
 
