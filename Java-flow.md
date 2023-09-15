@@ -56,12 +56,13 @@ The UIMapper is the main actor here. The UIMapper receives as parameter the UI c
 
 This endpoint creates a journey from a journey type id. In our case the journey type id is the id of the menu option which, typically, if the name of the field used to define the menu option.
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-9.png?raw=true" width="300"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-10.png?raw=true" width="300"/></p>
 
 This command basically creates a `JourneyContainer` instance and stores it in the `JourneyStore`. The journey container contains at this point only the first step of the journey.
 
 This is the structure of a `JourneyContainer`:
 
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-11.png?raw=true" width="500"/></p>
 
 
 
