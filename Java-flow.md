@@ -10,7 +10,7 @@ Mateu is generating 3 classes for any class `XX` annotated with `@MateuUI`:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-1.png?raw=true" width="700"/></p>
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-2.png?raw=true" width="700"/></p>
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-2.png?raw=true" width="300"/></p>
 
 
 
