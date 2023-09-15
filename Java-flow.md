@@ -103,6 +103,7 @@ public class MyCrud implements Crud<MySearchForm, MyRow> {
 
 This endpoint creates return the status from a journey id. The status is basically used to know the id of the current step.
 
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-18.png?raw=true" width="400"/></p>
 
 
 
