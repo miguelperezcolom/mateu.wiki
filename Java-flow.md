@@ -40,7 +40,7 @@ Let's look at them in detail but, before, let's make clear how the requests arri
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-7.png?raw=true" width="400"/></p>
 
-So, the generated controller translates the http request to the `MateuService` class. From now we will look at the flow starting at `MateuService`.
+So, the generated controller translates the http request to the `MateuService` class. From now we will look at the flow starting at `MateuService`. We will leave the remote UI thing out for the sake of simplicity.
 
 ### Get ui
 
@@ -55,6 +55,16 @@ The UIMapper is the main actor here. The UIMapper receives as parameter the UI c
 ### Create journey
 
 This endpoint creates a journey from a journey type id. In our case the journey type id is the id of the menu option which, typically, if the name of the field used to define the menu option.
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-9.png?raw=true" width="400"/></p>
+
+This command basically creates a `JourneyContainer` instance and stores it in the `JourneyStore`. The journey container contains at this point only the first step of the journey.
+
+This is the structure of a `JourneyContainer`:
+
+
+
+
 
 
 
