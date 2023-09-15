@@ -105,8 +105,17 @@ This endpoint creates return the status from a journey id. The status is basical
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-18.png?raw=true" width="400"/></p>
 
+### Get step
 
+This endpoint returns the view definition and data for a step from a journey id and step id. The step is what is actually painted in the browser.
 
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-19.png?raw=true" width="400"/></p>
+
+### Run action
+
+This endpoint runs an action for a step from a journey id, step id and action id. There is no return value for this endpoint, other than a 200.
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-20.png?raw=true" width="400"/></p>
 
 
 
