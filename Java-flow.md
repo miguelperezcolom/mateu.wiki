@@ -22,9 +22,11 @@ So, the user asks for the url as stated in the `@MateuUI` annotation.
 
 That will go to the `HelloController` (remember, it's generated from our `Hello` class) which will serve the html, which includes the frontend component of Mateu which, in the end, is painting things in the browser and sending the user actions (e.g. clicks) to the Mateu API.
 
-Once the component is loaded in the browser it will start asking the API for what to paint, following the following sequence:
+Once the component is loaded in the browser it will start asking the API for what to paint, according the following sequence:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-17.png?raw=true" width="500"/></p>
+
+There is an obvious performance improvement pending in that sequence, as we could merge the POST and the subsequent calls to get the journey status and step in the same call. So, 1 http call instead of 3.
 
 ## The API calls
 
