@@ -26,7 +26,7 @@ Once the component is loaded in the browser it will start asking the API for wha
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-17.png?raw=true" width="500"/></p>
 
-There is an obvious performance improvement pending in that sequence, as we could merge the POST and the subsequent calls to get the journey status and step in the same call. So, 1 http call instead of 3.
+There is an obvious performance improvement pending in that sequence, as we could merge the POST (create journey and run action) call and the subsequent calls (get journey and get step) in the same call. So, 1 http call instead of 3.
 
 ## The API calls
 
