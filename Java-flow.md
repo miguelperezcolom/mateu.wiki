@@ -48,7 +48,7 @@ It is important to understand that `MateuService` is a simply orchestrator which
 
 Commands use to follow always the same pseudocode:
 
-- create target class instance
+- create target class instance (retrieving the step from the store if needed, being the journey store service responsible of creating the instance)
 - fill it with data from request body
 - call any method if necessary
 - create and store a new step (view) from the result of the method call, or update the current step and store it
@@ -61,8 +61,7 @@ The journey store is used to keep the state among calls to the api. The micro se
 
 The default journey store implementation will keep the journey in the micro service memory (so you can only have 1 micro service instance or set sticky sessions so the user always goes to the same micro service instance) but there is another implementation which stores the journeys in the database using JPA. I still have pending a development to store the journey in the client which, I think, could be a better solution.
 
-The journey stores the dtos for the views (the json which travel to the browser), and also stores the class name and the data required for recreating an instance of the object which we used to infer the view. This is something that I will surely change, so only the class name and the data will be stored here and, if I want to cache the dtos, I would use another thing. 
-
+The journey stores the dtos for the views (the json which travel to the browser), and also stores the class name and the data required for recreating an instance of the object which we used to infer the view. As per today too much responsibility lives in the journey store and this is something that I will surely change, so only the class name and the data will be stored here and, if I want to cache the dtos, I would use another thing. 
 
 ### Get ui
 
