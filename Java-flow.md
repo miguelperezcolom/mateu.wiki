@@ -55,6 +55,15 @@ Commands use to follow always the same pseudocode:
 
 When storing and restoring from the store the instance is serialized and deserialized.
 
+#### The journey store
+
+The journey store is used to keep the state among calls to the api. The micro service is stateless so we need to store the journey somewhere if we want to manage calls referred to the same journey. 
+
+The default journey store implementation will keep the journey in the micro service memory (so you can only have 1 micro service instance or set sticky sessions so the user always goes to the same micro service instance) but there is another implementations which stores the journeys in the database using JPA. I still have pending a development to store the journey in the client which, I think, could be a better solution.
+
+The journey stores the dtos for the views (the json which travel to the browser), and also stores the class name and the data required for recreating an instance of the object which we used to infer the view. This is something that I will surely change, so only the class name and the data will be stored here and, if I want to cache the dtos, I would use another thing. 
+
+
 ### Get ui
 
 This endpoint retrieves the menu definition, and the header. It also returns the default journey type id (the journey type for the home view).
