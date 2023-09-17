@@ -140,6 +140,11 @@ This endpoint runs an action for a step from a journey id, step id and action id
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mateu-java-flow-0-20.png?raw=true" width="800"/></p>
 
+## Conclusion
+
+The backend side of Mateu is just about implementing the api. This backend connects the api calls to plain java objects which are instantiated as needed and, at some point, infers the views (the json which will travel back to the frontend) using java reflection.
+
+There is a little mess with the journey store and some pending improvements but, overall, it works.
 
 
 
