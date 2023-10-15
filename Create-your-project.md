@@ -10,8 +10,8 @@ Obviously you need a valid spring boot project, with **Reactive Web** enabled. I
 
 <dependency>
     <groupId>io.mateu</groupId>
-    <artifactId>mdd-remote-lit</artifactId>
-    <version>2.2.55</version>
+    <artifactId>embedded-front</artifactId>
+    <version>2.2.63</version>
 </dependency>
 
 ```
