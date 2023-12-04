@@ -1,6 +1,6 @@
 The explorer app for demoing Mateu is available at https://snazzy-axolotl-972053.netlify.app
 
-Here we will check what's the setup for that server (the good old way with no docker!).
+Here we will check what's the setup for that server (the good old way with no docker nor kubernetes!).
 
 ## Architecture
 
