@@ -170,6 +170,7 @@ Just browse https://snazzy-axolotl-972053.netlify.app/
  
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu/blob/master/doc/images/server-2.png?raw=true" width="600"/></p>
 
+For only 3.29 eur/month
 
 
 
