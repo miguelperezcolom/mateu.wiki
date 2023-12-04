@@ -14,3 +14,37 @@ Here we will check what's the setup for that server (the good old way with no do
 So, we got the cheapest (3.29 eur/month) server with Centos installed.
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu/blob/master/doc/images/server-0.png?raw=true" width="600"/></p>
+
+### Install nginx
+
+```bash
+    yum install epel-release
+    yum install nginx -y
+    systemctl start nginx
+    systemctl status nginx
+```
+### Configure domain
+
+```
+    vi /etc/nginx/conf.d/explorer.conf
+```
+
+content for `/etc/nginx/conf.d/explorer.conf`:
+```
+server {
+
+    listen 80;
+    listen [::]:80;
+
+    server_name explorer.mateu.io;
+
+    location / {
+        proxy_pass       http://localhost:8081;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header Host $http_host;
+    }
+
+}
+```
+
