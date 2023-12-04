@@ -14,6 +14,8 @@ This is the basic architecture diagram:
 - The cheapest server from Hetzner for running our java app for the demo
 - DNS managed in GoDaddy for pointing `explorer.mateu.io` to the server running the java app (we could just use the public ip of our Hetzner server, but it will be nicer to use something like `explorer.mateu.io`)
 
+Using Netlify to deploy an static website and Npmjs for publishing our artifacts is just about following their instructions, so I will focus on the server setup only. Remember, that server will run our little java app serving the API consumed by the frontend component.
+
 ## Hetzner server setup
 
 So, we get the cheapest (3.29 eur/month) server with Centos installed.
