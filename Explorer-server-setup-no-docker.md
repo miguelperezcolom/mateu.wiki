@@ -11,7 +11,7 @@ Here we will check what's the setup for that server (the good old way with no do
 
 ## Hetzner server setup
 
-So, we got the cheapest (3.29 eur/month) server with Centos installed.
+So, we get the cheapest (3.29 eur/month) server with Centos installed.
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu/blob/master/doc/images/server-0.png?raw=true" width="600"/></p>
 
@@ -48,6 +48,7 @@ server {
 }
 ```
 
+
 ### Reload nginx
 
 ```bash
@@ -58,6 +59,92 @@ server {
 This is from my GoDaddy account, for the domain mateu.io:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu/blob/master/doc/images/server-1.png?raw=true" width="600"/></p>
+
+### Install java
+
+```bash
+    dnf install java-latest-openjdk 
+    java -version
+    alternatives --config java
+```
+
+### Create a directory for our jar
+
+```bash
+    mkdir /root/mateu
+```
+
+### Upload the jar for the demo app
+
+From our laptop:
+
+```bash
+    scp demo/target/demo-0.0.1-SNAPSHOT.jar root@explorer.mateu.io:/root/mateu
+```
+
+### Create script for starting our app
+
+```bash
+    vi /root/mateu.sh
+``` 
+
+And this is the content for `/root/mateu.sh`:
+```
+#!/bin/bash
+
+WORKDIR=/root/mateu
+
+cd $WORKDIR
+java -jar demo-0.0.1-SNAPSHOT.jar
+```
+
+and run:
+```bash
+    chmod +x /root/mateu.sh
+```
+
+### Create service for starting and stopping our app
+
+```bash
+vi /etc/systemd/system/mateu.service
+``` 
+
+This is the content of `/etc/systemd/system/mateu.service`:
+
+```
+[Unit]
+Description=Mateu service
+After=syslog.target network.target
+[Service]
+SuccessExitStatus=143
+User=root
+Group=root
+
+Type=simple
+
+ExecStart=/root/mateu.sh
+ExecStop=/bin/kill -15 $MAINPID
+
+[Install]
+WantedBy=multi-user.target
+
+```
+
+Now update the daemon and start the service:
+```bash
+
+   systemctl daemon-reload
+   systemctl start mateu
+ 
+
+``` 
+
+If you want to start the service after each restart, just run:
+```bash
+
+    systemctl enable mateu
+
+```
 
 ### Add free https certificate from LetsEncrypt
 
@@ -76,12 +163,7 @@ the crontab entry is:
 0 0 */10 * * certbot renew >> /logs/certbot-cron.log 2>&1
 ```
 
-### Install java
 
-```bash
-    dnf install java-latest-openjdk 
-    java -version
-    alternatives --config java
-```
+
 
 
