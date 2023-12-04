@@ -163,6 +163,13 @@ the crontab entry is:
 0 0 */10 * * certbot renew >> /logs/certbot-cron.log 2>&1
 ```
 
+## Final result
+
+Just browse https://snazzy-axolotl-972053.netlify.app/
+
+ 
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu/blob/master/doc/images/server-2.png?raw=true" width="600"/></p>
+
 
 
 
