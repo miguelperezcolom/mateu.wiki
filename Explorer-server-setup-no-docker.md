@@ -23,7 +23,7 @@ So, we got the cheapest (3.29 eur/month) server with Centos installed.
     systemctl start nginx
     systemctl status nginx
 ```
-### Configure domain
+### Configure nginx
 
 ```
     vi /etc/nginx/conf.d/explorer.conf
@@ -47,4 +47,41 @@ server {
 
 }
 ```
+
+### Reload nginx
+
+```bash
+    systemctl reload nginx
+```
+## Add record to DNS
+
+This is from my GoDaddy account, for the domain mateu.io:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu/blob/master/doc/images/server-1.png?raw=true" width="600"/></p>
+
+### Add free https certificate from LetsEncrypt
+
+```bash
+
+   yum install certbot
+   certbot --nginx -d explorer.mateu.io
+   yum install python3-certbot-nginx
+   certbot --nginx -d explorer.mateu.io
+   crontab -e
+
+```
+
+the crontab entry is:
+```
+0 0 */10 * * certbot renew >> /logs/certbot-cron.log 2>&1
+```
+
+### Install java
+
+```bash
+    dnf install java-latest-openjdk 
+    java -version
+    alternatives --config java
+```
+
 
