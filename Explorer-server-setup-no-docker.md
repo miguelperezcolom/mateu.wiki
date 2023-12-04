@@ -8,3 +8,7 @@ Here we will check what's the setup for that server (the good old way with no do
 - Npm CDNs for deploying the latest version of the javascript from https://unpkg.com/mateu-ui/dist/assets/mateu.js
 - The cheapest server from Hetzner for running our java app for the demo
 - DNS managed in GoDaddy for pointing explorer.mateu.io to the server running the java app
+
+## Hetzner server setup
+
+So, we got the cheapest (3.29 eur/month) server with Centos installed.
