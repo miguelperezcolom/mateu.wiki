@@ -20,6 +20,8 @@ So, we get the cheapest (3.29 eur/month) server with Centos installed.
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu/blob/master/doc/images/server-0.png?raw=true" width="600"/></p>
 
+And start installing things in our little server.
+
 ### Install nginx
 
 ```bash
