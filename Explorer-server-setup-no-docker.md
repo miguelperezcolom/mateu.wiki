@@ -65,6 +65,8 @@ This is from my GoDaddy account, for the domain mateu.io:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu/blob/master/doc/images/server-1.png?raw=true" width="600"/></p>
 
+## Back to our server
+
 ### Install java
 
 ```bash
