@@ -183,6 +183,88 @@ Just browse https://snazzy-axolotl-972053.netlify.app/
 
 For only 3.29 eur/month. Instead of the demo app from Mateu it could be your own application.
 
+## Bonus: restart on jar upload
+
+If we want our app to be restart each time we upload the file we need to add the following:
+
+- a script for restarting the service after some delay
+- a script for watching the file and calling the script above
+- a service so the watcher is started after reboot
+
+So, we will have a file called `/root/schedule-restart.sh`:
+
+```bash
+#!/bin/bash
+
+if test -f /root/mateu/control.txt; then
+    echo "/root/mateu/control.txt exists."
+else
+    touch /root/mateu/control.txt
+    sleep 30s && systemctl restart mateu
+    rm -rf /root/mateu/control.txt
+fi
+
+```
+
+Also, we will have a file called `/root/watch-mateu.sh`:
+
+```bash
+#!/bin/bash
+
+if [ -z "$(which inotifywait)" ]; then
+    echo "inotifywait not installed."
+    echo "In most distros, it is available in the inotify-tools package."
+    exit 1
+fi
+
+counter=0;
+
+function execute() {
+    counter=$((counter+1))
+    echo "Detected change n. $counter"
+    eval "$@"
+}
+
+inotifywait --monitor --format "%e %w%f" \
+--event modify,move,create,delete /root/mateu/demo-0.0.1-SNAPSHOT.jar \
+| while read changed; do
+    echo $changed
+    execute "/root/schedule-restart.sh &"
+done
+```
+
+And we will have a file called `/etc/systemd/system/watch-mateu.service`:
+
+```bash
+[Unit]
+Description=Watch Mateu service
+After=syslog.target network.target
+[Service]
+SuccessExitStatus=143
+User=root
+Group=root
+
+Type=simple
+
+ExecStart=/root/watch-mateu.sh
+ExecStop=/bin/kill -15 $MAINPID
+
+[Install]
+WantedBy=multi-user.target
+
+```
+
+We also need to register the service:
+
+```bash
+    systemctl daemon-reload
+    systemctl enable watch-mateu
+```
+
+And that's all. Now the java app should restart each time we upload a new version of the jar file. 
+
+
+
 
 
 
