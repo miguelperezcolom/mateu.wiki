@@ -6,7 +6,7 @@ This is the general architecture for the frontend stuff:
 
 <p align="center"><img src="https://github.com/miguelperezcolom/mateu/blob/master/doc/images/front-0.png?raw=true" width="800"/></p>
 
-#### Diagram explanation
+Diagram explanation:
 
 1. events bubble up from components after user actions (e.g. click, type, ...)
 2. the mediator calls the service
@@ -30,19 +30,19 @@ This application is responsible for managing the menu and is the container for t
 
 ### Journey app 
 
-This applications is responsible for managing a journey, and is the container for the views. This app has only 4 commands and 2 queries:
+This applications is responsible for managing a journey, and is the container for the views. This app has only 4 commands:
 
 - start journey
 - call action
 - go back
 - go to index
 
-and:
+and 2 queries:
 
 - get journey
 - get step
 
- 
+
 
 ## Main components
 
