@@ -1,0 +1,21 @@
+Here we will review the architecture and nice to know things regarding the frontend component included with Mateu.
+
+## General arch overview
+
+This is the general architecture for the frontend stuff:
+
+<p align="center"><img src="https://github.com/miguelperezcolom/mateu/blob/master/doc/images/front-0.png?raw=true" width="800"/></p>
+
+#### Diagram explanation
+
+1. events bubble up from components after user actions (e.g. click, type, ...)
+2. the mediator calls the service
+3. the service (orchestrator) calls commands 
+4. the command modifies the state and stores it
+5. the state is retrieved from the store by queries
+6. the service uses the queries to retrieve the state
+7. the service posts the new state using the upstream
+8. the state goes to the mediator through the upstream
+9. the mediator propagates the state down to the components by prop drilling
+
+ 
