@@ -18,6 +18,32 @@ This is the general architecture for the frontend stuff:
 8. the state goes to the mediator through the upstream
 9. the mediator propagates the state down to the components by prop drilling
 
+We have indeed 2 applications following that architecture: `ui` and `journey`.
+
+### UI app
+
+This application is responsible for managing the menu and is the container for the journey. This app has only 2 commands:
+
+- create journey
+- load UI
+
+
+### Journey app 
+
+This applications is responsible for managing a journey, and is the container for the views. This app has only 4 commands and 2 queries:
+
+- start journey
+- call action
+- go back
+- go to index
+
+and:
+
+- get journey
+- get step
+
+ 
+
 ## Main components
 
 Let's check the main components of our frontend:
