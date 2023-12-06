@@ -18,4 +18,15 @@ This is the general architecture for the frontend stuff:
 8. the state goes to the mediator through the upstream
 9. the mediator propagates the state down to the components by prop drilling
 
+## Main components
+
+Let's check the main components of our frontend:
+
+- `mateu-ui` displays the menu and is the container for the journey
+- `journey-starter` manages the journey life-cycle and is the container for the current journey step  
+- `journey-step` the container for the view
+- `mateu-view` displays the view for the current step
+
+
+
  
