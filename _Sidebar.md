@@ -13,6 +13,7 @@
 - [UX and IA](UX-and-IA)
 - [Internals](Internals)
   - [API](API)
+  - [Fronted](Frontend)
   - [Java flow](Java-flow)
   - [Tips and tricks](Developer-tips-and-tricks)
   - [Explorer server setup (no docker!)](Explorer-server-setup-no-docker)
