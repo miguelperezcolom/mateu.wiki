@@ -31,6 +31,7 @@ And start installing things in our little server.
     yum install nginx -y
     systemctl start nginx
     systemctl status nginx
+    systemctl enable nginx
 ```
 ### Configure nginx
 
