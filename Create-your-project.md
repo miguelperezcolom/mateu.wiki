@@ -11,7 +11,7 @@ Obviously you need a valid spring boot project, with **Reactive Web** enabled. I
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>embedded-front</artifactId>
-    <version>2.4.38</version>
+    <version>2.4.41</version>
 </dependency>
 
 ```
