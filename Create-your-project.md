@@ -1,6 +1,6 @@
 ## Step 1: Have an Spring Boot web project
 
-Obviously you need a valid spring boot project, with **Reactive Web** enabled. If not, you should go to [Spring Boot Initializr](https://start.spring.io/) and create a new project with the **Reactive Web** dependency.
+Obviously you need a valid spring boot project, with **Reactive Web** (Webflux) enabled. If not, you should go to [Spring Boot Initializr](https://start.spring.io/) and create a new project with the **Reactive Web** dependency.
 
 **As per today only Spring boot 3 is supported.**
 
