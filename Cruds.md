@@ -85,4 +85,4 @@ Iy you want to enable the **deletion** of existing records you just need to over
 
 By overwriting those methods Mateu will infer that those operations are supported and will paint the corresponding buttons.
 
-Please visit [https://github.com/miguelperezcolom/mateu-mdd/tree/master/demo-remote](https://github.com/miguelperezcolom/mateu-mdd/tree/master/demo-remote) for a complete reference.
+Please visit [https://github.com/miguelperezcolom/mateu/tree/master/demo](https://github.com/miguelperezcolom/mateu/tree/master/demo) for a complete reference.
