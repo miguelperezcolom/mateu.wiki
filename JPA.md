@@ -20,7 +20,7 @@ That means a valid spring boot 3 project, with **Reactive Web** and **Mateu** as
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>jpa</artifactId>
-    <version>2.4.74</version>
+    <version>2.4.75</version>
 </dependency>
 
 ```
