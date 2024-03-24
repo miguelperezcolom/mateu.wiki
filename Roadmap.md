@@ -7,6 +7,7 @@ This is my roadmap (revisited again, and again):
   - recover the missing features from version 1
   - decouple Mateu from springboot/webflux. Add support for springboot/mvc, quarkus, micronaut, jee, jse, ...
 - create an adapter for .Net and Go
+- create an adapter for BPMN workflow engines like Camunda and Flowable, and also for a CMS (e.g. Magnolia or build one)
 - create ports for android native apps and javafx
 - try to make it visible in spring boot initializr
 
