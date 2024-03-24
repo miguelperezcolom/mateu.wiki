@@ -1,6 +1,6 @@
 Mateu is currently being refactored. Due to dedication constraints there are some restrictions for the current version 2:
 
-- only webflux supported
+- only **springboot/webflux** supported
 - the documentation is not finished
 - not fully covered by tests yet, so things can be broken at some point
 - some features from version 1 are missing
