@@ -1,4 +1,5 @@
 - [Home](./)
+- [Disclaimer](Disclaimer)
 - [See it in action](See-it-in-action)
 - [Videos](Videos)
 - [User manual](User-manual)
