@@ -1,1 +1,1 @@
-Icecream instead of pyramid. Why? TBD
+Ice cream instead of pyramid. Why? TBD
