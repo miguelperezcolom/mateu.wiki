@@ -17,6 +17,7 @@
   - [Fronted](Frontend)
   - [Java flow](Java-flow)
   - [Tips and tricks](Developer-tips-and-tricks)
+  - [Testing strategy](Testing-strategy)
   - [Explorer server setup (no docker!)](Explorer-server-setup-no-docker)
 - [Roadmap](Roadmap)
 - [Javadoc](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/)
