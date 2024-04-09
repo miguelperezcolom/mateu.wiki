@@ -3,7 +3,7 @@ This is my roadmap (revisited again, and again):
 - make it production ready
   - add the right test coverage
   - when covered refactor for cleaning up, performance and making it truly reactive (it will be version 3 of mateu)
-  - rebuild the documentation for v2
+  - rebuild the documentation for v3
   - add some interfaces like Section and FieldGroup and also enable dynamic definition of UIs
   - recover the missing features from version 1
   - decouple Mateu from springboot/webflux. Add support for springboot/mvc, quarkus, micronaut, jee, jse, ...
