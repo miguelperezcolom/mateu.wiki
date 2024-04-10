@@ -7,7 +7,7 @@ Vaadin for their wonderful framework, and for offering it as open source
 
 SonarCloud for their great tool, and for making it freely available for open source projects
 
-<span style="background-color: black;"><img src="https://www.sonarqube.org/assets/logo-31ad3115b1b4b120f3d1efd63e6b13ac9f1f89437f0cf6881cc4d8b5603a52b4.svg" width="150px"/></span>
+<span style="background-color: black;"><img src="https://assets-eu-01.kc-usercontent.com/c9070a0b-191e-01d1-d983-7e70035d7082/889c710e-6b94-4802-b299-a2e169107e42/SonarCloud_Logo.svg" width="150px"/></span>
 
 <hr>
 
