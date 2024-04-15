@@ -7,7 +7,7 @@
   - [Forms](Forms)
     - [Field mappings](Field-mappings)
   - [Cruds](Cruds)
-  - [Dynamic UI](Dynamic-UI)
+  - [Dynamic UIs](Dynamic-UIs)
   - [Auth](Auth)
   - [I18n](I18n)
   - [JPA](JPA)
