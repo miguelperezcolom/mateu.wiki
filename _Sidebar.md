@@ -13,6 +13,7 @@
   - [JPA](JPA)
     - [Relationships](JPA-relationships)
   - [Custom components](Custom-components)
+  - [Micro frontends](Micro-frontends)
 - [UX and IA](UX-and-IA)
 - [Internals](Internals)
   - [API](API)
