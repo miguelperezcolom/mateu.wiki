@@ -4,3 +4,11 @@ This matches exceedingly with the micro services approach, as each team can mana
 
 Remember that with Mateu you have a web component in the frontend which comsumes a simple rest api. That simple api is designed so we can easily route the calls to different microservices according to the path of the rest api call. In the backend side your Mateu UI is just a simple api implementor.
 
+The usual picture is the following:
+
+<p align="center"><img src="images/distributed_1.svg" width="600"/></p>
+
+So, the api calls issued by the web component in the frontend reach a gateway which, in turn, proxies the calls to the right micro service. 
+
+
+
