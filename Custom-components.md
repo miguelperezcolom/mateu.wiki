@@ -88,3 +88,9 @@ And the browser will show this:
 <p align="center"><img src="images/webcomponent.png" width="500"/></p>
 
 For the example we are using the `model-viewer` web component but you can create your own and do any api call from there. A micro frontend, indeed.
+
+## Listen to events from the web component
+
+TBD
+
+
