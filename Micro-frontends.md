@@ -44,3 +44,10 @@ That would embed the whole UI (including menus) in any website. If you want to e
 ``` 
 
 In the end they are just web components, so you can place them wherever you want.
+
+## Passing parameters from the frontend
+
+TBD
+
+
+
