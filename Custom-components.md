@@ -69,7 +69,9 @@ Which ends up in the following html which goes to the browser
 <html lang="en">
 <head>
     ...
-  <script type='module' src='https://ajax.googleapis.com/ajax/libs/model-viewer/3.0.1/model-viewer.min.js'></script>
+  <script type='module' 
+          src='https://ajax.googleapis.com/ajax/libs/model-viewer/3.0.1/model-viewer.min.js'>
+  </script>
     ...
 </head>
 <body>
