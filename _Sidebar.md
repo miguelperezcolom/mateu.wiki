@@ -14,7 +14,7 @@
     - [Relationships](JPA-relationships)
   - [Custom components](Custom-components)
   - [Micro frontends](Micro-frontends)
-  - [Apps federation](Apps-federation)
+  - [Distributed UIs](Distributed-UIs)
 - [UX and IA](UX-and-IA)
 - [Internals](Internals)
   - [API](API)
