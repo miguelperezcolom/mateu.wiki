@@ -62,6 +62,25 @@ public class Home {
 
 ```
 
+Which ends up in the following html which goes to the browser
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    ...
+  <script type='module' src='https://ajax.googleapis.com/ajax/libs/model-viewer/3.0.1/model-viewer.min.js'></script>
+    ...
+</head>
+<body>
+  
+    ...
+  
+</body>
+</html>
+```
+
+
 And the browser will show this:
 
 <p align="center"><img src="images/webcomponent.png" width="500"/></p>
