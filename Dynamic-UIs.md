@@ -1,4 +1,4 @@
-Mateu provides 2 special interfaces: `DynamicUI`, `DynamicStep`, `DynamicForm` and `DynamicCrud`.
+Mateu provides 4 special interfaces: `DynamicUI`, `DynamicStep`, `DynamicForm` and `DynamicCrud`.
 
 ```java
 public interface DynamicUI {
@@ -24,5 +24,6 @@ public interface DynamicCrud {
 }
 ```
 
-By implementing those interfaces you can directly supply the dtos supplied to the frontend, instead of using annotated classes for defining the UI.
+By implementing those interfaces you can directly supply the dtos returned to the frontend, instead of using annotated classes for defining the UI.
 
+TBD: add an example
