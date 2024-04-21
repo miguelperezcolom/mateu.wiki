@@ -10,7 +10,7 @@
   - [Dynamic UIs](Dynamic-UIs)
   - [Auth](Auth)
   - [I18n](I18n)
-  - [Cruds from epositories](Cruds-from-repositories)
+  - [Cruds from repositories](Cruds-from-repositories)
   - [Custom components](Custom-components)
   - [Micro frontends](Micro-frontends)
   - [Distributed UIs](Distributed-UIs)
