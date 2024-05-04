@@ -7,12 +7,6 @@ public interface DynamicUI {
 ```
 
 ```java
-public interface DynamicUI {
-  Mono<UI> build(ServerHttpRequest serverHttpRequest);
-}
-```
-
-```java
 public interface DynamicForm {
     Mono<Form> build(ServerHttpRequest serverHttpRequest);
 }
