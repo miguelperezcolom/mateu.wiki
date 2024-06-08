@@ -47,7 +47,7 @@ The attribute `customers` above will add a menu option to your menu so the user 
 
 It will look something like this:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/customers.png?raw=true" width="600"/></p>
+<p align="center"><img src="images/customers.png?raw=true" width="600"/></p>
 
 
 ### Annotate your JPA entities

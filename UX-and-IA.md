@@ -10,17 +10,17 @@ All the authentication stuff has just been removed and is not part of Mateu, so 
 
 A UI is composed of a header and a slot for the step:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ia_ui.png?raw=true" width="400"/></p>
+<p align="center"><img src="images/ia_ui.png?raw=true" width="400"/></p>
 
 The header is optional, and is only visible it there is a menu to be shown.
 
 The View is the top level structure for an step which is, basically, a set of slots which matches the typical html5 page structure:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ia_view.png?raw=true" width="400"/></p>
+<p align="center"><img src="images/ia_view.png?raw=true" width="400"/></p>
 
 Any of the slots is optional, and will only be visible if it has some content. The slot itself is just a container of components which are layered one below the other:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ia_slot.png?raw=true" width="200"/></p>
+<p align="center"><img src="images/ia_slot.png?raw=true" width="200"/></p>
 
 
 ## User experience 

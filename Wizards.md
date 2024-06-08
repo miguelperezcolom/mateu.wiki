@@ -57,12 +57,12 @@ And that's all.
 
 This would an example of the **first page** of a wizard:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/wizard01.png?raw=true" width="600"/></p>
+<p align="center"><img src="images/wizard01.png?raw=true" width="600"/></p>
 
 
 And this could the an example of the **last page** of a wizard:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/wizard02.png?raw=true" width="600"/></p>
+<p align="center"><img src="images/wizard02.png?raw=true" width="600"/></p>
 
 
 ## Read request parameters

@@ -68,11 +68,11 @@ public class Recurso {
 
 By publishing rest endpoints in this way CORS is enabled by default. You can check http://localhost:8080/apis to see the list of published endpoints and links to view them with swagger-ui, and generate server side and client side code using swagger codegen.
 
-![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/allapis.png?raw=true)
+![MDD](images/allapis.png?raw=true)
 
 If you follow the links you get:
 
-![MDD](https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/swagger-ui.png?raw=true)
+![MDD](images/swagger-ui.png?raw=true)
 
 Mateu MDD uses Jersey under the hood.
 

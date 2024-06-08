@@ -28,13 +28,13 @@ public class MySimpleApp {
 
 It would result in something like this:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/ui01.png?raw=true" width="600"/></p>
+<p align="center"><img src="images/ui01.png?raw=true" width="600"/></p>
 
 
 And remember it's fully responsive:
 
 <p align="center"><table align="center" border=0 width=600>
-<tr><td><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mobile01.png?raw=true" width="300"/></td><td></td><td><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/mobile02.png?raw=true" width="300"/></td></tr>
+<tr><td><img src="images/mobile01.png?raw=true" width="300"/></td><td></td><td><img src="images/mobile02.png?raw=true" width="300"/></td></tr>
 <tr><td align="center">As seen on mobile</td><td></td><td align="center">Menu opened on mobile</td></tr></table></p>
 
 
@@ -126,7 +126,7 @@ public class MySimpleApp {
 
 The typical aspect of the menu bar is like this, showing the app name and the menu options:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/header_simple.png?raw=true" width="973"/></p>
+<p align="center"><img src="images/header_simple.png?raw=true" width="973"/></p>
 
 
 
@@ -185,11 +185,11 @@ public class FinancialArea {
 
 This is the typical header with areas, which shows the current area and its menus:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/header_complex.png?raw=true" width="971"/></p>
+<p align="center"><img src="images/header_complex.png?raw=true" width="971"/></p>
 
 And this is what happens when you clic on the area icon or area name, so a window pop ups to let us choose which area we want to change to:
 
-<p align="center"><img src="https://github.com/miguelperezcolom/mateu-mdd/blob/master/doc/images/changeareav2.png?raw=true" width="1021"/></p>
+<p align="center"><img src="images/changeareav2.png?raw=true" width="1021"/></p>
 
 
 ## UI components
