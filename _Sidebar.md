@@ -8,6 +8,7 @@
     - [Field mappings](Field-mappings)
   - [Cruds](Cruds)
   - [Dynamic UIs](Dynamic-UIs)
+  - [Async UIs](Async-UIs)
   - [Auth](Auth)
   - [I18n](I18n)
   - [Cruds from repositories](Cruds-from-repositories)

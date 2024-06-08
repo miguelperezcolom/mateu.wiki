@@ -7,8 +7,8 @@ public interface DynamicUI {
 ```
 
 ```java
-public interface DynamicUI {
-  Mono<UI> build(ServerHttpRequest serverHttpRequest);
+public interface DynamicStep {
+    Mono<Step> build(ServerHttpRequest serverHttpRequest);
 }
 ```
 

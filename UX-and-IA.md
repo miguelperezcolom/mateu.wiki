@@ -1,4 +1,4 @@
-I have done my best with Mateu UIs to provide the best user experience (UX) possible. Along this chapter we will review the information architecture and UX considerations that have been used to build the Mateu user interface.
+I have done my best with Mateu UIs to provide the best user experience (UX) possible. Along this chapter we will review the information architecture (IA) and UX considerations that have been used to build the Mateu user interface.
 
 ## Navigation tree 
 
