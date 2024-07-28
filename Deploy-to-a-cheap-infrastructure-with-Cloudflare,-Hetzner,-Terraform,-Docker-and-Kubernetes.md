@@ -4,7 +4,7 @@ Please notice that any application built with Spring boot and Mateu is, in the e
 
 This means that we are gonna use:
 
-- Cloudfare as DNS/CDN/proxy and for providing the certificates
+- Cloudfare as DNS/CDN/proxy and for providing the certificates for https
 - Hetzner as cloud provider. We will use servers, the load balancer, private networks and firewalls
 - Terraform for creating our infrastructure in Hetzner
 - Kubernetes to orchestrate our containers
