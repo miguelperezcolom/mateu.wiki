@@ -13,3 +13,9 @@ This means that we are gonna use:
 
 This can indeed be seen in action at https://demo.mateu.io
 
+Bonus tasks:
+
+- Set up observability (send our logs to a log aggregator, traces, metrics and alarms)
+- Set up a database server (e.g. postgresql)
+- Create a distributed UI
+
