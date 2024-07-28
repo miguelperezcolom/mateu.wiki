@@ -17,5 +17,6 @@ Bonus tasks:
 
 - Set up observability (send our logs to a log aggregator, traces, metrics and alarms)
 - Set up a database server (e.g. postgresql)
+- Secure our UI using Cloud-Iam (Keycloak), Auth0, Supertokens, Cognito, ....
 - Create a distributed UI from several micro services
 
