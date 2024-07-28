@@ -16,7 +16,7 @@ Mateu frontend reference implementation uses web components, so you only need to
 </head>
 <body>
     <mateu-ui uiId="com.example.demoremote.ui.demoApp.DemoApp"
-          baseUrl="https://explorer.mateu.io/mateu/v1">
+              baseUrl="https://explorer.mateu.io/mateu/v1">
     </mateu-ui>
 </body>
 </html>
