@@ -1,4 +1,4 @@
-### Explorer
+### Feature explorer
 
 To see it in action just go to [https://demo.mateu.io/](https://demo.mateu.io/). 
 
