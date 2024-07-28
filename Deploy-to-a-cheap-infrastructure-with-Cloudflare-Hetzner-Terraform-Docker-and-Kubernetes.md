@@ -19,4 +19,5 @@ Bonus tasks:
 - Set up a database server (e.g. postgresql)
 - Secure our UI using Cloud-Iam (Keycloak), Auth0, Supertokens, Cognito, ....
 - Create a distributed UI from several micro services
+- Add a service mesh (e.g. Istio) for capabilities like zero-trust security, observability, and advanced traffic management
 
