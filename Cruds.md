@@ -22,13 +22,13 @@ public class SimpleCrud implements Crud<SearchForm, Row> {
     SimpleCrudService service;
 
     @Override
-    public List<Row> fetchRows(SearchForm filters, List<SortCriteria> sortOrders,
+    public Flux<Row> fetchRows(SearchForm filters, List<SortCriteria> sortOrders,
                                int offset, int limit) throws Throwable {
         return service.fetchRows(filters, sortOrders, offset, limit);
     }
 
     @Override
-    public int fetchCount(SearchForm filters) throws Throwable {
+    public Mono<Long> fetchCount(SearchForm filters) throws Throwable {
         return service.fetchCount(filters);
     }
 
