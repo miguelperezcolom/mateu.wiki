@@ -22,7 +22,7 @@
   - [Java flow](Java-flow)
   - [Tips and tricks](Developer-tips-and-tricks)
   - [Testing strategy](Testing-strategy)
-  - [Explorer server setup (no docker!)](Explorer-server-setup-no-docker)
+  - [Deploy to a cheap infrastructure with Cloudflare, Hetzner, Terraform, Docker and Kubernetes](Deploy-to-a-cheap-infrastructure-with-Cloudflare-Hetzner-Terraform-Docker-and-Kubernetes)
 - [Roadmap](Roadmap)
 - [Javadoc](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/)
 - [Other MDD frameworks](Other-MDD-frameworks)
