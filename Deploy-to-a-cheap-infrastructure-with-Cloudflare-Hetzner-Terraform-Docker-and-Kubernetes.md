@@ -1,6 +1,6 @@
 The demo project is deployed to a cheap infrastructure (approx. 15 eur/month). Here I explain how it is achieved.
 
-Any application built with Spring boot and Mateu is, in the end, just an executable jar. You can run it locally or you can deploy it to any server and run it there. The interesting point here is that we are gonna create a more production ready deployment (scalable, reliable, ...) doing it as per today's standard way.
+Please notice that any application built with Spring boot and Mateu is, in the end, just an executable jar. You can run it locally or you can deploy it to any server and run it there. The interesting point here is that we are gonna create a more production ready deployment (scalable, reliable, ...) doing it as per today's standard way.
 
 This means that we are gonna use:
 
