@@ -5,7 +5,7 @@ Fortunately there are other awesome model driven development (MDD) frameworks ou
 - code generators (spring roo, jbos forge and jhipster)
 - MDD engines (apache isis, openxava, mateu)
 - RAD frameworks (cuba)
-- Low code platforms (OutSystems, Appian, ...)
+- Low code platforms (OutSystems, Appian, APEX, ...)
 
 I like Mateu as it does not generate code (I definitely do not want more code, but less), it works following very simple paradigms and the frontend and the backend are completely decoupled by a very simple API. I think this places Mateu as a good (and different) alternative for building our UI.
 
