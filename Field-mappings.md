@@ -4,3 +4,13 @@ So a `String` fields maps to an input element in the UI, an `int` field maps to 
 a `boolean` field maps to a checkbox, and an enum field maps to a radio button and so on.
 
 The field label is inferred from the field name, and Mateu looks for JSR-380 javax standard validation annotations to set client side validations.
+
+## Change the default behavior
+
+As we have seen Mateu does his best to infer the UI from our java code. However, some times we need to change the default behavior for adjusting the UI.
+
+One common thing we usually want to do is to change the default label for a field. We can do that by annotating our field with the `@Caption`.
+
+Boolean values can be represented with a checkbox but they can also be painted as a radio button or as a toggle in the UI. For doing that we can just annotate our boolean field with `@UseRadioButtons` or `@Toggle`.
+
+ 
