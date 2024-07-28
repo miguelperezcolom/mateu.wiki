@@ -5,9 +5,9 @@ So, a form to send an email could be something like this:
 ```java
 package com.example.demo;
 
-import io.mateu.mdd.shared.annotations.MainAction;
-import io.mateu.mdd.shared.annotations.MateuUI;
-import io.mateu.mdd.shared.annotations.TextArea;
+import io.mateu.core.domain.uidefinition.shared.annotations.MainAction;
+import io.mateu.core.domain.uidefinition.shared.annotations.MateuUI;
+import io.mateu.core.domain.uidefinition.shared.annotations.TextArea;
 import lombok.Getter;
 import lombok.Setter;
 import org.springframework.context.annotation.Scope;
