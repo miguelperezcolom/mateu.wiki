@@ -5,9 +5,9 @@ Creating a crud in Mateu is so easy as declaring a class which implements the `C
 ```java
 package com.example.demo;
 
-import io.mateu.mdd.core.interfaces.Crud;
-import io.mateu.mdd.shared.annotations.MateuUI;
-import io.mateu.mdd.shared.interfaces.SortCriteria;
+import io.mateu.core.domain.uidefinition.core.interfaces.Crud;
+import io.mateu.core.domain.uidefinition.shared.annotations.MateuUI;
+import io.mateu.core.domain.uidefinition.core.interfaces.SortCriteria;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
