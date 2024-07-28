@@ -13,9 +13,9 @@ import lombok.Setter;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Service;
 
-@MateuUI("/form")                  // this sets the url
-@Service@Scope("prototype")        // use prototype scope if you do not want every user to share the same form
-@Getter@Setter                     // needed to make the fields visible in the form
+@MateuUI("/form")             // this sets the url
+@Service@Scope("prototype")   // use prototype scope if you do not want every user to share the same form
+@Getter@Setter                // needed to make the fields visible in the form
 public class SimpleForm {
 
     String email;
