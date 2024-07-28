@@ -1,12 +1,6 @@
-Mateu infers UI element from the java field inside a class.
+Mateu infers the UI element from the java fields inside a class.
 
-Here we will see those mappings in detail.
+So far, a `String` fields maps to an input element in the UI, an `int` field maps to an input element which only allows integers,
+a `boolean` field maps to a checkbox, and enum field maps to a radio button and so on.
 
-## Basic fields
-
-## Objects
-
-## Collections
-
-## Maps
- 
+The field label is inferred from the field name.  
