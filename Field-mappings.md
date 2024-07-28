@@ -13,4 +13,8 @@ One common thing we usually want to do is to change the default label for a fiel
 
 Boolean values can be represented with a checkbox but they can also be painted as a radio button or as a toggle in the UI. For doing that we can just annotate our boolean field with `@UseRadioButtons` or `@Toggle`.
 
+For limiting the number of possible values that the user can enter for an String, int or double field we can use the `@ValuesProviderMethod` annotation and provide the name of a method returning `List<Value>` in the same form class. We can also annotate our field with `@ValuesProvider` and provide a class implementing the `ValuesListProvider` interface.
+
+
+
  
