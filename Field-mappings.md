@@ -15,9 +15,7 @@ Boolean values can be represented with a checkbox but they can also be painted a
 
 For limiting the number of possible values that the user can enter for an String, int or double field we can use the `@ValuesProviderMethod` annotation and provide the name of a method returning `List<Value>` in the same form class. We can also annotate our field with `@ValuesProvider` and provide a class implementing the `ValuesListProvider` interface.
 
-We also have several annotations for changing the layout of our form: `@SameLine`, `@Section` or `@FieldGroup`.
-
-TBD: other look and feel annotations, flow related stuff, badges, partial forms, ...
+We also have several annotations for changing the layout of our form: `@SameLine`, `@Section`, `@FieldGroup`, ...
 
 Please visit [https://github.com/miguelperezcolom/mateu/tree/master/demo](https://github.com/miguelperezcolom/mateu/tree/master/demo) for a complete reference.
 
