@@ -17,5 +17,5 @@ Bonus tasks:
 
 - Set up observability (send our logs to a log aggregator, traces, metrics and alarms)
 - Set up a database server (e.g. postgresql)
-- Create a distributed UI
+- Create a distributed UI from several micro services
 
