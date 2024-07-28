@@ -26,7 +26,7 @@ Nothing special is required.
 
 package com.example.demo;
 
-import io.mateu.mdd.shared.annotations.MateuUI;
+import io.mateu.core.domain.uidefinition.shared.annotations.MateuUI;
 
 @MateuUI("")
 public class HelloWorld {
