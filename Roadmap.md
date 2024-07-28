@@ -11,5 +11,6 @@ This is my roadmap (revisited again, and again):
 - create an adapter for BPMN workflow engines like Camunda and Flowable, and also for a CMS (e.g. Magnolia or build one)
 - create ports for android native apps and javafx
 - try to make it visible in spring boot initializr
+- perhaps add a port for Micronaut
 
 If the force is with me ;)
