@@ -26,4 +26,3 @@ public interface DynamicCrud {
 
 By implementing those interfaces you can directly supply the dtos returned to the frontend, instead of using annotated classes for defining the UI.
 
-TBD: add an example
