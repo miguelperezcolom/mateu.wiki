@@ -5,4 +5,4 @@ Mateu is currently being refactored. Due to dedication constraints there are som
 - not fully covered by tests yet, so things can be broken at some point
 - some features from version 1 are missing
 
-I hope I will be able to bring it back to a complete production ready state during 2024.
+I hope I will be able to bring it back to a complete production ready state during 2024, with version 3.
