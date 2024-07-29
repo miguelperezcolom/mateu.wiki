@@ -98,13 +98,13 @@ public class WebSecurityConfig {
 
 If you want a fine grained access controls you can use the `@Private` and `@ReadOnly` annotations in order to hide menu options, actions and fields, or in order to make a field read only according to the user and its roles.
 
-For that to work you need to implement the interface `MateuSecurityManager` and point to your implementation using the java SPI (service provider), or you can simply add the following dependency:
+For that to work you need to implement the interface `MateuSecurityManager` and provide your own implementation, or you can simply add the following dependency:
 
 ```xml
   <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>springboot-security</artifactId>
-    <version>2.4.75</version>
+    <version>3.0-alpha.3</version>
   </dependency>
 ```
 
