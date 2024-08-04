@@ -3,7 +3,7 @@ Mateu uses reflection for inferring the UI. Even though the computing cost is al
 ```java
 
 @SpringBootApplication
-@EnableCaching
+@EnableCaching // add this annotation to save some cpu cycles
 public class DemoRemoteApplication {
 
   public static void main(String[] args) {
