@@ -1,4 +1,4 @@
-Mateu uses reflection for inferring the UI. Even though the computing cost is almost negligible, we can easily avoid some cpus cycles and some milliseconds by adding the `@EnableCaching` annotation to our spring boot application.
+Mateu uses reflection for inferring the UI. Even though the computing cost is almost negligible, we can easily avoid some cpus cycles and save some milliseconds by adding the `@EnableCaching` annotation to our spring boot application.
 
 ```java
 
