@@ -85,7 +85,12 @@ You will probably want to create a simple bash script (or windows shell script) 
 java -jar target/demo-mateu-alpha-0.0.1-SNAPSHOT.jar
 ```
 
-Remember you can create an alias to easily call it or an alias to your script, instead of providing the full path :)
+Remember you can create an alias to easily call it or an alias to your script, instead of providing the full path :). E.g.:
+
+```bash
+alias mycli='java -jar /an-absolute-path/demo-mateu-alpha-0.0.1-SNAPSHOT.jar'
+```
+
 
 ### Optionally, deploy it to Homebrew or similar
 
