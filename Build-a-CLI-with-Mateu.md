@@ -6,6 +6,7 @@ The only thing you need in order to build your web browser based CLI with Mateu 
 
 - open the browser when your application starts
 - finish the java application by calling `exit` in the last call
+- create a bash script to run your app
 
 ### Open the browser
 
@@ -73,6 +74,16 @@ public class HelloWorld {
 ``` 
 
 As the server will be stopped after calling the end method please notice it is a good practice to redirect the user to a report file or, at least, give a message saying something like `You are done. You can now close this browser window.`. We cannot close the browser window from javascript (unless we opened it from the client side) so this is the best way to handle this behavior.  
+
+### Create a bash script to run your app
+
+You will probably want to create a simple bash script (or windows shell script) to run your appp. It can be something like this:
+
+```bash
+java -jar target/demo-mateu-alpha-0.0.1-SNAPSHOT.jar
+```
+
+Remember you can create an alias to easily call it, instead of providing the full path :)
 
 ## Conclusion
 
