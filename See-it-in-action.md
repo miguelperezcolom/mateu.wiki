@@ -1,8 +1,7 @@
-### Feature explorer
 
 To see Mateu in action just go to:
 
-- https://demo.mateu.io for a components explorer
+- https://demo.mateu.io for a component/feature explorer
 - https://demo.mateu.io/helloworld for a hello world
 - https://demo.mateu.io/simpleform for a simple form
 
