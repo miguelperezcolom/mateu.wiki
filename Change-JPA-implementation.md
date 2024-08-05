@@ -1,4 +1,0 @@
-- eclipselink
-- openjpa
-- hibernate
-- datanucleus
