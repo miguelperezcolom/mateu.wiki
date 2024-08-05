@@ -16,6 +16,7 @@
   - [Custom components](Custom-components)
   - [Micro frontends](Micro-frontends)
   - [Distributed UIs](Distributed-UIs)
+  - [Build a CLI with Mateu](Build-a-CLI-with-Mateu)
 - [UX and IA](UX-and-IA)
 - [Internals](Internals)
   - [API](API)
