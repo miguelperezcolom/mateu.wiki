@@ -87,6 +87,10 @@ java -jar target/demo-mateu-alpha-0.0.1-SNAPSHOT.jar
 
 Remember you can create an alias to easily call it or an alias to your script, instead of providing the full path :)
 
+### Optionally, deploy it to Homebrew or similar
+
+TBD
+
 ## Conclusion
 
 You do not need to write your CLI tools in bash or python. You just need to use Mateu to easily build a nice web browser based UI and provide a better user experience.
