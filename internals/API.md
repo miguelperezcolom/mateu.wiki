@@ -1,6 +1,6 @@
 Mateu central point is its API. This API supports the UI paradigm implemented in Mateu which, basically, says that every user interaction is part of a journey.
 
-<p align="center"><img src="../images/mateu-java-flow-0-17.png?raw=true" width="500"/></p>
+<p align="center"><img src="images/mateu-java-flow-0-17.png?raw=true" width="500"/></p>
 
 So, the user can create journeys by clicking on menu options. He/she is presented the next step in that journey and he/she can ask to run actions from any step.
 
