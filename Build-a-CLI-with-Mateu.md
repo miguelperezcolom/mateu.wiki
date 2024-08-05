@@ -7,7 +7,7 @@ The only thing you need in order to build your web browser based CLI with Mateu 
 - open the browser when your application starts
 - finish the java application by calling `exit` in the last call
 - create a bash script or an alias to run your app
-- optionally, deploy it to Homebrew or similar
+- optionally, deploy it to Homebrew
 
 
 ### Open the browser
@@ -92,9 +92,14 @@ alias mycli='java -jar /an-absolute-path/demo-mateu-alpha-0.0.1-SNAPSHOT.jar'
 ```
 
 
-### Optionally, deploy it to Homebrew or similar
+### Optionally, deploy it to Homebrew
 
-TBD
+You have very good documentation for doing that:
+
+- https://docs.brew.sh/Adding-Software-to-Homebrew
+- https://www.veracode.com/blog/secure-development/distribute-your-java-app-brew
+- https://blog.derlin.ch/from-jar-to-brew
+
 
 ## Conclusion
 
