@@ -25,7 +25,7 @@
   - [Testing strategy](Testing-strategy)
   - [Deploy to a cheap infrastructure with Cloudflare, Hetzner, Terraform, Docker and Kubernetes](Deploy-to-a-cheap-infrastructure-with-Cloudflare,-Hetzner,-Terraform,-Docker-and-Kubernetes)
 - [Roadmap](Roadmap)
-- [Javadoc](https://miguelperezcolom.github.io/mateu-mdd/javadoc/mdd-vaadin/)
+- [Javadoc](https://miguelperezcolom.github.io/mateu/)
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [Thanks](Thanks)
 
