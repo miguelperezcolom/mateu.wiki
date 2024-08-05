@@ -17,7 +17,7 @@ public class MyUI {
 
 Please note that you can create so many UIs as you want. Just remember to set a different `path` to each one to avoid collissions.
 
-If you only want to publish a form with some actions the work almost finishes here (please look at [Forms](Forms) to see the whole story) but, if you want to expose your jpa entities with cruds, listings, add menu options, etc you should keep reading. 
+If you only want to publish a form with some actions the work almost finishes here (please look at [Forms](user-manual/Forms.md) to see the whole story) but, if you want to expose your jpa entities with cruds, listings, add menu options, etc you should keep reading. 
 
 ### Expose your JPA entities with CRUDs
 

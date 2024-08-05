@@ -6,7 +6,7 @@ Remember that with Mateu you have a web component in the frontend which comsumes
 
 The usual picture is the following:
 
-<p align="center"><img src="images/distributed_1.svg" width="600"/></p>
+<p align="center"><img src="../images/distributed_1.svg" width="600"/></p>
 
 So, the api calls issued by the web component in the frontend reach a gateway which, in turn, proxies and routes the calls to the right micro service.
 

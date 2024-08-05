@@ -1,6 +1,6 @@
 ## Step 1: Have an Spring Boot web project with Mateu
 
-That means a valid spring boot 3 project, with **Reactive Web** and **Mateu** as explained at [Create your project](Create-your-project).
+That means a valid spring boot 3 project, with **Reactive Web** and **Mateu** as explained at [Create your project](user-manual/Create-your-project.md).
 
 ## Step 2: Add JPA dependencies
 

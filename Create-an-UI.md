@@ -10,7 +10,7 @@ This chapter focuses on the second point.
 
 Building an UI with Mateu is so easy as creating a class and adding some annotations. 
 
-Your ui can be a simple form or it can be a full application with menus, and submenus. If you only want to create a form please visit [Forms](Forms). If you want to create an app with menus, home, etc please keep reading.
+Your ui can be a simple form or it can be a full application with menus, and submenus. If you only want to create a form please visit [Forms](user-manual/Forms.md). If you want to create an app with menus, home, etc please keep reading.
 
 Creating an UI with Mateu is so easy as this:
 
@@ -194,7 +194,7 @@ And this is what happens when you clic on the area icon or area name, so a windo
 
 ## UI components
 
-Your UI menu options can be use by the user to open a [crud view](Views) to maintain your entities, a [form](Forms) to trigger some logic, or get some data (perhaps in the form of a file to be downloaded). We can also use them to open any [Vaadin component](Custom-Vaadin-components) so, in fact, there is no limit in what we can show to the user.
+Your UI menu options can be use by the user to open a [crud view](Views) to maintain your entities, a [form](user-manual/Forms.md) to trigger some logic, or get some data (perhaps in the form of a file to be downloaded). We can also use them to open any [Vaadin component](Custom-Vaadin-components) so, in fact, there is no limit in what we can show to the user.
 
 ## Read request parameters
 
