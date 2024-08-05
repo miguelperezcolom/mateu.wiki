@@ -72,7 +72,7 @@ public class HelloWorld {
 }
 ``` 
 
-As the server will be stopped after calling the end method please notice it is a good practice to redirect the user to a report file or, at least, give a message saying something like `You are done. You can now close this browser window.`. We cannot close the browser window from javascript (unless we opened it from the client side) so this is the best way to handle it.  
+As the server will be stopped after calling the end method please notice it is a good practice to redirect the user to a report file or, at least, give a message saying something like `You are done. You can now close this browser window.`. We cannot close the browser window from javascript (unless we opened it from the client side) so this is the best way to handle this behavior.  
 
 ## Conclusion
 
