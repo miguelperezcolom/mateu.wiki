@@ -96,9 +96,9 @@ alias mycli='java -jar /an-absolute-path/demo-mateu-alpha-0.0.1-SNAPSHOT.jar'
 
 You have very good documentation for doing that:
 
+- https://blog.derlin.ch/from-jar-to-brew
 - https://docs.brew.sh/Adding-Software-to-Homebrew
 - https://www.veracode.com/blog/secure-development/distribute-your-java-app-brew
-- https://blog.derlin.ch/from-jar-to-brew
 
 That will allow you to easily make your CLI available to anyone, managing also the java installation.
 
