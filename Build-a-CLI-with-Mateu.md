@@ -66,7 +66,7 @@ public class HelloWorld {
     @MainAction
     URL runAndClose() {
         exit(0); // <-- this will be executed in a new tread with a 100ms delay
-        return new URL("https://www.google.es");
+        return new URL("https://www.google.es"); // <-- this can be the route to an html file in your laptop
     }
 
 }
