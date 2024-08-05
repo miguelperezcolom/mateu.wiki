@@ -7,7 +7,7 @@ The only thing you need in order to build your web browser based CLI with Mateu 
 - open the browser when your application starts
 - finish the java application by calling `exit` in the last call
 
-## Open the browser
+### Open the browser
 
 You just need to add this class to your project:
 
@@ -36,7 +36,7 @@ public class ServerStartListener implements ApplicationListener<WebServerInitial
 }
 ```
 
-## Exit
+### Exit
 
 In your last action method, just call `exit`:
 
@@ -71,3 +71,9 @@ public class HelloWorld {
 
 }
 ``` 
+
+As the server will be stopped after calling the end method please notice it is a good practice to redirect the user to a report file or, at least, give a message saying something like `You are done. You can now close this browser window.`. We cannot close the browser window from javascript (unless we opened it from the client side) so this is the best way to handle it.  
+
+## Conclusion
+
+You do not need to write your CLI tools in bash or python. You just need to 
