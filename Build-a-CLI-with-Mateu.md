@@ -1,0 +1,73 @@
+You can use Mateu to build a web browser based CLI.
+
+This means that when you run a command a browser will open and, at the end of the user flow, the process running the CLI will end.
+
+The only thing you need in order to build your web browser based CLI with Mateu is:
+
+- open the browser when your application starts
+- finish the java application by calling `exit` in the last call
+
+## Open the browser
+
+You just need to add this class to your project:
+
+```java
+package com.example.demomateualpha;
+
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.boot.web.context.WebServerInitializedEvent;
+import org.springframework.context.ApplicationListener;
+import org.springframework.stereotype.Service;
+
+import static io.mateu.core.infra.Utils.browse;
+
+@Service
+@Slf4j
+public class ServerStartListener implements ApplicationListener<WebServerInitializedEvent> {
+
+    @Override
+    public void onApplicationEvent(WebServerInitializedEvent event) {
+        // This is to exclude management port
+        if (!"management".equals(event.getApplicationContext().getServerNamespace())) {
+            browse("http://localhost:" + event.getWebServer().getPort() + "/");
+        }
+    }
+
+}
+```
+
+## Exit
+
+In your last action method, just call `exit`:
+
+```java
+package com.example.demomateualpha;
+
+
+import io.mateu.core.domain.uidefinition.shared.annotations.MainAction;
+import io.mateu.core.domain.uidefinition.shared.annotations.MateuUI;
+import jakarta.validation.constraints.NotBlank;
+import lombok.Getter;
+import lombok.Setter;
+import lombok.SneakyThrows;
+
+import java.net.URL;
+
+import static io.mateu.core.infra.Utils.exit;
+
+@MateuUI("")
+@Getter@Setter
+public class HelloWorld {
+
+    @NotBlank
+    String name = "Mateu";
+
+    @SneakyThrows
+    @MainAction
+    URL runAndClose() {
+        exit(0); // <-- this will be executed in a new tread with a 100ms delay
+        return new URL("https://www.google.es");
+    }
+
+}
+``` 
