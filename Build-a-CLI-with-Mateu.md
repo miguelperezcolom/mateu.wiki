@@ -100,6 +100,7 @@ You have very good documentation for doing that:
 - https://www.veracode.com/blog/secure-development/distribute-your-java-app-brew
 - https://blog.derlin.ch/from-jar-to-brew
 
+That will allow you to easily make your CLI available to anyone, managing also the java installation.
 
 ## Conclusion
 
