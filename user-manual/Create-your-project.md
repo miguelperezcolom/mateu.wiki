@@ -11,7 +11,7 @@ Obviously you need a valid spring boot project, with **Reactive Web** (Webflux) 
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>embedded-front</artifactId>
-    <version>3.0-alpha.16</version>
+    <version>3.0-alpha.18</version>
 </dependency>
 
 ```
