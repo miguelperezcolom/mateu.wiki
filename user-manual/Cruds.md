@@ -73,7 +73,7 @@ public class Row {
 
 Those three classes will result in a list view like this:
 
-<p align="center"><img src="../images/crud.png?raw=true" width="700"/></p>
+<p align="center"><img src="images/crud.png?raw=true" width="700"/></p>
 
 Obviously the logic for applying the filters, paging and sorting relies on the `SimpleCrudService` service which we injected in our crud and depends on what you have behind (e.g. rest endpoints, JPA entities, an sql database, ...).
 
