@@ -71,5 +71,19 @@ In the end they are just web components, so you can place them wherever you want
 </html>
 ``` 
 
+You can later consume that context data from your java classes by implementing the `ConsumesContextData` interface, as follows:
+
+```java
+public class Home implements ConsumesContextData {
+
+  @Override
+  public void consume(Map<String, Object> context, ServerHttpRequest serverHttpRequest) {
+    // do whatever you want with the context data
+  }
+
+}
+
+```
+
 
 
