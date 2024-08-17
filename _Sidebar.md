@@ -12,9 +12,6 @@
   - [Auth](Auth)
   - [I18n](I18n)
   - [Improve performance by enabling caching](Improve-performance-by-enabling-caching)
-<!--
-  - [Cruds from repositories](Cruds-from-repositories)
--->
   - [Custom components](Custom-components)
   - [Micro frontends](Micro-frontends)
   - [Distributed UIs](Distributed-UIs)
@@ -30,6 +27,10 @@
 - [Javadoc](https://miguelperezcolom.github.io/mateu/)
 - [Other MDD frameworks](Other-MDD-frameworks)
 - [Thanks](Thanks)
+
+<!--
+  - [Cruds from repositories](Cruds-from-repositories)
+-->
 
 <!--
 - [Mateu MDD at SonarQube](Sonar)
