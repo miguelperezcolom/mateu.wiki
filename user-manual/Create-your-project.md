@@ -20,7 +20,7 @@ Obviously you need a valid spring boot project, with **Reactive Web** (Webflux) 
 
 ## Step 3: Create your Mateu UI
 
-Nothing special is required.
+Nothing special is required. Just annotate your class with `@MateuUI`:
 
 ```java
 
