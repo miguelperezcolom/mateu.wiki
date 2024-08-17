@@ -48,6 +48,8 @@ In the end they are just web components, so you can place them wherever you want
 
 ## Passing parameters from the frontend
 
+When embedding a Mateu UI web component you can pass additional parameters to the backend by using the `contextdata` attribute. Please notice it expects a valid json there:
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
