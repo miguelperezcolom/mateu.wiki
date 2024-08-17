@@ -53,6 +53,10 @@ Let's check the main components of our frontend:
 - `journey-step` the container for the view
 - `mateu-view` displays the view for the current step
 
+## Design system
+
+Mateu uses the components from the [Vaadin design system](https://vaadin.com/design-system), even though I plan to add support for other design systems (e.g. [SAP's UI5](https://github.com/SAP/ui5-webcomponents) or [Oracle's Redwood](https://github.com/redwoodjs/redwood)).
+
 
 
  
