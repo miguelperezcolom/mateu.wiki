@@ -63,10 +63,8 @@ In the end they are just web components, so you can place them wherever you want
     <journey-starter uiId="com.example.demoremote.ui.demoApp.DemoApp"
                      journeytypeid="forms_returnsResult"
                      baseurl="https://explorer.mateu.io/mateu/v1"
-                     key1="Hola"
-                     key2="Adios"
-    >
-        {tenantId: '1111',profile: 'dev'}
+                     contextdata="{tenantId: '1111',profile: 'dev'}"
+    >        
     </journey-starter>
 
 </body>
