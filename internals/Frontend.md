@@ -55,7 +55,7 @@ Let's check the main components of our frontend:
 
 ## Design system
 
-Mateu uses the components from the [Vaadin design system](https://vaadin.com/design-system), even though I plan to add support for other design systems (e.g. [SAP's UI5](https://github.com/SAP/ui5-webcomponents) or [Oracle's Redwood](https://github.com/redwoodjs/redwood)).
+Mateu uses the components from the [Vaadin design system](https://vaadin.com/design-system), even though I plan to add support for other design systems (e.g. [SAP's UI5](https://github.com/SAP/ui5-webcomponents) or [Oracle's Redwood](https://www.oracle.com/webfolder/technetwork/jet/jsdocs/CustomElementOverview.html)).
 
 
 
