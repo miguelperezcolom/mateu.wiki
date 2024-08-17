@@ -12,4 +12,4 @@ So, the api calls issued by the web component in the frontend reach a gateway wh
 
 ## Single sign on
 
-TBD (links from the app title)
+Please notice that you can also build different UIs with different urls and let the user seamlessly navigate between them by making them all use the same IAM.
