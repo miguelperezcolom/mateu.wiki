@@ -50,8 +50,8 @@ Let's check the main components of our frontend:
 
 - `mateu-ui` displays the menu and is the container for the journey
 - `journey-starter` manages the journey life-cycle and is the container for the current journey step  
-- `journey-step` the container for the view
-- `mateu-view` displays the view for the current step
+
+Please notice you can embed those components in any html page, even Jamstack apps built with React, Vue or Angular. For an example of how to do it have a look at https://github.com/miguelperezcolom/mateu/wiki/Micro-frontends
 
 ## Design system
 
