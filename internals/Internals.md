@@ -4,7 +4,7 @@ Mateu uses **annotation processors** only for the `@MateuUI` annotation, in orde
 
 ## The architecture of Mateu
 
-Mateu decouples the frontend and the backend side by using a [simple API](https://explorer.mateu.io/webjars/swagger-ui/index.html). Therefore we can seamlessly use different frontend and backend implementations together. E.g. we can use the frontend component against a UI defined with Mateu or against a Camunda workflow engine. We can even create a .Net implementation of that API in order to define our UIS using C#.
+Mateu decouples the frontend and the backend side by using a [simple API](https://demo.mateu.io/webjars/swagger-ui/index.html). Therefore we can seamlessly use different frontend and backend implementations together. E.g. we can use the frontend component against a UI defined with Mateu or against a Camunda workflow engine. We can even create a .Net implementation of that API in order to define our UIS using C#.
 
 <p align="center"><img src="images/mateu-2.png?raw=true" width="800"/></p>
 
