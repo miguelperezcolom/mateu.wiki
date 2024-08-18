@@ -20,6 +20,8 @@ Diagram explanation:
 
 We have indeed 2 applications following that architecture: `ui` and `journey`.
 
+I'd say that this flow reminds me a lot the good old web flow (send a request, paint the response) but instead of html we are using json and our web components are responsible of transforming it to html tags.
+
 ### UI app
 
 This application is responsible for managing the menu and is the container for the journey. This app has only 2 commands:
