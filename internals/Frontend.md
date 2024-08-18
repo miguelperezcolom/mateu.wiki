@@ -18,9 +18,9 @@ Diagram explanation:
 8. the state goes to the mediator through the upstream
 9. the mediator propagates the state down to the components by prop drilling
 
-We have indeed 2 applications following that architecture: `ui` and `journey`.
-
 I'd say that this flow reminds me a lot the good old web flow (send a request, paint the response) but instead of html we are using json and our web components are responsible of transforming it to html tags.
+
+We have indeed 2 applications following that architecture: `ui` and `journey`.
 
 ### UI app
 
