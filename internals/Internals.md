@@ -83,7 +83,7 @@ where `starWars_starWarsCharacters` is the journey type id in the remote micro s
 
 In Mateu everything is a journey. So, when the user selects a menu option he is indeed starting a journey and every view he sees in the browser is one step of that journey. At every step he can take different actions which, in the end, will bring her/him to another step of the journey.
 
-This simplification of the user experience (UX) makes it possible to define a very simple API and, therefore, you only need to develop a pretty simple frontend component or a very simple backend micro service. I have written an implementation of that API for Camunda and another for UIs defined using Mateu, but it would be pretty easy to write a port for C# or a database driven UI (CMS like).
+This simplification of the user experience (UX) makes it possible to define a very simple API and, therefore, you only need to develop a pretty simple frontend component or a very simple backend micro service. I have written an implementation of that API for Camunda and another for UIs defined using plain Java, but it would be pretty easy to write a port for C# or a database driven UI (CMS like).
 
 
 
