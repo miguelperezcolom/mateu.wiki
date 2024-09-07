@@ -104,7 +104,7 @@ For that to work you need to implement the interface `MateuSecurityManager` and 
   <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>springboot-security</artifactId>
-    <version>3.0-alpha.39</version>
+    <version>3.0-alpha.41</version>
   </dependency>
 ```
 
