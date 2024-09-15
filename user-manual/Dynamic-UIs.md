@@ -2,7 +2,7 @@ Mateu provides 4 special interfaces: `DynamicUI`, `DynamicStep`, `DynamicForm` a
 
 ```java
 public interface DynamicUI {
-  Mono<UI> build(ServerHttpRequest serverHttpRequest);
+    Mono<UI> build(ServerHttpRequest serverHttpRequest);
 }
 ```
 
