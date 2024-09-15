@@ -65,15 +65,21 @@ Please notice that the bundle weights something like 300KB, so you will perhaps 
 
 ### Composition in backend
 
-While you can obviously put something in from of Mateu's API in order to handle composition, mixing and routing to any micro services you have behind, you can also easily do it using some special interfaces/classes provided by Mateu.
+While you can obviously put something in from of Mateu's API in order to handle composition, mixing and routing to any micro services you have behind, you can also easily do it using a special interface provided by Mateu.
 
-Those interfaces/classes are `RemoteJourney` and `RemoteMenu`. You can use them as follows:
+That interface is `JourneyStarter`. You can use them as follows:
 
 ```java
 
+
     @MenuOption
-    private RemoteJourney remoteForm = 
-                 new RemoteJourney("https://explorer.mateu.io/mateu/v1", "starWars_starWarsCharacters");
+    private JourneyStarter remoteForm = new JourneyStarter(
+          "com.example.demo.infra.ui.Home",
+          "cruds_sw_characters",
+          "https://demo.mateu.io/mateu/v3",
+          "{\"nombre\":\"Mateu\",\"age\":16}"
+    );
+
 
 ```
 
