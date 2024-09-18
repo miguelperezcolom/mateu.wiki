@@ -5,6 +5,10 @@ a `boolean` field maps to a checkbox, and an enum field maps to a radio button a
 
 The field label is inferred from the field name, and Mateu looks for JSR-380 javax standard validation annotations to set client side validations.
 
+## Which fields are visible in the UI
+
+Mateu does not infer a UI component for every field. If the field is final, if it is injected with `@Autowired`or if the field is annotated with `@Ignored` Mateu will ignore them.
+
 ## Change the default behavior
 
 As we have seen Mateu does his best to infer the UI from our java code. However, some times we need to change the default behavior for adjusting the UI.
