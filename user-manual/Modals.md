@@ -8,8 +8,8 @@ So, let's say you want to build the following flow:
 
 Please notice that on:
 
-(1) - we open a new modal
-(2) - we close the modal
+1. We open a new modal
+2. We close the modal
 
 For doing that you can create the main form using the following code:
 
