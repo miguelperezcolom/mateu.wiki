@@ -34,8 +34,6 @@ So, we have several endpoints / flows:
 
 - get ui (GET)
 - create journey (POST)
-- get journey (GET)
-- get step (GET)
 - run action (POST)
 
 POST requests make changes in the journeys, while GET requests only read data. Let's look at them in detail but, before, let's make clear how the requests arrive to Mateu's code:
