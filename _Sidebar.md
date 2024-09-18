@@ -5,6 +5,7 @@
   - [Create your project](Create-your-project)
   - [Forms](Forms)
     - [Field mappings](Field-mappings)
+    - [Modals](Modals)
   - [Cruds](Cruds)
   - [Dynamic UIs](Dynamic-UIs)
   - [Async UIs](Async-UIs)
