@@ -4,7 +4,12 @@ When building your UI with Mateu you can start a new flow in a modal window at a
 
 So, let's say you want to build the following flow:
 
-<p align="center"><img src="images/mateu-modals-0.drawio.png?raw=true" width="700"/></p>
+<p align="center"><img src="images/mateu-modals-0.drawio.png?raw=true" width="900"/></p>
+
+Please notice that on:
+
+(1) - we open a new modal
+(2) - we close the modal
 
 For doing that you can create the main form using the following code:
 
