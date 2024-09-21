@@ -74,7 +74,7 @@ public class ChangeNameForm {
 
 As you see it's enough by providing some parameters to the `@MainAction` and `@Button` annotations to control (open and close) the modal.
 
-There can be use cases where we do not now if we will be closing the modal after running an action. For those situations we can just wrap our answer using a `CloseModal` object. 
+There can be use cases where we do not now if we will be opening or closing the modal after running an action. For those situations we can just wrap our answer using a `ResponseWrapper` or a `CloseModal` object. 
 
 ```java
 package com.example.demo.infra.ui.menus.actions;
