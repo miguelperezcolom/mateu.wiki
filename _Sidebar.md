@@ -18,6 +18,7 @@
   - [UIs](UIs)
     - [Menu](Menu)
     - [Widgets](Widgets)
+    - [SSO Apps](SSO-Apps)
   - [Dynamic UIs](Dynamic-UIs)
   - [Async UIs](Async-UIs)
   - [Auth](Auth)
