@@ -5,6 +5,7 @@
   - [Create your project](Create-your-project)
   - [Forms](Forms)
     - [Fields](Fields)
+    - [Actions](Actions)
     - [Modals](Modals)
   - [Cruds](Cruds)
   - [Dynamic UIs](Dynamic-UIs)
