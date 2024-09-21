@@ -1,13 +1,15 @@
 Mateu infers the UI element from the java fields inside a class.
 
 So a `String` fields maps to an input element in the UI, an `int` field maps to an input element which only allows integers,
-a `boolean` field maps to a checkbox, and an enum field maps to a radio button and so on.
+a `boolean` field maps to a checkbox, and an enum field maps to a radio button and so on. 
+
+Mateu does his best to infer the UI from our java code. However, some times we need to change the default behavior for adjusting the UI.
 
 This is the list of supported field types:
 
 | Field type                      | Painted as                              | Comments                                                                                         |
 |---------------------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------|
-| String                          | Text field                              |                                                                                                  |
+| String                          | Text field                              | A rich text editor will be used by annotating the field with `@RichText`.                        |
 | int, Integer                    | Number field                            |                                                                                                  | 
 | float, Float                    | Number field                            |                                                                                                  | 
 | double, Double                  | Number field                            |                                                                                                  | 
@@ -37,19 +39,16 @@ This is the list of client side supported validations:
 
 Mateu does not infer a UI component for every field. If the field is final, transient, if it is injected with `@Autowired`or if the field is annotated with `@Ignored` Mateu will ignore them.
 
-## Change the default behavior
-
-As we have seen Mateu does his best to infer the UI from our java code. However, some times we need to change the default behavior for adjusting the UI.
-
-One common thing we usually want to do is to change the default label for a field. We can do that by annotating our field with the `@Caption`.
-
-Boolean values can be represented with a checkbox but they can also be painted as a radio button or as a toggle in the UI. For doing that we can just annotate our boolean field with `@UseRadioButtons` or `@Toggle`. You cal also a rich text editor for your String fields by annotating them with `@RichText`.
+## Limit possible values
 
 For limiting the number of possible values that the user can enter for an String, int or double field we can use the `@ValuesProviderMethod` annotation and provide the name of a method returning `List<Value>` in the same form class. We can also annotate our field with `@ValuesProvider` and provide a class implementing the `ValuesListProvider` interface.
 
+## Group fields
+
+We can set the number of columns of the form by annotating the class with `@FormColumns` or by using the `columns` parameter in the `@Section` annotation.
+
 We also have several annotations for changing the layout of our form: `@SameLine`, `@Section`, `@FieldGroup`, `@Tab`, ...
 
-Please visit [https://github.com/miguelperezcolom/mateu/tree/master/demo](https://github.com/miguelperezcolom/mateu/tree/master/demo) for a complete reference.
 
 
 
