@@ -6,10 +6,10 @@ So, let's say you want to build the following flow:
 
 <p align="center"><img src="images/mateu-modals-0.drawio.1.png?raw=true" width="900"/></p>
 
-Please notice that on:
+Please notice that:
 
-1. We open a new modal
-2. We close the modal
+1. On clicking a button we open a new modal
+2. Obn clicking a button we close the modal
 
 For doing that you can create the main form using the following code:
 
