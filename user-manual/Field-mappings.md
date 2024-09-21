@@ -21,11 +21,17 @@ This is the list of supported field types:
 | Any object                      | Read only showing the `toString` result | Use a button to open an editor                                                                   |  
 
 
-The field label is inferred from the field name so, for a field named `yourBirthDate`, Mateu will create a label saying `Your birth date`.
+The field label is inferred from the field name so, for a field named `yourBirthDate`, Mateu will create a label saying `Your birth date`. You can always set an specific value by using the `@Caption` annotation.
 
 ## Validations
 
-Mateu looks for JSR-380 javax standard validation annotations to set client side validations.
+Mateu looks for JSR-380 javax standard validation annotations to set validations. The validation happens both at client and at server side, even though not all of them are supported at client side. 
+
+This is the list of client side supported validations:
+
+- `@NotNull`, `@NotEmpty`
+- `@Min`, `@Max`
+- `@Pattern`
 
 ## Which fields are visible in the UI
 

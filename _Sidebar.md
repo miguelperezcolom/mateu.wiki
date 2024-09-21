@@ -4,7 +4,7 @@
 - [User manual](User-manual)
   - [Create your project](Create-your-project)
   - [Forms](Forms)
-    - [Field mappings](Field-mappings)
+    - [Fields](Field-mappings)
     - [Modals](Modals)
   - [Cruds](Cruds)
   - [Dynamic UIs](Dynamic-UIs)
