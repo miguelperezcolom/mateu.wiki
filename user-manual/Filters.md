@@ -10,9 +10,9 @@ The first parameter in the `Crud` interface is the class defining the filter fie
 
 The first field in that form will always be shown in the crud as the search field while, if there are more field in the form, a button `Filters` will be visible so the user can access and set all the form filters as in the images below:
 
-<p align="center"><img src="images/crud-filters-0.drawio.1.png?raw=true" width="700"/></p>
+<p align="center"><img src="images/crud-filters-0.png?raw=true" width="700"/></p>
 
-<p align="center"><img src="images/crud-filters-1.drawio.1.png?raw=true" width="700"/></p>
+<p align="center"><img src="images/crud-filters-1.png?raw=true" width="700"/></p>
 
 Please notice that any class can be used for the search form, even the crud itself as here:
 
@@ -46,8 +46,12 @@ In the end, the filters object is passed as a parameter to the methods for fetch
 ```java
   @Override
   public Flux<LanguageRow> fetchRows(
-      ProgrammingLanguages filters, List<SortCriteria> sortOrders, int offset, int limit) {
+      ProgrammingLanguages filters, // here the filters 
+      List<SortCriteria> sortOrders, 
+      int offset, 
+      int limit
+  ) {
   }
-``
+```
 
 
