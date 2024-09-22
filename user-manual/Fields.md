@@ -45,7 +45,11 @@ For limiting the number of possible values that the user can enter for an String
 
 We can set the number of columns of the form by annotating the class with `@FormColumns` or by using the `columns` parameter in the `@Section` annotation.
 
-We also have several annotations for changing the layout of our form: `@SameLine`, `@Section`, `@FieldGroup`, `@Tab`, ...
+We also have several annotations for changing the layout of our form: `@Section`, `@FieldGroup`, `@Tab`, `@SameLine`, ...
+
+Basically, a form contains one or more sections, each sections contains one or more field groups, each field group contains one or more field lines and each field line contains one or more fields. On top of that the form will layout the field lines in columns which can be set at form level or at section level. Each section belongs to a tab, if used.
+
+Please notice that for sections you can remove the line around by setting the `card` parameter to `false`.
 
 ## Run action on value change
 
