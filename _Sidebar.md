@@ -15,6 +15,7 @@
     - [Actions on rows](Actions-on-rows)
   - [Views](Views)
     - [Layouts](Layouts)
+    - [Bindings](Bindings)
   - [UIs](UIs)
     - [Menu](Menu)
     - [Widgets](Widgets)
