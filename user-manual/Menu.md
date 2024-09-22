@@ -29,7 +29,7 @@ public class DemoApp {
 
 generates the following menu:
 
-<p align="center"><img src="images/menu1.png?raw=true" width="700"/></p>
+<p align="center"><img src="images/menu1.png?raw=true" width="900"/></p>
 
 The nested menu is created using the `@Submenu` annotation. E.g.:
 
@@ -56,7 +56,7 @@ public class CrudsSubmenu {
 ```
 Will generate the following menu:
 
-<p align="center"><img src="images/menu2.png?raw=true" width="700"/></p>
+<p align="center"><img src="images/menu2.png?raw=true" width="500"/></p>
 
 
 You can nest any number of menu levels.
