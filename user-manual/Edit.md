@@ -1,6 +1,9 @@
 For editing a row from a crud you must override the method `getDetail` in the class implementing the `Crud` interface. E.g you must do something like this:
 
 ```java
+
+  @Autowired private LanguageDetail detail;
+
   @Override
   public LanguageDetail getDetail(LanguageRow row) throws Throwable {
     detail.load(row.getId());
