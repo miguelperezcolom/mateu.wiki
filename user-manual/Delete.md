@@ -1,4 +1,4 @@
-For deleting records from a crud you must override the method `` in the class implementing the `Crud` interface.
+For deleting records from a crud you must override the method `delete` in the class implementing the `Crud` interface.
 
 E.g.:
 
