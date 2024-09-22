@@ -21,7 +21,7 @@ You can add a number of actions to be performed in a concrete row. For doing tha
 
 This code result in something like this:
 
-<p align="center"><img src="images/rows-actions.png?raw=true" width="700"/></p>
+<p align="center"><img src="images/rows-actions.png?raw=true" width="500"/></p>
 
 
 The first parameter in the `ColumnAction` constructor is the name of the method in the class implementing the `Crud` interface, while the second parameter is the caption for that action and the third onw is an icon name.. E.g. in the crud class we will have something like this:
