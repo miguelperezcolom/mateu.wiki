@@ -54,5 +54,9 @@ public class CrudsSubmenu {
 
 }
 ```
+Will generate the following menu:
+
+<p align="center"><img src="images/menu2.png?raw=true" width="700"/></p>
+
 
 You can nest any number of menu levels.
