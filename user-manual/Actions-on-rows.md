@@ -23,6 +23,16 @@ This code result in something like this:
 
 <p align="center"><img src="images/rows-actions.png?raw=true" width="500"/></p>
 
+Please notice that in the example we are creating a getter as we want the options to be dynamic as they depend on the status column of that row, but it could also be simplified if the actions are always the same for each row. E.g.:
+
+```java
+  private ColumnActionGroup actions = new ColumnActionGroup(
+          new ColumnAction[] {
+                  new ColumnAction("deleteRow", "Delete", null)
+          }
+  );
+```
+
 
 The first parameter in the `ColumnAction` constructor is the name of the method in the class implementing the `Crud` interface, while the second parameter is the caption for that action and the third onw is an icon name.. E.g. in the crud class we will have something like this:
 
