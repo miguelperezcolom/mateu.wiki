@@ -49,7 +49,8 @@ We can set the number of columns of the form by annotating the class with `@Form
 
 We also have several annotations for changing the layout of our form: `@SameLine`, `@Section`, `@FieldGroup`, `@Tab`, ...
 
+## Run action on value change
 
-
+You can trigger action runs on a value change. For doing that you just need to annotate the field with `@CallActionOnChange` and a round trip to the server will happen each time you change that field value.
 
  
