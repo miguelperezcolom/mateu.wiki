@@ -53,6 +53,32 @@ public class CrudsSubmenu {
     @MenuOption private BrokenCrud brokenCrud;
 
 }
+
+public class SWSubmenu {
+
+    @MenuOption
+    @Caption("Star Wars Characters")
+    private JpaCrud<SWCharacter> characters =
+            new JpaCrud<SWCharacter>() {
+                // ...
+            };
+
+    @MenuOption
+    @Caption("Star Wars Films")
+    private JpaCrud<SWFilm> films =
+            new JpaCrud<SWFilm>() {
+                // ...
+            };
+
+    @MenuOption
+    @Caption("Star Wars Starships")
+    private JpaCrud<SWStarship> starships;
+
+    @MenuOption
+    @Caption("Star Wars Species")
+    private JpaCrud<SWSpecie> species;
+}
+
 ```
 Will generate the following menu:
 
