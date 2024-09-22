@@ -47,7 +47,7 @@ We can set the number of columns of the form by annotating the class with `@Form
 
 We also have several annotations for changing the layout of our form: `@Section`, `@FieldGroup`, `@Tab`, `@SameLine`, ...
 
-Basically, a form contains one or more sections, each sections contains one or more field groups, each field group contains one or more field lines and each field line contains one or more fields. On top of that the form will layout the field lines in columns which can be set at form level or at section level. Each section belongs to a tab, if used.
+Basically, a form contains one or more sections, each section contains one or more field groups, each field group contains one or more field lines and each field line contains one or more fields. On top of that the form will layout the field lines in columns which can be set at form level or at section level. Each section belongs to a tab, if used.
 
 Please notice that for sections you can remove the line around by setting the `card` parameter to `false`.
 
