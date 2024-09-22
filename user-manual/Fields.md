@@ -7,20 +7,18 @@ Mateu does his best to infer the UI from our java code. However, some times we n
 
 This is the list of supported field types:
 
-| Field type                      | Painted as                              | Comments                                                                                         |
-|---------------------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------|
-| String                          | Text field                              | A rich text editor will be used by annotating the field with `@RichText`.                        |
-| int, Integer                    | Number field                            |                                                                                                  | 
-| float, Float                    | Number field                            |                                                                                                  | 
-| double, Double                  | Number field                            |                                                                                                  | 
-| boolean, Boolean                | Checkbox                                | Can paint a radio button or toggle by annotating the field with `@UseRadioButtons` and `@Toggle` | 
-| Arrays of basic types           | Text field                              | Values are separated by commas                                                                   | 
-| Collections of basic types      | Text field                              | Values are separated by commas                                                                   | 
-| Arrays and collections of enums | Check boxes                             |                                                                                                  | 
-| Arrays of objects               | Table                                   |                                                                                                  | 
-| Collections of objects          | Table                                   |                                                                                                  | 
-| Maps                            | Not supported                           |                                                                                                  | 
-| Any object                      | Read only showing the `toString` result | Use a button to open an editor                                                                   |  
+| Field type                            | Painted as                              | Comments                                                                                         |
+|---------------------------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------|
+| String                                | Text field                              | A rich text editor will be used by annotating the field with `@RichText`.                        |
+| int, Integer                          | Number field                            |                                                                                                  | 
+| float, Float                          | Number field                            |                                                                                                  | 
+| double, Double                        | Number field                            |                                                                                                  | 
+| boolean, Boolean                      | Checkbox                                | Can paint a radio button or toggle by annotating the field with `@UseRadioButtons` and `@Toggle` | 
+| Arrays and collections of basic types | Text field                              | Values are separated by commas                                                                   | 
+| Arrays and collections of enums       | Check boxes                             |                                                                                                  | 
+| Arrays and collections of objects     | Table                                   |                                                                                                  | 
+| Maps                                  | Not supported                           |                                                                                                  | 
+| Any object                            | Read only showing the `toString` result | Use a button to open an editor                                                                   |  
 
 
 The field label is inferred from the field name so, for a field named `yourBirthDate`, Mateu will create a label saying `Your birth date`. You can always set an specific value by using the `@Caption` annotation.
