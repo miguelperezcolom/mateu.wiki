@@ -41,16 +41,7 @@ public class CrudsSubmenu {
     @MenuOption
     private JpaCrud<City> cities =
             new JpaCrud<City>() {
-
-                @Override
-                public List<String> getSearchFilterFields() {
-                    return List.of("name", "country", "population");
-                }
-
-                @Override
-                public List<String> getColumnFields() {
-                    return List.of("name", "country", "population");
-                }
+                //...
             };
 
     @Submenu("NFL")
