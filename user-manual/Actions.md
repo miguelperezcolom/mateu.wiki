@@ -46,7 +46,7 @@ public class ActionsAsButtonsForm {
 
 Will be painted as:
 
-<p align="center"><img src="images/actions-0.drawio.png?raw=true" width="900"/></p>
+<p align="center"><img src="images/actions-0.drawio.png?raw=true" width="700"/></p>
 
 There are several parameters that you can use for the `@Action`, `@MainAction` and `@Button` annotations:
 
