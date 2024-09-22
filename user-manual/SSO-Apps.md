@@ -21,4 +21,4 @@ public class DemoApp implements HasLogin, HasAppTitle, HasApps
 
 The code above results in the following UI:
 
-<p align="center"><img src="images/hasapps.1.png?raw=true" width="545"/></p>
+<p align="center"><img src="images/hasapps.png?raw=true" width="545"/></p>
