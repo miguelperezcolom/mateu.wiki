@@ -8,7 +8,7 @@ According to the annotation you are using the button will be painted on the top 
 
 ```java
 @Service
-@Caption("Actions")
+@Caption("Actions as buttons")
 public class ActionsAsButtonsForm {
 
     String name = "Mateu";
