@@ -4,7 +4,7 @@ This is useful when you want to place more than 1 component in your view. E.g. 2
 
 As per today Mateu supports `VerticalLayout`, `HorizontalLayout` and `SplitLayout`.
 
-You can create those by annotating `List` fields with `@xxxLayout` or by creating a class implementing the `xxxLayout` interface. E.g.:
+You can create those by annotating `List` fields with `@xxxLayout` or by creating a class and annotating it with `@xxxLayout`. E.g.:
 
 ```java
   @VerticalLayout
