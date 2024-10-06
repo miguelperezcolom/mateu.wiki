@@ -61,7 +61,7 @@ In the end they are just web components, so you can place them wherever you want
 
 #### Performance considerations
 
-Please notice that the bundle weights something like 300KB, so you will perhaps want to preload it from a login page or similar in order to avoid blank page times. You can also add a spinner in the html and it would disappear when the javascript is loaded.
+Please notice that the bundle weights something like 400KB which, at my home, takes 168ms to download but it can take more time when using a slow connection so you will perhaps want to preload it from a login page or similar in order to avoid blank page times. You can also add a spinner in the html and it would disappear when the javascript is loaded.
 
 ### Composition in backend
 
