@@ -18,6 +18,7 @@
     - [Cards](Cards)
     - [Results](Results)
     - [Charts](Charts)
+    - [Directories](Directories)
     - [Html elements](Html-elements)
     - [Custom components](Custom-components)
   - [Containers](Containers)
