@@ -37,8 +37,6 @@ You will also need a class to define the filter fields (other than the search te
 ```java
 package com.example.demo.infra.ui.menus.layouts.shared.crud;
 
-import java.time.LocalDate;
-
 public record SearchForm(int minAge) {
 
 }
