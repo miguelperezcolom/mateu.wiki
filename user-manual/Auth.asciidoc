@@ -16,7 +16,7 @@ If you are using the default frontend from Mateu you just need to use the `@Keyc
 ```java
 
   @MateuUI("")
-  @KeycloakSecured(url = "https://lemur-10.cloud-iam.com/auth", realm = "mateu", clientId = "cliente")
+  @KeycloakSecured(url = "https://lemur-18.cloud-iam.com/auth", realm = "mateu", clientId = "demo")
   public class Home {
 
   }
@@ -50,7 +50,7 @@ spring:
     oauth2:
       resourceserver:
         jwt:
-          issuer-uri: https://lemur-10.cloud-iam.com/auth/realms/mateu
+          issuer-uri: https://lemur-18.cloud-iam.com/auth/realms/mateu
 
 ```
 
@@ -104,7 +104,7 @@ For that to work you need to implement the interface `MateuSecurityManager` and 
   <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>springboot-security</artifactId>
-    <version>3.0-alpha.48</version>
+    <version>3.0-alpha.51</version>
   </dependency>
 ```
 
