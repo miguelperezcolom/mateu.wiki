@@ -41,8 +41,9 @@ And this is an example using a class annotated with `@Element`:
     String content = "Hola!";
 
     @On(value = "click")
-    public void clicked(ClientSideEvent event) throws JsonProcessingException { //
-        content = "Clicked at " + LocalTime.now() + " " + new ObjectMapper().writeValueAsString(event);
+    public void clicked(ClientSideEvent event) throws JsonProcessingException {
+        content = "Clicked at " + LocalTime.now() + " " + 
+                  new ObjectMapper().writeValueAsString(event);
     }
 
   }
