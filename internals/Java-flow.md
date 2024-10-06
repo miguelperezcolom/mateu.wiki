@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE: To be rewritten**
+
 Here we are gonna review the flow in the java side of Mateu.
 
 ## Code generation
