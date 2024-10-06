@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE: To be rewritten**
+
 Mateu central point is its [simple API](https://demo.mateu.io/webjars/swagger-ui/index.html). This API supports the UI paradigm implemented in Mateu which, basically, says that every user interaction is part of a journey.
 
 <p align="center"><img src="images/mateu-java-flow-0-17.png?raw=true" width="500"/></p>
