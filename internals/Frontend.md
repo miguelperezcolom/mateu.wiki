@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE: To be rewritten**
+
 Here we will review the architecture and nice to know things regarding the frontend component included with Mateu.
 
 ## General arch overview
