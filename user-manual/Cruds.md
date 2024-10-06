@@ -22,9 +22,9 @@ public class SimpleCrud implements Crud<SearchForm, Row> {
     SimpleCrudService service;
 
     @Override
-    public Flux<Row> fetchRows(SearchForm filters, List<SortCriteria> sortOrders,
-                               int offset, int limit) throws Throwable {
-        return service.fetchRows(filters, sortOrders, offset, limit);
+    public Mono<Page<LanguageRow>> fetchRows(
+          String searchText, ProgrammingLanguages filters, Pageable pageable) {
+        return service.fetchRows(searchText, filters, pageable);
     }
 
     @Override
