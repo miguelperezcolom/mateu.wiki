@@ -29,6 +29,12 @@ public class ModelViewer {
 
   @Attribute("camera-controls")
   private String cameraControls = "camera-controls";
+
+  @On(value = "load") // this will be called when the `load` event is dispatched in the client side
+  Message onLoad() {
+    return new Message(ResultType.Success, "It happened", "Loaded :)", 5000);
+  }
+
 }
 
 ```
