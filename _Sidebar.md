@@ -14,6 +14,7 @@
       - [Add](Add)
       - [Edit](Edit)
       - [Delete](Delete)
+      - [Run on select](Run-on-select)
       - [Actions on rows](Actions-on-rows)
     - [Cards](Cards)
     - [Results](Results)
