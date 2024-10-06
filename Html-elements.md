@@ -1,3 +1,5 @@
+At some point you only want to put some plain html content in your browser.
+
 There are 2 ways to put custom html content in your browser: by annotating a field with `@RawContent` or by creating a class annotated with `@Element`.
 
 A sample usage for the `@RawContent` annotation:
