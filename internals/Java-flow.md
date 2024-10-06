@@ -1,4 +1,5 @@
 > **IMPORTANT NOTE: To be rewritten**
+> Extension points. Most things are beans which can be overwritten
 
 Here we are gonna review the flow in the java side of Mateu.
 
