@@ -17,7 +17,6 @@ import reactor.core.publisher.Mono;
 @Component@Scope("prototype")
 public class SimpleCrud implements Crud<SearchForm, Row> {
 
-
     private final SimpleCrudService service;
 
     public SimpleCrud(SimpleCrudService service) {
