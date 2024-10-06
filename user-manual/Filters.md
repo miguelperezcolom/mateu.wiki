@@ -30,27 +30,21 @@ public class ProgrammingLanguages
   DatesRange born;
 
   @Override
-  public Flux<LanguageRow> fetchRows(
-      ProgrammingLanguages filters, List<SortCriteria> sortOrders, int offset, int limit) {
-  }
-
-  @Override
-  public Mono<Long> fetchCount(ProgrammingLanguages filters) {
+  public Mono<Page<LanguageRow>> fetchRows(
+          String searchText, ProgrammingLanguages filters, Pageable pageable) {
+    // query
   }
 
 }
 ```
 
-In the end, the filters object is passed as a parameter to the methods for fetching the rows:
+As you see, in the end, the filters object is passed as a parameter to the methods for fetching the rows:
 
 ```java
   @Override
-  public Flux<LanguageRow> fetchRows(
-      ProgrammingLanguages filters, // here the filters 
-      List<SortCriteria> sortOrders, 
-      int offset, 
-      int limit
-  ) {
+  public Mono<Page<LanguageRow>> fetchRows(
+          String searchText, ProgrammingLanguages filters, Pageable pageable) {
+    // query
   }
 ```
 
