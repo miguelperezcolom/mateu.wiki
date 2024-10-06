@@ -11,6 +11,8 @@ import io.mateu.core.domain.uidefinition.core.interfaces.SortCriteria;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Scope;
 import org.springframework.stereotype.Component;
+import org.springframework.data.domain.Pageable;
+import reactor.core.publisher.Mono;
 
 import java.util.List;
 
@@ -22,14 +24,9 @@ public class SimpleCrud implements Crud<SearchForm, Row> {
     SimpleCrudService service;
 
     @Override
-    public Mono<Page<LanguageRow>> fetchRows(
-          String searchText, ProgrammingLanguages filters, Pageable pageable) {
+    public Mono<Page<Row>> fetchRows(
+          String searchText, SearchForm filters, Pageable pageable) {
         return service.fetchRows(searchText, filters, pageable);
-    }
-
-    @Override
-    public Mono<Long> fetchCount(SearchForm filters) throws Throwable {
-        return service.fetchCount(filters);
     }
 
 }
