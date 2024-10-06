@@ -17,6 +17,7 @@
       - [Actions on rows](Actions-on-rows)
     - [Cards](Cards)
     - [Results](Results)
+    - [Charts](Charts)
     - [Html elements](Html-elements)
     - [Custom components](Custom-components)
   - [Containers](Containers)
