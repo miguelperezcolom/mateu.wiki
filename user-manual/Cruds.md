@@ -3,29 +3,30 @@ One of the most typical features of any enterprise application is to show crud v
 Creating a crud in Mateu is so easy as declaring a class which implements the `Crud` interface:
 
 ```java
-package com.example.demo;
+package com.example.demo.infra.ui.menus.layouts.shared.crud;
 
 import io.mateu.core.domain.uidefinition.core.interfaces.Crud;
 import io.mateu.core.domain.uidefinition.shared.annotations.MateuUI;
-import io.mateu.core.domain.uidefinition.core.interfaces.SortCriteria;
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Scope;
-import org.springframework.stereotype.Component;
+import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
+import org.springframework.stereotype.Component;
 import reactor.core.publisher.Mono;
-
-import java.util.List;
 
 @MateuUI("/crud")
 @Component@Scope("prototype")
 public class SimpleCrud implements Crud<SearchForm, Row> {
 
-    @Autowired
-    SimpleCrudService service;
+
+    private final SimpleCrudService service;
+
+    public SimpleCrud(SimpleCrudService service) {
+        this.service = service;
+    }
 
     @Override
     public Mono<Page<Row>> fetchRows(
-          String searchText, SearchForm filters, Pageable pageable) {
+            String searchText, SearchForm filters, Pageable pageable) {
         return service.fetchRows(searchText, filters, pageable);
     }
 
