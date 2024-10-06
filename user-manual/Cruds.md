@@ -32,17 +32,14 @@ public class SimpleCrud implements Crud<SearchForm, Row> {
 }
 ```
 
-You will also need a class to define the search fields:
+You will also need a class to define the filter fields (other than the search text):
 
 ```java
-package com.example.demoremote.ui.manual;
+package com.example.demo.infra.ui.menus.layouts.shared.crud;
 
-import lombok.Data;
+import java.time.LocalDate;
 
-@Data
-public class SearchForm {
-
-    String text;
+public record SearchForm(LocalDate startingAt) {
 
 }
 ```
