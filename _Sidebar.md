@@ -38,6 +38,7 @@
   - [Micro frontends](Micro-frontends)
   - [Distributed UIs](Distributed-UIs)
   - [Use cases](Use-cases)
+    - [Complete-Crud](Complete-Crud)
     - [Master-Detail](Master-Detail)
     - [Build a CLI with Mateu](Build-a-CLI-with-Mateu)
 - [UX and IA](UX-and-IA)
