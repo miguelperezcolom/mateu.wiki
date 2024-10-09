@@ -6,14 +6,21 @@ Obviously you need a valid spring boot project, with **Reactive Web** (Webflux) 
 
 ## Step 2: Add Mateu dependency
 
-```xml
+In case you are using maven:
 
+```xml
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>embedded-front</artifactId>
     <version>3.0-alpha.51</version>
 </dependency>
+```
 
+In case you are using Gradle:
+
+```kotlin
+    implementation("io.mateu:embedded-front:3.0-alpha.51")
+    annotationProcessor("io.mateu:annotation-processing:3.0-alpha.51")
 ```
 
 
