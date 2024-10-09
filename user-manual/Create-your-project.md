@@ -49,7 +49,7 @@ When you run you spring boot application, you will find your ui at [http:localho
 
 ## Troubleshooting
 
-In case you are using a maven project and you are setting up the (e.g. because you are using mapstruct) you must add the annotation processor from Mateu, in your pom.xml:
+In case you are using a maven project and you are setting custom annotation processor paths (e.g. because you are using mapstruct) you must add the annotation processor from Mateu, in your pom.xml:
 
 ```xml
     <build>
