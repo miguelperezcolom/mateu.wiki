@@ -16,7 +16,7 @@ In case you are using maven:
 </dependency>
 ```
 
-In case you are using Gradle:
+Or, in case you are using Gradle:
 
 ```kotlin
     implementation("io.mateu:embedded-front:3.0-alpha.51")
