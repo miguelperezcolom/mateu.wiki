@@ -12,7 +12,7 @@ In case you are using maven:
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>embedded-front</artifactId>
-    <version>3.0-alpha.51</version>
+    <version>3.0-alpha.54</version>
 </dependency>
 ```
 
