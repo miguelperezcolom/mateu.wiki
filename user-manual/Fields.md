@@ -14,6 +14,7 @@ This is the list of supported field types:
 | float, Float                          | Number field                            |                                                                                                  | 
 | double, Double                        | Number field                            |                                                                                                  | 
 | boolean, Boolean                      | Checkbox                                | Can paint a radio button or toggle by annotating the field with `@UseRadioButtons` and `@Toggle` | 
+| enum                                  | Dropdown                                |                                                                   |
 | Arrays and collections of basic types | Text field                              | Values are separated by commas                                                                   | 
 | Arrays and collections of enums       | Check boxes                             |                                                                                                  | 
 | Arrays and collections of objects     | Table                                   |                                                                                                  | 
