@@ -45,6 +45,7 @@
     - [Complete-Crud](Complete-Crud)
     - [Master-Detail](Master-Detail)
     - [Build a CLI with Mateu](Build-a-CLI-with-Mateu)
+    - [Shareable urls](Shareable-urls)
 - [UX and IA](UX-and-IA)
 - [Internals](Internals)
   - [API](API)
