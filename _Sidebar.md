@@ -11,6 +11,7 @@
       - [Modals](Modals)
       - [Complex forms](Complex-Forms)
       - [Reusable fields](Reusable-fields)
+      - [Icons](Icons)
     - [Cruds](Cruds)
       - [Filters](Filters)
       - [Add](Add)
