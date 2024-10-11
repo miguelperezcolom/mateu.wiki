@@ -21,6 +21,7 @@
       - [Run on select](Run-on-select)
       - [Actions on rows](Actions-on-rows)
       - [Row details](Row-details)
+      - [Cards instead of rows](Cards-instead-of-rows)
     - [Cards](Cards)
     - [Results](Results)
     - [Charts](Charts)
