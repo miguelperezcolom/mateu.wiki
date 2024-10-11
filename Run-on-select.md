@@ -1,1 +1,1 @@
-TBD
+You can run som logic on row selection by overriding the `onRowSelected` method in your Listing/Crud.
