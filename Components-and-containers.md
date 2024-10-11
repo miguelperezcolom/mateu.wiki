@@ -4,8 +4,8 @@ These are the currently supported components:
 
 - Forms
 - Cruds
-- Result
-- Card
+- Result pages
+- Cards
 - Html elements / web components
 - Layouts
 
