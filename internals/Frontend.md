@@ -27,7 +27,7 @@ Let's check the main components of our frontend:
 
 Please notice you can embed those components in any html page, even Jamstack apps (e.g. SPAs) built with React, Vue or Angular. For an example of how to do it have a look at https://github.com/miguelperezcolom/mateu/wiki/Micro-frontends
 
-### The journey paradigm implementation
+## The journey paradigm implementation
 
 We need to support 2 kind of backends: stateless and stateful. Stateless backends include the Java and .Net adapters, while the workflow engine (e.g. Camunda) adapters are stateful.
 
@@ -37,7 +37,7 @@ Supporting stateless backends is a little more tricky, as that means that we nee
 
 In order to support both approaches we have implemented the frontend as a kind of engine which always sends the data to the server and applies UI increments returned by the backend. 
 
-#### Lanes
+## Lanes
 
 In the frontend we need to manage different lanes: a main lane and lanes on top which are created when a modal or a drawer are opened and the flow continues there. Those lanes are supported in the frontend by adding new `<journey-starter>` elements, pointing to the same journey. 
 
@@ -45,12 +45,12 @@ In the frontend we need to manage different lanes: a main lane and lanes on top 
 
 Also, we need to manage what happens when a lane is closed. We do that by adding special return types like `Goback` and the `HasCallback` interface. The lane is closed by either the action of the user clicking the close button or by running an action which returns a `Goback` object. At the first case the lane simply disappears (TBC if we reload the journey) and for the second case the callback is called.
 
-#### Targets
+## Targets
 
 A special use case is when we want an action initiated from a view component to update one or more view parts. We can do it by specifying a target for our action and a mode. The target is used to say where we want the action result to be shown while the mode is used to state if we want to replace that slot content or, instead, append it to either the beginning or to the end of that slot.
 
 
-#### Layouts
+## Layouts
 
 Our views can be composed of more than one component, and those components can be presented using different layouts. Also, we can compose different layouts.
 
@@ -62,13 +62,13 @@ The solution: for layouts (e.g. classes implementing the `VerticalLayout` or teh
 
 Please notice that if we have huge layout requirements we can use another solution (e.g. an SSG generated website, or a CMS like Wordpress) and embed our UIs there, leaving to the container the responsibility or managing the layout and the content around. 
 
-#### Async
+## Async
 
 `Callable` and `Mono` (and potentially `Flux` inferred as a list of components) fields are interpreted as async components unless annotated with `@Button` or `@Action`. We need to implement a `<async-content>` web component to handle it.
 
 Also, we can use `Journey` fields.
 
-### Design system
+## Design system
 
 Mateu uses the components from the [Vaadin design system](https://vaadin.com/design-system), even though I plan to add support for other design systems (e.g. [SAP's UI5](https://github.com/SAP/ui5-webcomponents) or [Oracle's Redwood](https://www.oracle.com/webfolder/technetwork/jet/jsdocs/CustomElementOverview.html)).
 
