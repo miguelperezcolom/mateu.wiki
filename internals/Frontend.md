@@ -18,7 +18,7 @@ I'd say that this flow reminds me a lot the good old web flow (send a request, p
 
 We have indeed 2 applications following that architecture: `ui` and `journey`. This `ui` application is responsible for managing the menu and is the container for the journey. The `journey` applications is responsible for managing a journey, and is the container for the views.
 
-## Main components
+### Main components
 
 Let's check the main components of our frontend:
 
@@ -68,7 +68,7 @@ Please notice that if we have huge layout requirements we can use another soluti
 
 Also, we can use `Journey` fields.
 
-## Design system
+### Design system
 
 Mateu uses the components from the [Vaadin design system](https://vaadin.com/design-system), even though I plan to add support for other design systems (e.g. [SAP's UI5](https://github.com/SAP/ui5-webcomponents) or [Oracle's Redwood](https://www.oracle.com/webfolder/technetwork/jet/jsdocs/CustomElementOverview.html)).
 
