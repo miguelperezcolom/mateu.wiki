@@ -49,6 +49,8 @@ The basic flow for any action is as follows:
 
 <p align="center"><img src="images/java-flow-2.png?raw=true" width="800"/></p>
 
+So, we get an instance of the target object (perhaps using dependency injection) and we hydrate it. We call a method on it and we map the result (or the object itself if the method return type is `void`) to the api dtos in form of UI increments and commands.  
+
 ## Conclusion
 
 The backend side of Mateu is just about implementing the api. This backend connects the api calls to plain java objects which are instantiated as needed and, at some point, infers the views (the json which will travel back to the frontend) using java reflection.
