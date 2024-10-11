@@ -69,7 +69,7 @@ We can easily understand that the stateful backends as a use case of the statele
 
 In the frontend we need to manage different lanes: a main lane and lanes on top which are created when a modal or a drawer are opened and the flow continues there. Those lanes are supported in the frontend by adding new `<journey-starter>` elements, pointing to the same journey. 
 
-<p align="center"><img src="images/lanes.png?raw=true" width="800"/></p>
+<p align="center"><img src="images/frontend-lanes-0.png?raw=true" width="800"/></p>
 
 Also, we need to manage what happens when a lane is closed. We do that by adding special return types like `Goback` and the `HasCallback` interface. The lane is closed by either the action of the user clicking the close button or by running an action which returns a `Goback` object. At the first case the lane simply disappears (TBC if we reload the journey) and for the second case the callback is called.
 
