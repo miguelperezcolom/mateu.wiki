@@ -1,3 +1,1 @@
-- diagrama de clases
-- diagramas de secuencia
-- explicación
+Mateu supports some components which are kind of the building blocks of our UI. The list is built out of the needs that I have met when building enterprise UIs in several companies. 
