@@ -19,7 +19,7 @@ Here are some of the advantages of using Mateu for building your UI:
 
 ### Goal
 
-Mateu is just another way of building UIs, specially targeted to backend heavy teams. It's specially well suited for huge enterprise applications where the UI is distributed among several teams. 
+Mateu is just another way of building UIs, specially targeted to backend teams. It's specially well suited for huge enterprise applications where the UI is distributed among several teams. 
 
 ### Actual status
 
