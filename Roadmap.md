@@ -5,7 +5,7 @@ This is my roadmap (revisited again, and again):
   - when covered refactor for cleaning up, performance and making it truly reactive (it will be version 3 of mateu)
   - rebuild the documentation for v3
   - recover the missing features from version 1
-  - move from Vaadin's design system (with partial commercial license) to [Google's Material Design](https://m3.material.io/) or [Oracle's Redwood](https://redwood.oracle.com/)
+  - move from Vaadin's design system (with partial commercial license) to [Google's Material Design](https://m3.material.io/) or [Oracle's Redwood](https://redwood.oracle.com/) (web components at https://github.com/oracle/oraclejet)
   - decouple Mateu from springboot/webflux. Add support for springboot/mvc, quarkus, micronaut, jee, jse, ...
 - create an adapter for .Net and Go
 - create an adapter for BPMN workflow engines like Camunda and Flowable, and also for a CMS (e.g. Magnolia or build one)
