@@ -1,7 +1,7 @@
 - [Home](./)
 - [Disclaimer](Disclaimer)
 - [See it in action](See-it-in-action)
-- [User manual](User-manual)
+- [User manual (v3)](User-manual)
   - [Create your project](Create-your-project)
   - [Components and containers](Components-and-containers)
   - [Components](Components)
