@@ -1,1 +1,1 @@
-You can run som logic on row selection by overriding the `onRowSelected` method in your Listing/Crud.
+You can run some logic on row selection by overriding the `onRowSelected` method in your Listing/Crud.
