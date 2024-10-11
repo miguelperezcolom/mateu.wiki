@@ -70,3 +70,7 @@ There are several parameters that you can use for the `@Action`, `@MainAction` a
 | position | Used for `@MainAction`. Can be `Left` or `Right`                          |                                                               |
 | timeoutMillis | If we want this action to be automatically called after a timeout         |                                                               |
 | closeModalWindow | If after calling this action the modal window must be closed              |                                                               |
+
+## Method parameters
+
+Please notice that if your method contains parameters (which Mateu can not inject) a form will be presented to the user for gathering those values, before the method is actually called. 
