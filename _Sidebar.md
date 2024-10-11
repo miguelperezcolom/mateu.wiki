@@ -52,7 +52,7 @@
 - [UX and IA](UX-and-IA)
 - [Internals](Internals)
   - [API](API)
-  - [Fronted](Frontend)
+  - [Frontend](Frontend)
   - [Java flow](Java-flow)
   - [Testing strategy](Testing-strategy)
   - [Deploy to a cheap infrastructure with Cloudflare, Hetzner, Terraform, Docker and Kubernetes](Deploy-to-a-cheap-infrastructure-with-Cloudflare,-Hetzner,-Terraform,-Docker-and-Kubernetes)
