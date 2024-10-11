@@ -1,1 +1,1 @@
-TBD
+Usually it happens to me that after running some logic I want to report the result o the user and provide him/her with some links to continue working. That's the purpose of the `Result` component.
