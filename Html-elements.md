@@ -6,13 +6,9 @@ A sample usage for the `@RawContent` annotation:
 
 ```java
   @RawContent
-  String someContent =
-      """
-
+  String someContent = """
             <h1>Hello!</h1>
-
             <p>This is some content for the home page.</p>
-
             """;
 ```
 
