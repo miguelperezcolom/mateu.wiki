@@ -19,6 +19,7 @@ This is the list of supported field types:
 | Arrays and collections of enums       | Check boxes                             |                                                                                                  | 
 | Arrays and collections of objects     | Table                                   |                                                                                                  | 
 | Maps                                  | Not supported                           |                                                                                                  | 
+| Icon                                  | An icon                           | More than 600 icons are supported as per today                                                                                                 | 
 | Any object                            | Read only showing the `toString` result | Use a button to open an editor                                                                   |  
 
 
