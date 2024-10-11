@@ -1,4 +1,4 @@
-Cards in Mateu are used to build cards like the ones defined in the Material design.
+Cards in Mateu are used to build cards like the ones defined in the Material design (see [here](https://m3.material.io/components/cards/overview)).
 
 You create a card by using the `Card` record.
 
