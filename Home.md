@@ -2,7 +2,7 @@
 
 The main idea is to achieve it with **the fewest lines of code**. 
 
-In Mateu you **only** need to know **java**, so you do not need to know about html, javascript, or css to build your apps.
+In Mateu you **only** need to know **java**, so you do not need to know about html, javascript, or css to build your apps. Basically, Mateu's DSL is built by adding some interfaces and annotations to the good old java language.
 
 ### Some advantages
 
