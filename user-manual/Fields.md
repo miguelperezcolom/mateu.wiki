@@ -9,7 +9,7 @@ This is the list of supported field types:
 
 | Field type                            | Painted as                              | Comments                                                                                         |
 |---------------------------------------|-----------------------------------------|--------------------------------------------------------------------------------------------------|
-| String                                | Text field                              | A rich text editor will be used by annotating the field with `@RichText`.                        |
+| String                                | Text field                              | A rich text editor will be used by annotating the field with `@RichText`. Also, `@Image` will treat you string value as the `src` attribute for an `image` element. If you annotate your field with                        `@ValuesProvider` or `@ValuesProviderMethod` a dropdown will be shown. |
 | int, Integer                          | Number field                            |                                                                                                  | 
 | float, Float                          | Number field                            |                                                                                                  | 
 | double, Double                        | Number field                            |                                                                                                  | 
