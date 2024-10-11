@@ -17,6 +17,10 @@ Here are some of the advantages of using Mateu for building your UI:
 - All of the advantages of using java (statically typed language, tooling, ...) when developing your UI
 - Distributed nature (micro frontend and micro service friendly)
 
+### Goal
+
+Mateu is just another way of building UIs, specially targeted to backend heavy teams. It's specially well suited for huge enterprise applications where the UI is distributed among several teams. 
+
 ### Actual status
 
 Mateu is currently used in production for several projects, and as time goes by it becomes more useful and proofs to be a good choice for developing enterprise applications. Even for developing all of your applications, when a UI is needed.
