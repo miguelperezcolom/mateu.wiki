@@ -6,7 +6,7 @@ Here we will review the architecture and nice to know things regarding the front
 
 This is the general architecture for the frontend stuff:
 
-<p align="center"><img src="images/frontend.png?raw=true" width="800"/></p>
+<p align="center"><img src="images/frontend-0.png?raw=true" width="800"/></p>
 
 Diagram explanation:
 
