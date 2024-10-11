@@ -12,6 +12,7 @@
       - [Complex forms](Complex-Forms)
       - [Reusable fields](Reusable-fields)
       - [Icons](Icons)
+      - [Images](Images)
     - [Cruds](Cruds)
       - [Filters](Filters)
       - [Add](Add)
