@@ -35,7 +35,7 @@ Supporting stateful backends is easy: we just need to send requests and get the 
 
 Supporting stateless backends is a little more tricky, as that means that we need to store the view state in the client side and, also, we need to send it to the backend in every request.
 
-We can easily understand that the stateful backends as a use case of the stateless flow, so we will always design the frontend to support stateless backends. The stateful backends will simply ignore the state they receive from the backend.
+In order to support both approaches we have implemented the frontend as a kind of engine which always sends the data to the server and applies UI increments returned by the backend. 
 
 #### Lanes
 
@@ -49,7 +49,6 @@ Also, we need to manage what happens when a lane is closed. We do that by adding
 
 A special use case is when we want an action initiated from a view component to update one or more view parts. We can do it by specifying a target for our action and a mode. The target is used to say where we want the action result to be shown while the mode is used to state if we want to replace that slot content or, instead, append it to either the beginning or to the end of that slot.
 
-TBD: consider an event based approach.
 
 #### Layouts
 
