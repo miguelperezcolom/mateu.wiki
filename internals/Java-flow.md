@@ -47,7 +47,7 @@ It is important to understand that `MateuService` is a simply orchestrator which
 
 The basic flow for any action is as follows:
 
-<p align="center"><img src="images/java-flow-1.png?raw=true" width="600"/></p>
+<p align="center"><img src="images/java-flow-1.png?raw=true" width="800"/></p>
 
 ## Conclusion
 
