@@ -29,6 +29,7 @@
     - [Html elements](Html-elements)
     - [Custom components](Custom-components)
     - [IFrames](IFrames)
+    - [Remote fragments](Remote-fragments)
   - [Containers](Containers)
     - [Views](Views)
     - [Layouts](Layouts)
