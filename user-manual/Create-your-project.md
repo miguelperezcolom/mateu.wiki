@@ -12,7 +12,7 @@ In case you are using maven:
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>embedded-front</artifactId>
-    <version>3.0-alpha.54</version>
+    <version>3.0-alpha.58</version>
 </dependency>
 ```
 
@@ -74,7 +74,7 @@ In case you are using a maven project and you are setting custom annotation proc
                         <path>
                             <groupId>io.mateu</groupId>
                             <artifactId>annotation-processing</artifactId>
-                            <version>3.0-alpha.54</version>
+                            <version>3.0-alpha.58</version>
                         </path>
                         <!-- other annotation processors -->
                     </annotationProcessorPaths>
