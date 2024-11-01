@@ -13,7 +13,7 @@ Here are some of the advantages of using Mateu for building your UI:
 - Fast
 - Frontend agnostic
 - Allows you to truly focus on your business logic
-- Highly reusable components
+- Highly reusable high level components
 - All of the advantages of using java (statically typed language, tooling, ...) when developing your UI
 - Distributed nature (micro frontend and micro service friendly)
 - Embeddable everywhere (it's just web components)
