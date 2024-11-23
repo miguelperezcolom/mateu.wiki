@@ -87,5 +87,8 @@ public class Home implements ConsumesContextData {
 
 ```
 
+### The design system as the glue
+
+Mateu relies (as per today) in Vaadin's design system to provide a homogeneous user experience.
 
 
