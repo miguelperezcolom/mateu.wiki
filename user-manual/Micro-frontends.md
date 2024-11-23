@@ -1,6 +1,6 @@
 Mateu is tightly related to micro services and micro frontends. We can both easily embed our UIs in any existing website (no matter how it is built) and in existing UIs defined using Mateu.
 
-### Embedding in frontend
+## Embedding in frontend
 
 Mateu frontend reference implementation uses web components, so you only need to add the script and use the web component in your page. Something like this:
 
@@ -46,7 +46,7 @@ That would embed the whole UI (including menus) in any website. If you want to e
 
 In the end they are just web components, so you can place them wherever you want.
 
-## Passing parameters from the frontend
+### Passing parameters from the frontend
 
 When embedding a Mateu UI web component you can pass additional parameters to the backend by using the `contextdata` attribute. Please notice it expects a valid json there:
 
@@ -90,5 +90,9 @@ public class Home implements ConsumesContextData {
 ### The design system as the glue
 
 Mateu relies (as per today) in Vaadin's design system to provide a homogeneous user experience.
+
+## Aggregating in backend
+
+TBD
 
 
