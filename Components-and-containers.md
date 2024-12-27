@@ -9,7 +9,7 @@ These are the currently supported components:
 - Html elements / web components
 - Layouts
 
-UIs built with Mateu are made of 2 basic elements: components and containers. We use containers to layout a set of components.
+We use containers to layout a set of components.
 
 If you display a simple component (e.g. because you returned it as the result from a call to a menu action) that component will be wrapped inside a vertical layout inside a view, even though that happens transparently for you.
 
