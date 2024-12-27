@@ -11,7 +11,7 @@ These are the currently supported components:
 
 We use containers to layout a set of components.
 
-If you display a simple component (e.g. because you returned it as the result from a call to a menu action) that component will be wrapped inside a vertical layout inside a view, even though that happens transparently for you.
+If you display a simple component (e.g. because you returned it as the result from a call to a menu action) it will be wrapped inside a vertical layout inside a view, even though that happens transparently for you.
 
 So, the structure in the  browser will always be:
 
