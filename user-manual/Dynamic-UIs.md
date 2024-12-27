@@ -1,4 +1,4 @@
-Mateu provides 4 special interfaces: `DynamicUI`, `DynamicStep`, `DynamicForm` and `DynamicCrud`.
+Mateu provides 4 special interfaces: `DynamicUI`, `DynamicForm` and `DynamicCrud`.
 
 ```java
 public interface DynamicUI {
