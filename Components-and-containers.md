@@ -20,6 +20,8 @@ So, the structure in the  browser will always be:
     - Layout
       - Components
 
-Where a component can be a container (layout), also.
+Where a component can be a container (layout), also. 
+
+As components can not contain other components you should use layouts to compose several components together in the same view.
 
 Please notice you should not place UIs or Views inside a layout.
