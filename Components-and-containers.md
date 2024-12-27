@@ -19,3 +19,5 @@ So, the structure in the  browser will always be:
   - View
     - Layout
       - Components
+
+Where a component can be a container (layout), also.
