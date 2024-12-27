@@ -21,3 +21,5 @@ So, the structure in the  browser will always be:
       - Components
 
 Where a component can be a container (layout), also.
+
+Please notice you should not place UIs or Views inside a layout.
