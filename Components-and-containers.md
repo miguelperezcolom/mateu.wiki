@@ -1,4 +1,4 @@
-UIs built with Mateu contain 2 basic elements: components and containers. We use containers to layout a set of components.
+UIs built with Mateu are made of 2 basic elements: components and containers. We use containers to layout a set of components.
 
 These are the currently supported components:
 
