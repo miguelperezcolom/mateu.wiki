@@ -6,4 +6,11 @@ So it's not only the user who initiates an interaction with the backend by click
 
 ## How to create async components
 
+As per today only 3 kind of async components are supported:
+
+- badges (url or callable as value) (pass the whole data to hydrate the container) class implementing a ValueProvider interface
+- Callable fields in forms (pass the whole data to hydrate the container)
+- RemoteJourney for whole components
+
+
 TBD
