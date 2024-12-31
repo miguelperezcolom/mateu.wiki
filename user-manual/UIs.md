@@ -2,7 +2,7 @@ The UI is the main thing you create using Mateu, even though sometimes the creat
 
 You create UIs by annotating any class with the `@MateuUI` annotation, and the only mandatory parameter is the route (`path` attribute in the annotation) for your UI.
 
-The header is optional and contains the app title, an icon to open the app list, a menu bar and a list of widgets. If none of them has been declared then the header is not painted.
+The header is optional and contains the app title, an icon to open the app list, a menu bar and a list of widgets. If none of them have been declared then the header is not painted.
 
 E.g. the following code:
 
