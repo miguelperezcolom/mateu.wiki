@@ -12,4 +12,4 @@ Becomes:
 
 > TBD screenshot
 
-Please notice that any UI you create using Mateu is indeed a micro frontend you can embed anywhere.
+Please notice that any UI you create using Mateu is indeed a micro frontend that you can embed anywhere.
