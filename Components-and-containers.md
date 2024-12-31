@@ -1,4 +1,4 @@
-Inside a Mateu UI you can place [views](https://github.com/miguelperezcolom/mateu/wiki/Views) which, basically, layout the components in header, left aside, main, right aside and footer parts. Inside those parts there is a vertical layout where you can place components or other layouts.
+Inside a Mateu UI you can place [views](https://github.com/miguelperezcolom/mateu/wiki/Views) which, basically, layout the components in header, left aside, main, right aside and footer parts. Inside those parts there is a vertical layout where you can place components.
 
 These are the currently supported components:
 
