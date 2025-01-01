@@ -7,6 +7,9 @@ In case you have several Mateu apps you can just make your UI class implement th
 ```java
 public class DemoApp implements HasLogin, HasAppTitle, HasApps
 {
+
+    // ...
+
     @Override
     public List<App> getApps() {
         return List.of(
