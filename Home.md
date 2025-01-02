@@ -26,7 +26,7 @@ The truth is that with Mateu building a cool UI is a no-brainer for any java (c#
 
 ### Why not just use Vaadin
 
-While Vaadin is really great (and I am using Vaadin's design system) I think there are some differences which make Mateu worth it. From my point of view:
+While Vaadin is really great and a tool I really love (I am indeed using Vaadin's design system for Mateu's frontend as per today) I think there are some differences which make Mateu worth it. From my point of view:
 
 - Mateu is a higher level approach. With Vaadin you build UIs, while Mateu is focused on building apps.
 - Mateu's server side is stateless, which makes it great for distributed apps (microservices). 
