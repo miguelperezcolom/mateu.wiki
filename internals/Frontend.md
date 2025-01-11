@@ -22,8 +22,8 @@ We have indeed 2 applications following that architecture: `ui` and `journey`. T
 
 Let's check the main components of our frontend:
 
-- `mateu-ui` displays the menu and is the container for the journey
-- `journey-starter` manages the journey life-cycle and is the container for the current journey step  
+- `mateu-ui` displays the menu and is the container for the journeys
+- `mateu-ux` manages the journey life-cycle and is the container for the current journey step  
 
 Please notice you can embed those components in any html page, even Jamstack apps (e.g. SPAs) built with React, Vue or Angular. For an example of how to do it have a look at https://github.com/miguelperezcolom/mateu/wiki/Micro-frontends
 
