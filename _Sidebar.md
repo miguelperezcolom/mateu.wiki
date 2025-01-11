@@ -39,6 +39,7 @@
     - [Views](Views)
     - [Layouts](Layouts)
     - [Bindings](Bindings)
+  - [Parameterization](Parameterization)
   - [Dynamic UIs](Dynamic-UIs)
   - [Async UIs](Async-UIs)
   - [Auth](Auth)
