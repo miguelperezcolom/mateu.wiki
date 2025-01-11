@@ -34,7 +34,7 @@
     - [Html elements](Html-elements)
     - [Custom components](Custom-components)
     - [IFrames](IFrames)
-    - [Remote fragments](Remote-fragments)
+    - [MicroFrontends](MicroFrontends)
   - [Containers](Containers)
     - [Views](Views)
     - [Layouts](Layouts)
