@@ -29,8 +29,7 @@ Mateu frontend reference implementation uses web components, so you only need to
     <script type="module" src="https://unpkg.com/mateu-ui/dist/assets/mateu.js"></script>
 </head>
 <body>
-    <mateu-ui uiId="com.example.demoremote.ui.demoApp.DemoApp"
-          baseUrl="https://explorer.mateu.io">
+    <mateu-ui baseUrl="https://explorer.mateu.io">
     </mateu-ui>
 </body>
 </html>
