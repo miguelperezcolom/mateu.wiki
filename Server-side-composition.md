@@ -2,7 +2,7 @@ As Mateu UIs are described using just plain java we can just leverage Maven depe
 
 Just as simple as that.
 
-This is the pom.xml file that you would typically write to define a module containing UI classes:
+This is the `pom.xml` file that you would typically write to define a module containing UI classes:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
