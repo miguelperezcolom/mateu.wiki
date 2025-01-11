@@ -1,4 +1,4 @@
-Sometimes you want to add a component which has been defined in another micro service. This meaning you do not have access to the java class which defines that UI fragments.
+Sometimes you want to add a component which has been defined in another micro service. This meaning you do not have access to the java class which defines that UI fragment.
 
 For those cases you can use the `MicroFrontend` component. E.g.:
 
