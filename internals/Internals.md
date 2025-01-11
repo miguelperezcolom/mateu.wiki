@@ -63,27 +63,24 @@ In the end they are just web components, so you can place them wherever you want
 
 Please notice that the bundle weights something like 400KB which, at my home, takes 168ms to download but it can take more time when using a slow connection so you will perhaps want to preload it from a login page or similar in order to avoid blank page times. You can also add a spinner in the html and it would disappear when the javascript is loaded.
 
-### Composition in backend
+### Client-side composition defined from backend
 
 While you can obviously put something in from of Mateu's API in order to handle composition, mixing and routing to any micro services you have behind, you can also easily do it using a special interface provided by Mateu.
 
-That interface is `JourneyStarter`. You can use them as follows:
+That interface is `MicroFrontend`. You can use them as follows:
 
 ```java
 
 
     @MenuOption
-    private JourneyStarter remoteForm = new JourneyStarter(
-          "com.example.demo.infra.ui.Home",
-          "cruds_sw_characters",
-          "https://demo.mateu.io/mateu/v3",
-          "{\"nombre\":\"Mateu\",\"age\":16}"
+    new MicroFrontend(
+         "https://article2.mateu.io/financial/bookingreport",
+         Map.of("bookingId", id))
     );
 
 
 ```
 
-where `starWars_starWarsCharacters` is the journey type id in the remote micro service.
 
 ## The journey paradigm
 
