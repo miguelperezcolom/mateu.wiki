@@ -30,7 +30,7 @@ Mateu frontend reference implementation uses web components, so you only need to
 </head>
 <body>
     <mateu-ui uiId="com.example.demoremote.ui.demoApp.DemoApp"
-          baseUrl="https://explorer.mateu.io/mateu/v1">
+          baseUrl="https://explorer.mateu.io">
     </mateu-ui>
 </body>
 </html>
@@ -49,10 +49,10 @@ That would embed the whole UI (including menus) in any website. If you want to e
     <script type="module" src="https://unpkg.com/mateu-ui/dist/assets/mateu.js"></script>
 </head>
 <body>
-    <journey-starter journeytypeid="forms_returnsResult"
-                     baseurl="https://explorer.mateu.io/mateu/v1">
+    <mateu-ux journeytypeid="forms_returnsResult"
+                     baseurl="https://explorer.mateu.io">
         
-    </journey-starter>
+    </mateu-ux>
 </body>
 </html>
 ``` 
