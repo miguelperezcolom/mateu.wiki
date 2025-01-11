@@ -3,6 +3,7 @@
 - [See it in action](See-it-in-action)
 - [User manual (v3)](User-manual)
   - [Create your project](Create-your-project)
+  - [The basics](The-basics)
   - [UIs](UIs)
     - [Menu](Menu)
     - [Widgets](Widgets)
