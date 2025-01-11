@@ -14,6 +14,8 @@ In the end we are just building a kind of higher level Vaadin which, also, does 
 
 Mateu is tightly related to micro services and micro frontends. We can both easily embed our UIs in any existing website (no matter how it is built) and in existing UIs defined using Mateu.
 
+Please notice that, as Mateu is session-less on the server side, Mateu is a perfect fit for the micro services world where we live today. 
+
 ### Embedding in frontend
 
 Mateu frontend reference implementation uses web components, so you only need to add the script and use the web component in your page. Something like this:
