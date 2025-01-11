@@ -55,6 +55,8 @@
   - [Use cases](Use-cases)
     - [Build a CLI with Mateu](Build-a-CLI-with-Mateu)
     - [Deploy to a cheap infrastructure with Cloudflare, Hetzner, Terraform, Docker and Kubernetes](Deploy-to-a-cheap-infrastructure-with-Cloudflare,-Hetzner,-Terraform,-Docker-and-Kubernetes)
+    - [Feature flags](Feature-flags)
+    - [Canary and Blue-Green deployments](Canary-and-Blue-Green-deployments)
 - [UX and IA](UX-and-IA)
 - [Internals](Internals)
   - [API](API)
