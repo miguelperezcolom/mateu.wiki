@@ -12,15 +12,15 @@ In case you are using maven:
 <dependency>
     <groupId>io.mateu</groupId>
     <artifactId>embedded-front</artifactId>
-    <version>3.0-alpha.80</version>
+    <version>3.0-alpha.90</version>
 </dependency>
 ```
 
 Or, in case you are using Gradle:
 
 ```kotlin
-    implementation("io.mateu:embedded-front:3.0-alpha.80")
-    annotationProcessor("io.mateu:annotation-processing:3.0-alpha.80")
+    implementation("io.mateu:embedded-front:3.0-alpha.90")
+    annotationProcessor("io.mateu:annotation-processing:3.0-alpha.90")
 ```
 
 
@@ -74,7 +74,7 @@ In case you are using a maven project and you are setting custom annotation proc
                         <path>
                             <groupId>io.mateu</groupId>
                             <artifactId>annotation-processing</artifactId>
-                            <version>3.0-alpha.80</version>
+                            <version>3.0-alpha.90</version>
                         </path>
                         <!-- other annotation processors -->
                     </annotationProcessorPaths>
