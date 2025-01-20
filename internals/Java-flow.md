@@ -47,9 +47,15 @@ It is important to understand that `MateuService` is a simply orchestrator which
 
 So, we get an instance of the target object (perhaps using dependency injection) and we hydrate it. We call a method on it and we map the result (or the object itself if the method return type is `void`) to the api dtos in form of UI increments and commands.  
 
-## Serialization
+## Map to UI increment
 
-TBD
+The conversion from any object to the UI increment is done by running the following logic:
+
+1. if the object implements any of the known component interfaces, it's mapped to a known component
+2. the object is mapped to a form
+3. whatever the object is mapped to, it is included in a UI increment which is returned to the frontend together with the place that UI fragment is meant to replace
+4. commands and messages are also extracted and included in the UI increment
+
 
 ## Conclusion
 
