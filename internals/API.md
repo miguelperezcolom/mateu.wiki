@@ -6,4 +6,4 @@ The flow is explained with the following diagram:
 
 So, the frontend component goes to the backend when the user selects a menu option, clicks a button or changes the value of an observed field. As a response the frontend component receives a UI increment which is used to update the UI. 
 
-The urls expresses a hierarchy (UI -> journey -> step) which can be easily used to control the access to the different options and adapt it to different backends (e.g. a workflow engine). 
+The urls express a resource-like hierarchy (UI -> journey -> step -> component) which can be easily used to control the access to the different options and adapt it to different backends (e.g. a workflow engine). 
