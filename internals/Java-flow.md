@@ -47,6 +47,10 @@ It is important to understand that `MateuService` is a simply orchestrator which
 
 So, we get an instance of the target object (perhaps using dependency injection) and we hydrate it. We call a method on it and we map the result (or the object itself if the method return type is `void`) to the api dtos in form of UI increments and commands.  
 
+## Serialization
+
+TBD
+
 ## Conclusion
 
 The backend side of Mateu is just about implementing the api. This backend connects the api calls to plain java objects which are instantiated as needed and, at some point, infers the views (the json which will travel back to the frontend) using java reflection.
