@@ -27,6 +27,14 @@ Let's check the main components of our frontend:
 
 Please notice you can embed those components in any html page, even Jamstack apps (e.g. SPAs) built with React, Vue or Angular. For an example of how to do it have a look at https://github.com/miguelperezcolom/mateu/wiki/Micro-frontends
 
+## UI Increments
+
+TBD
+
+## Rules
+
+TBD
+
 ## Design system
 
 Mateu uses the components from the [Vaadin design system](https://vaadin.com/design-system), even though I plan to add support for other design systems (e.g. [SAP's UI5](https://github.com/SAP/ui5-webcomponents) or [Oracle's Redwood](https://www.oracle.com/webfolder/technetwork/jet/jsdocs/CustomElementOverview.html)).
