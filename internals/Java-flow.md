@@ -29,13 +29,13 @@ Once the component is loaded in the browser it will start asking the API for wha
 
 ## The API calls
 
-So, we have several endpoints / flows:
+So, we have several endpoints / flows but the main calls are:
 
-- get ui (GET)
+- create ui (POST)
 - create journey (POST)
 - run action (POST)
 
-POST requests make changes in the journeys, while GET requests only read data. Let's look at them in detail but, before, let's make clear how the requests arrive to Mateu's code:
+Let's look at them in detail but, before, let's make clear how the requests arrive to Mateu's code:
 
 <p align="center"><img src="images/mateu-java-flow-0-7.png?raw=true" width="400"/></p>
 
