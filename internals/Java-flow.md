@@ -41,11 +41,7 @@ POST requests make changes in the journeys, while GET requests only read data. L
 
 So, the generated controller translates the http request to the `MateuService` class. From now we will look at the flow starting at `MateuService`. We will leave the remote UI thing out for the sake of simplicity.
 
-It is important to understand that `MateuService` is a simply orchestrator which calls command and queries. While commands create or update journeys and steps, queries only read them in order to send the json to the frontend component in the browser.
-
-<p align="center"><img src="images/mateu-java-flow-0-21.png?raw=true" width="600"/></p>
-
-The basic flow for any action is as follows:
+It is important to understand that `MateuService` is a simply orchestrator which calls the approriate use case. The basic flow for any action is as follows:
 
 <p align="center"><img src="images/java-flow-2.png?raw=true" width="800"/></p>
 
