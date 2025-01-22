@@ -1,2 +1,4 @@
 - [Home](./)
-- [SDLC](./sdlc)
+- [Product](Product)
+- [Development](Development)
+  - [The project](The-project)
