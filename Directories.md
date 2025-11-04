@@ -1,1 +1,0 @@
-When building enterprise apps it happens sometimes that you want to present to the user a complex tree of menu options. You can do that using the menu on the top but, when having so many levels, it can be cumbersome. The purpose of the `Directory` component is to solve that.

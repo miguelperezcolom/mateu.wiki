@@ -1,1 +1,0 @@
-You can run some logic on row selection by overriding the `onRowSelected` method in your Listing/Crud.
